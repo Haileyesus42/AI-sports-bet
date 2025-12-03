@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sports Betting Odds</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      padding: 20px; 
+      max-width: 1200px; 
+      margin: 0 auto;
+      background: #f5f5f5;
+    }
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .filters {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 20px;
+      padding: 15px;
+      background: #f8f9fa;
+      border-radius: 6px;
+    }
+    select, button { 
+      padding: 10px; 
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      grid-column: span 4;
+    }
+    button:hover { background: #0056b3; }
+    button:disabled { background: #6c757d; cursor: not-allowed; }
+    .games-grid {
+      display: grid;
+      gap: 15px;
+    }
+    .game-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 15px;
+      background: white;
+    }
+    .game-header {
+      font-weight: bold;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #007bff;
+      color: #333;
+    }
+    .game-info {
+      background: #f8f9fa;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+    .game-info-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    .game-info-label {
+      font-weight: bold;
+      color: #555;
+    }
+    .game-info-value {
+      color: #333;
+    }
+    .markets {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .market {
+      padding: 8px;
+      background: #f8f9fa;
+      border-radius: 4px;
+      border-left: 3px solid #28a745;
+    }
+    .odds {
+      font-weight: bold;
+      color: #28a745;
+    }
+    .team { font-weight: bold; }
+    .loading { color: #6c757d; text-align: center; padding: 20px; }
+    .error { color: #dc3545; background: #f8d7da; padding: 10px; border-radius: 4px; }
+    .hidden { display: none; }
+    .outcome {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 5px;
+    }
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+    }
+    .filter-group label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      font-size: 12px;
+      color: #555;
+    }
+    .instructions {
+      text-align: center;
+      color: #6c757d;
+      font-style: italic;
+      margin: 20px 0;
+    }
+    .bet-link {
+      display: inline-block;
+      background: #28a745;
+      color: white;
+      padding: 4px 8px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-size: 12px;
+      margin-left: 8px;
+    }
+    .bet-link:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Sports Betting Odds</h1>
+    
+    <div class="filters">
+      <div class="filter-group">
+        <label>Sportsbook:</label>
+        <select id="sportsbookSelect">
+          <option value="">Select Sportsbook</option>
+          <option value="fanduel">FanDuel</option>
+          <option value="draftkings">DraftKings</option>
+          <option value="betmgm">BetMGM</option>
+          <option value="bwin">Bwin</option>
+          <option value="bet365">Bet365</option>
+        </select>
+      </div>
+      
+      <div class="filter-group">
+        <label>Sport:</label>
+        <select id="sportSelect">
+          <option value="">Select Sport</option>
+          <option value="ufc">UFC</option>
+          <option value="epl">EPL</option>
+          <option value="nba">NBA</option>
+          <option value="nfl">NFL</option>
+          <option value="mlb">MLB</option>
+          <option value="nhl">NHL</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Game:</label>
+        <select id="gameSelect" disabled>
+          <option value="">Select sport first</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Market:</label>
+        <select id="marketSelect" disabled>
+          <option value="">Select game first</option>
+        </select>
+      </div>
+      
+      <button id="loadGames">Load Games</button>
+    </div>
+
+    <div id="status" class="loading">Select all 4 filters above to view games</div>
+    
+    <div id="gamesContainer" class="games-grid hidden">
+      <!-- Games will be populated here -->
+    </div>
+
+    <div id="instructions" class="instructions">
+      Please select all 4 filters (Sportsbook, Sport, Game, and Market) to display betting odds.
+    </div>
+  </div>
+
+  <script>
+    const API_URL = "http://localhost:5000/api/game-cache";
+        // Change this line in dashboard.html
+    // const API_URL = "http://localhost:5000/api/game-cache";
+    // // This should stay the same since your server is still on port 5000
+    
+    let allGames = [];
+    let filteredGames = [];
+
+    // DOM Elements
+    const sportsbookSelect = document.getElementById('sportsbookSelect');
+    const sportSelect = document.getElementById('sportSelect');
+    const gameSelect = document.getElementById('gameSelect');
+    const marketSelect = document.getElementById('marketSelect');
+    const loadGamesBtn = document.getElementById('loadGames');
+    const statusDiv = document.getElementById('status');
+    const gamesContainer = document.getElementById('gamesContainer');
+    const instructionsDiv = document.getElementById('instructions');
+
+    // Check if all filters are selected
+    function allFiltersSelected() {
+      return sportsbookSelect.value && 
+             sportSelect.value && 
+             gameSelect.value && 
+             marketSelect.value;
+    }
+
+    // Update button state based on filter selection
+    function updateButtonState() {
+      loadGamesBtn.disabled = !allFiltersSelected();
+      if (allFiltersSelected()) {
+        loadGamesBtn.textContent = "Show Games";
+      } else {
+        loadGamesBtn.textContent = "Select All Filters First";
+      }
+    }
+
+    // Load all games from cache
+    async function loadAllGames() {
+      statusDiv.textContent = "Loading game data...";
+      statusDiv.className = "loading";
+      
+      try {
+        const response = await fetch(API_URL);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        
+        const data = await response.json();
+        if (!data.success) throw new Error(data.error || 'Server error');
+        
+        // Process the data according to the actual API structure
+        allGames = data.data.map(([key, entry]) => {
+          const gameData = entry.data || {};
+          return {
+            key: key,
+            data: gameData,
+            timestamp: entry.timestamp,
+            messageType: entry.messageType,
+            displayName: entry.displayName,
+            // Extract sportsbook from the key or data
+            sportsbook: gameData.sportsbook || key.split('_')[0] || 'unknown',
+            // Extract sport from the key or data
+            sport: (gameData.sport || key.split('_')[1] || 'unknown').toLowerCase()
+          };
+        });
+        
+        statusDiv.textContent = `✅ Loaded ${allGames.length} games from cache. Select all 4 filters to view games.`;
+        statusDiv.className = "";
+        
+        console.log("Loaded games:", allGames);
+        
+        // Update game dropdown when data is loaded
+        updateGameDropdown();
+        
+      } catch (error) {
+        statusDiv.textContent = `❌ Error: ${error.message}`;
+        statusDiv.className = "error";
+        console.error("Failed to load games:", error);
+      }
+    }
+
+    // Update game dropdown based on sport and sportsbook selection
+    function updateGameDropdown() {
+      const selectedSportsbook = sportsbookSelect.value.toLowerCase();
+      const selectedSport = sportSelect.value.toLowerCase();
+      
+      // Filter games based on current selections
+      const filteredGames = allGames.filter(game => {
+        const matchesSportsbook = !selectedSportsbook || game.sportsbook === selectedSportsbook;
+        const matchesSport = !selectedSport || game.sport === selectedSport;
+        return matchesSportsbook && matchesSport;
+      });
+      
+      // Get unique games (by displayName)
+      const uniqueGames = [];
+      const seenGames = new Set();
+      
+      filteredGames.forEach(game => {
+        const gameName = game.displayName || `${game.data.away_team} @ ${game.data.home_team}`;
+        if (!seenGames.has(gameName)) {
+          seenGames.add(gameName);
+          uniqueGames.push({
+            name: gameName,
+            key: game.key,
+            game: game
+          });
+        }
+      });
+      
+      // Update game dropdown
+      gameSelect.innerHTML = '<option value="">Select Game</option>';
+      if (uniqueGames.length === 0) {
+        gameSelect.innerHTML = '<option value="">No games found</option>';
+        gameSelect.disabled = true;
+        marketSelect.innerHTML = '<option value="">Select a game first</option>';
+        marketSelect.disabled = true;
+      } else {
+        gameSelect.disabled = false;
+        uniqueGames.forEach(game => {
+          const option = document.createElement('option');
+          option.value = game.key;
+          option.textContent = game.name;
+          gameSelect.appendChild(option);
+        });
+      }
+      
+      // Update market dropdown
+      updateMarketDropdown();
+      updateButtonState();
+    }
+
+    // Update market dropdown based on selected game
+    function updateMarketDropdown() {
+      const selectedGameKey = gameSelect.value;
+      
+      if (!selectedGameKey) {
+        marketSelect.innerHTML = '<option value="">Select Market</option>';
+        marketSelect.disabled = true;
+        updateButtonState();
+        return;
+      }
+      
+      // Find the selected game
+      const selectedGame = allGames.find(game => game.key === selectedGameKey);
+      if (!selectedGame || !selectedGame.data.outcomes) {
+        marketSelect.innerHTML = '<option value="">No markets available</option>';
+        marketSelect.disabled = true;
+        updateButtonState();
+        return;
+      }
+      
+      // Get unique market types from outcomes
+      const markets = new Set();
+      Object.values(selectedGame.data.outcomes).forEach(outcome => {
+        const marketName = outcome.outcome_name || 'Moneyline'; // Default to Moneyline if not specified
+        markets.add(marketName);
+      });
+      
+      // Update market dropdown
+      marketSelect.innerHTML = '<option value="">Select Market</option>';
+      marketSelect.disabled = false;
+      markets.forEach(market => {
+        const option = document.createElement('option');
+        option.value = market;
+        option.textContent = market;
+        marketSelect.appendChild(option);
+      });
+      
+      updateButtonState();
+    }
+
+    // Filter and display games based on selections
+    function filterAndDisplayGames() {
+      // Only display if all filters are selected
+      if (!allFiltersSelected()) {
+        gamesContainer.classList.add('hidden');
+        statusDiv.textContent = "Please select all 4 filters to view games";
+        statusDiv.className = "loading";
+        return;
+      }
+
+      const selectedSportsbook = sportsbookSelect.value.toLowerCase();
+      const selectedSport = sportSelect.value.toLowerCase();
+      const selectedGameKey = gameSelect.value;
+      const selectedMarket = marketSelect.value;
+      
+      filteredGames = allGames.filter(game => {
+        // Filter by sportsbook
+        const matchesSportsbook = game.sportsbook === selectedSportsbook;
+        
+        // Filter by sport
+        const matchesSport = game.sport === selectedSport;
+        
+        // Filter by specific game
+        const matchesGame = game.key === selectedGameKey;
+        
+        // Filter by market
+        let matchesMarket = false;
+        if (game.data.outcomes) {
+          matchesMarket = Object.values(game.data.outcomes).some(outcome => {
+            const marketName = outcome.outcome_name || 'Moneyline';
+            return marketName === selectedMarket;
+          });
+        }
+        
+        return matchesSportsbook && matchesSport && matchesGame && matchesMarket;
+      });
+      
+      displayGames(filteredGames);
+    }
+
+    // Display games in the UI
+    function displayGames(games) {
+      gamesContainer.innerHTML = '';
+      
+      if (games.length === 0) {
+        statusDiv.textContent = "No games found matching your exact filters";
+        statusDiv.className = "loading";
+        gamesContainer.classList.add('hidden');
+        return;
+      }
+      
+      statusDiv.textContent = `Found ${games.length} game(s) matching your criteria`;
+      statusDiv.className = "";
+      gamesContainer.classList.remove('hidden');
+      
+      games.forEach(game => {
+        const gameCard = createGameCard(game);
+        gamesContainer.appendChild(gameCard);
+      });
+    }
+
+    // Create game card HTML with additional game info
+    function createGameCard(game) {
+      const card = document.createElement('div');
+      card.className = 'game-card';
+      
+      const gameData = game.data;
+      const homeTeam = gameData.home_team || 'Home Team';
+      const awayTeam = gameData.away_team || 'Away Team';
+      const displayName = game.displayName || `${awayTeam} @ ${homeTeam}`;
+      
+      // Get additional game info
+      const gameName = gameData.game || displayName;
+      const gameTime = gameData.info?.when || 'Time not specified';
+      const gameLink = gameData.info?.link || '#';
+      const universalId = gameData.universal_game_id || 'N/A';
+      
+      card.innerHTML = `
+        <div class="game-header">
+          🏈 ${displayName}
+          <small style="float: right; color: #666;">
+            ${game.sportsbook} • ${game.sport.toUpperCase()} • ${marketSelect.value}
+          </small>
+        </div>
+        
+        <div class="game-info">
+          <div class="game-info-row">
+            <span class="game-info-label">Game:</span>
+            <span class="game-info-value">${gameName}</span>
+          </div>
+          <div class="game-info-row">
+            <span class="game-info-label">When:</span>
+            <span class="game-info-value">${gameTime}</span>
+          </div>
+          <div class="game-info-row">
+            <span class="game-info-label">Home Team:</span>
+            <span class="game-info-value">${homeTeam}</span>
+          </div>
+          <div class="game-info-row">
+            <span class="game-info-label">Away Team:</span>
+            <span class="game-info-value">${awayTeam}</span>
+          </div>
+          <div class="game-info-row">
+            <span class="game-info-label">Universal ID:</span>
+            <span class="game-info-value">${universalId}</span>
+          </div>
+          <div class="game-info-row">
+            <span class="game-info-label">Sportsbook Link:</span>
+            <span class="game-info-value">
+              <a href="${gameLink}" target="_blank" class="bet-link">Bet Now</a>
+            </span>
+          </div>
+        </div>
+        
+        <div class="markets">
+          ${createMarketsHTML(gameData)}
+        </div>
+        
+        <div style="margin-top: 10px; font-size: 12px; color: #888;">
+          Last update: ${new Date(game.timestamp).toLocaleString()}
+          ${game.messageType ? ` • ${game.messageType}` : ''}
+        </div>
+      `;
+      
+      return card;
+    }
+
+    // Create markets HTML based on the actual data structure
+    function createMarketsHTML(gameData) {
+      const outcomes = gameData.outcomes;
+      const selectedMarket = marketSelect.value;
+      
+      if (!outcomes || Object.keys(outcomes).length === 0) {
+        return '<div class="market">No betting markets available</div>';
+      }
+      
+      // Group outcomes by market type
+      const markets = {};
+      Object.entries(outcomes).forEach(([outcomeKey, outcome]) => {
+        // Extract market name from outcome key (e.g., "Tracy Cortez Moneyline" -> "Moneyline")
+        const marketName = outcome.outcome_name || outcomeKey.split(' ').pop() || 'Market';
+        
+        // Only include the selected market
+        if (marketName === selectedMarket) {
+          if (!markets[marketName]) {
+            markets[marketName] = [];
+          }
+          
+          markets[marketName].push({
+            target: outcome.outcome_target || outcomeKey.split(' ').slice(0, -1).join(' '),
+            odds: outcome.odds || 'N/A',
+            link: outcome.link,
+            outcome_name: outcome.outcome_name,
+            outcome_line: outcome.outcome_line,
+            outcome_over_under: outcome.outcome_over_under
+          });
+        }
+      });
+      
+      // Create HTML for each market (should only be one since we filtered)
+      return Object.entries(markets).map(([marketName, marketOutcomes]) => `
+        <div class="market">
+          <strong>${marketName}:</strong>
+          ${marketOutcomes.map(outcome => `
+            <div class="outcome">
+              <span class="team">
+                ${outcome.target}
+                ${outcome.link ? `<a href="${outcome.link}" target="_blank" class="bet-link">Bet</a>` : ''}
+              </span>
+              <span class="odds">${outcome.odds}</span>
+            </div>
+            ${outcome.outcome_line ? `<div style="font-size: 12px; color: #666;">Line: ${outcome.outcome_line}</div>` : ''}
+            ${outcome.outcome_over_under ? `<div style="font-size: 12px; color: #666;">Over/Under: ${outcome.outcome_over_under}</div>` : ''}
+          `).join('')}
+        </div>
+      `).join('');
+    }
+
+    // Event Listeners
+    loadGamesBtn.addEventListener('click', filterAndDisplayGames);
+
+    // Auto-update when filters change
+    sportsbookSelect.addEventListener('change', () => {
+      updateGameDropdown();
+      gamesContainer.classList.add('hidden');
+      statusDiv.textContent = "Select all 4 filters to view games";
+    });
+
+    sportSelect.addEventListener('change', () => {
+      updateGameDropdown();
+      gamesContainer.classList.add('hidden');
+      statusDiv.textContent = "Select all 4 filters to view games";
+    });
+
+    gameSelect.addEventListener('change', () => {
+      updateMarketDropdown();
+      gamesContainer.classList.add('hidden');
+      statusDiv.textContent = "Select all 4 filters to view games";
+    });
+
+    marketSelect.addEventListener('change', () => {
+      updateButtonState();
+      gamesContainer.classList.add('hidden');
+      statusDiv.textContent = "Select all 4 filters to view games";
+    });
+
+    // Initialize button state
+    updateButtonState();
+
+    // Load games when page loads
+    loadAllGames();
+  </script>
+</body>

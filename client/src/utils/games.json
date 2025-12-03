@@ -1,0 +1,4241 @@
+{
+    "Toronto Raptors vs Houston Rockets, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:30 PM",
+        "game": "Toronto Raptors vs Houston Rockets, 2025-10-29, 06",
+        "orig_teams": "TOR Raptors vs HOU Rockets",
+        "universal_id": "ef80e08ea21d",
+        "sport": "NBA"
+    },
+    "Boston Celtics vs Cleveland Cavaliers, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:00 PM",
+        "game": "Boston Celtics vs Cleveland Cavaliers, 2025-10-29, 07",
+        "orig_teams": "BOS Celtics vs CLE Cavaliers",
+        "universal_id": "d407011972bf",
+        "sport": "NBA"
+    },
+    "Detroit Pistons vs Orlando Magic, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:00 PM",
+        "game": "Detroit Pistons vs Orlando Magic, 2025-10-29, 07",
+        "orig_teams": "DET Pistons vs ORL Magic",
+        "universal_id": "44e714b00b4a",
+        "sport": "NBA"
+    },
+    "Brooklyn Nets vs Atlanta Hawks, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:30 PM",
+        "game": "Brooklyn Nets vs Atlanta Hawks, 2025-10-29, 07",
+        "orig_teams": "BKN Nets vs ATL Hawks",
+        "universal_id": "a172dbfac25a",
+        "sport": "NBA"
+    },
+    "Chicago Bulls vs Sacramento Kings, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Chicago Bulls vs Sacramento Kings, 2025-10-29, 08",
+        "orig_teams": "CHI Bulls vs SAC Kings",
+        "universal_id": "9993f2bffac2",
+        "sport": "NBA"
+    },
+    "Dallas Mavericks vs Indiana Pacers, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:30 PM",
+        "game": "Dallas Mavericks vs Indiana Pacers, 2025-10-29, 08",
+        "orig_teams": "DAL Mavericks vs IND Pacers",
+        "universal_id": "888aceec451f",
+        "sport": "NBA"
+    },
+    "Denver Nuggets vs New Orleans Pelicans, 2025-10-29, 09": {
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Denver Nuggets vs New Orleans Pelicans, 2025-10-29, 09",
+        "orig_teams": "DEN Nuggets vs NO Pelicans",
+        "universal_id": "e28b79ea7cad",
+        "sport": "NBA"
+    },
+    "Utah Jazz vs Portland Trail Blazers, 2025-10-29, 09": {
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Utah Jazz vs Portland Trail Blazers, 2025-10-29, 09",
+        "orig_teams": "UTA Jazz vs POR Trail Blazers",
+        "universal_id": "49cd69abbd48",
+        "sport": "NBA"
+    },
+    "Minnesota Timberwolves vs Los Angeles Lakers, 2025-10-29, 09": {
+        "when": "2025-10-29, 09:30 PM",
+        "game": "Minnesota Timberwolves vs Los Angeles Lakers, 2025-10-29, 09",
+        "orig_teams": "MIN Timberwolves vs LA Lakers",
+        "universal_id": "6f6b2e047cdf",
+        "sport": "NBA"
+    },
+    "Phoenix Suns vs Memphis Grizzlies, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Phoenix Suns vs Memphis Grizzlies, 2025-10-29, 10",
+        "orig_teams": "PHO Suns vs MEM Grizzlies",
+        "universal_id": "98b37229e857",
+        "sport": "NBA"
+    },
+    "New York Knicks vs Cleveland Cavaliers, 2025-12-25, 12": {
+        "when": "2025-12-25, 12:00 PM",
+        "game": "New York Knicks vs Cleveland Cavaliers, 2025-12-25, 12",
+        "orig_teams": "NY Knicks vs CLE Cavaliers",
+        "universal_id": "10145290df6a",
+        "sport": "NBA"
+    },
+    "Oklahoma City Thunder vs San Antonio Spurs, 2025-12-25, 02": {
+        "when": "2025-12-25, 02:30 PM",
+        "game": "Oklahoma City Thunder vs San Antonio Spurs, 2025-12-25, 02",
+        "orig_teams": "OKC Thunder vs SA Spurs",
+        "universal_id": "7503522e2deb",
+        "sport": "NBA"
+    },
+    "Golden State Warriors vs Dallas Mavericks, 2025-12-25, 05": {
+        "when": "2025-12-25, 05:00 PM",
+        "game": "Golden State Warriors vs Dallas Mavericks, 2025-12-25, 05",
+        "orig_teams": "GS Warriors vs DAL Mavericks",
+        "universal_id": "5ac9686e9449",
+        "sport": "NBA"
+    },
+    "Los Angeles Lakers vs Houston Rockets, 2025-12-25, 08": {
+        "when": "2025-12-25, 08:00 PM",
+        "game": "Los Angeles Lakers vs Houston Rockets, 2025-12-25, 08",
+        "orig_teams": "LA Lakers vs HOU Rockets",
+        "universal_id": "c13bd42b5875",
+        "sport": "NBA"
+    },
+    "Denver Nuggets vs Minnesota Timberwolves, 2025-12-25, 10": {
+        "when": "2025-12-25, 10:30 PM",
+        "game": "Denver Nuggets vs Minnesota Timberwolves, 2025-12-25, 10",
+        "orig_teams": "DEN Nuggets vs MIN Timberwolves",
+        "universal_id": "c7884b5b601b",
+        "sport": "NBA"
+    },
+    "Atlanta Hawks vs Milwaukee Bucks, 2026-01-19, 01": {
+        "when": "2026-01-19, 01:00 PM",
+        "game": "Atlanta Hawks vs Milwaukee Bucks, 2026-01-19, 01",
+        "orig_teams": "ATL Hawks vs MIL Bucks",
+        "universal_id": "754ae48d5e38",
+        "sport": "NBA"
+    },
+    "Cleveland Cavaliers vs Oklahoma City Thunder, 2026-01-19, 02": {
+        "when": "2026-01-19, 02:30 PM",
+        "game": "Cleveland Cavaliers vs Oklahoma City Thunder, 2026-01-19, 02",
+        "orig_teams": "CLE Cavaliers vs OKC Thunder",
+        "universal_id": "9c358b2ade67",
+        "sport": "NBA"
+    },
+    "New York Knicks vs Dallas Mavericks, 2026-01-19, 05": {
+        "when": "2026-01-19, 05:00 PM",
+        "game": "New York Knicks vs Dallas Mavericks, 2026-01-19, 05",
+        "orig_teams": "NY Knicks vs DAL Mavericks",
+        "universal_id": "5b11bfcebbd8",
+        "sport": "NBA"
+    },
+    "Detroit Pistons vs Boston Celtics, 2026-01-19, 08": {
+        "when": "2026-01-19, 08:00 PM",
+        "game": "Detroit Pistons vs Boston Celtics, 2026-01-19, 08",
+        "orig_teams": "DET Pistons vs BOS Celtics",
+        "universal_id": "6bc77039277a",
+        "sport": "NBA"
+    },
+    "Columbus Blue Jackets vs Toronto Maple Leafs, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:40 PM",
+        "game": "Columbus Blue Jackets vs Toronto Maple Leafs, 2025-10-29, 07",
+        "orig_teams": "CBJ Blue Jackets vs TOR Maple Leafs",
+        "universal_id": "d5e5a7fd47fd",
+        "sport": "NHL"
+    },
+    "Augsburg vs Dortmund, 2025-10-31, 03": {
+        "when": "2025-10-31, 03:30 PM",
+        "game": "Augsburg vs Dortmund, 2025-10-31, 03",
+        "orig_teams": "Augsburg vs Dortmund",
+        "universal_id": "ab1036849359",
+        "sport": "Bundesliga"
+    },
+    "Heidenheim vs Eintracht Frankfurt, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 AM",
+        "game": "Heidenheim vs Eintracht Frankfurt, 2025-11-01, 10",
+        "orig_teams": "FC Heidenheim vs Eintracht Frankfurt",
+        "universal_id": "2efec1339fe0",
+        "sport": "Bundesliga"
+    },
+    "Leipzig vs Stuttgart, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 AM",
+        "game": "Leipzig vs Stuttgart, 2025-11-01, 10",
+        "orig_teams": "RB Leipzig vs Stuttgart",
+        "universal_id": "a0786cf51a1d",
+        "sport": "Bundesliga"
+    },
+    "Mainz vs Werder Bremen, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 AM",
+        "game": "Mainz vs Werder Bremen, 2025-11-01, 10",
+        "orig_teams": "Mainz vs Werder Bremen",
+        "universal_id": "c12c894a61e6",
+        "sport": "Bundesliga"
+    },
+    "FC Union Berlin vs Freiburg, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 AM",
+        "game": "FC Union Berlin vs Freiburg, 2025-11-01, 10",
+        "orig_teams": "Union Berlin vs Freiburg",
+        "universal_id": "20a0ff9eaf2f",
+        "sport": "Bundesliga"
+    },
+    "St Pauli vs Mgladbach, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 AM",
+        "game": "St Pauli vs Mgladbach, 2025-11-01, 10",
+        "orig_teams": "St Pauli vs Monchengladbach",
+        "universal_id": "0d6c32308027",
+        "sport": "Bundesliga"
+    },
+    "Bayern Munich vs Leverkusen, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:30 PM",
+        "game": "Bayern Munich vs Leverkusen, 2025-11-01, 01",
+        "orig_teams": "Bayern Munchen vs Leverkusen",
+        "universal_id": "86442ca5655c",
+        "sport": "Bundesliga"
+    },
+    "FC Koln vs Hamburg, 2025-11-02, 09": {
+        "when": "2025-11-02, 09:30 AM",
+        "game": "FC Koln vs Hamburg, 2025-11-02, 09",
+        "orig_teams": "Cologne vs Hamburg",
+        "universal_id": "3545c56d9c4a",
+        "sport": "Bundesliga"
+    },
+    "Wolfsburg vs Hoffenheim, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:30 AM",
+        "game": "Wolfsburg vs Hoffenheim, 2025-11-02, 11",
+        "orig_teams": "Wolfsburg vs Hoffenheim",
+        "universal_id": "f6c1949fba95",
+        "sport": "Bundesliga"
+    },
+    "Werder Bremen vs Wolfsburg, 2025-11-07, 02": {
+        "when": "2025-11-07, 02:30 PM",
+        "game": "Werder Bremen vs Wolfsburg, 2025-11-07, 02",
+        "orig_teams": "Werder Bremen vs Wolfsburg",
+        "universal_id": "4f05e1298513",
+        "sport": "Bundesliga"
+    },
+    "Leverkusen vs Heidenheim, 2025-11-08, 09": {
+        "when": "2025-11-08, 09:30 AM",
+        "game": "Leverkusen vs Heidenheim, 2025-11-08, 09",
+        "orig_teams": "Leverkusen vs FC Heidenheim",
+        "universal_id": "98ef650f2b1a",
+        "sport": "Bundesliga"
+    },
+    "Hamburg vs Dortmund, 2025-11-08, 09": {
+        "when": "2025-11-08, 09:30 AM",
+        "game": "Hamburg vs Dortmund, 2025-11-08, 09",
+        "orig_teams": "Hamburg vs Dortmund",
+        "universal_id": "86c33c936375",
+        "sport": "Bundesliga"
+    },
+    "FC Union Berlin vs Bayern Munich, 2025-11-08, 09": {
+        "when": "2025-11-08, 09:30 AM",
+        "game": "FC Union Berlin vs Bayern Munich, 2025-11-08, 09",
+        "orig_teams": "Union Berlin vs Bayern Munchen",
+        "universal_id": "1f3fd96f9e1c",
+        "sport": "Bundesliga"
+    },
+    "Hoffenheim vs Leipzig, 2025-11-08, 09": {
+        "when": "2025-11-08, 09:30 AM",
+        "game": "Hoffenheim vs Leipzig, 2025-11-08, 09",
+        "orig_teams": "Hoffenheim vs RB Leipzig",
+        "universal_id": "0244ee37c098",
+        "sport": "Bundesliga"
+    },
+    "Mgladbach vs FC Koln, 2025-11-08, 12": {
+        "when": "2025-11-08, 12:30 PM",
+        "game": "Mgladbach vs FC Koln, 2025-11-08, 12",
+        "orig_teams": "Monchengladbach vs Cologne",
+        "universal_id": "8e3eb5a9e2ca",
+        "sport": "Bundesliga"
+    },
+    "Freiburg vs St Pauli, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:30 AM",
+        "game": "Freiburg vs St Pauli, 2025-11-09, 09",
+        "orig_teams": "Freiburg vs St Pauli",
+        "universal_id": "d57664346dcf",
+        "sport": "Bundesliga"
+    },
+    "Stuttgart vs Augsburg, 2025-11-09, 11": {
+        "when": "2025-11-09, 11:30 AM",
+        "game": "Stuttgart vs Augsburg, 2025-11-09, 11",
+        "orig_teams": "Stuttgart vs Augsburg",
+        "universal_id": "e3094fdd215b",
+        "sport": "Bundesliga"
+    },
+    "Eintracht Frankfurt vs Mainz, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:30 PM",
+        "game": "Eintracht Frankfurt vs Mainz, 2025-11-09, 01",
+        "orig_teams": "Eintracht Frankfurt vs Mainz",
+        "universal_id": "d499f2942c2a",
+        "sport": "Bundesliga"
+    },
+    "Los Angeles FC vs Austin FC, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:30 PM",
+        "game": "Los Angeles FC vs Austin FC, 2025-10-29, 10",
+        "orig_teams": "LAFC vs Austin FC",
+        "universal_id": "e8e110fb0fa4",
+        "sport": "MLS"
+    },
+    "New York City FC vs Charlotte FC, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "New York City FC vs Charlotte FC, 2025-11-01, 03",
+        "orig_teams": "New York City FC vs Charlotte FC",
+        "universal_id": "0e8b69fe5fc9",
+        "sport": "MLS"
+    },
+    "Chicago Fire FC vs Philadelphia Union, 2025-11-01, 05": {
+        "when": "2025-11-01, 05:30 PM",
+        "game": "Chicago Fire FC vs Philadelphia Union, 2025-11-01, 05",
+        "orig_teams": "Chicago Fire vs Philadelphia Union",
+        "universal_id": "c9a7a732e46b",
+        "sport": "MLS"
+    },
+    "Nashville SC vs Inter Miami CF, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Nashville SC vs Inter Miami CF, 2025-11-01, 07",
+        "orig_teams": "Nashville SC vs Inter Miami",
+        "universal_id": "3ae8e90b5ca1",
+        "sport": "MLS"
+    },
+    "FC Dallas vs Vancouver Whitecaps FC, 2025-11-01, 09": {
+        "when": "2025-11-01, 09:30 PM",
+        "game": "FC Dallas vs Vancouver Whitecaps FC, 2025-11-01, 09",
+        "orig_teams": "FC Dallas vs Vancouver Whitecaps",
+        "universal_id": "aa68d8acc3da",
+        "sport": "MLS"
+    },
+    "Portland Timbers vs San Diego FC, 2025-11-01, 09": {
+        "when": "2025-11-01, 09:30 PM",
+        "game": "Portland Timbers vs San Diego FC, 2025-11-01, 09",
+        "orig_teams": "Portland Timbers vs San Diego FC",
+        "universal_id": "481d36a5aeef",
+        "sport": "MLS"
+    },
+    "Columbus Crew vs FC Cincinnati, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:30 PM",
+        "game": "Columbus Crew vs FC Cincinnati, 2025-11-02, 06",
+        "orig_teams": "Columbus Crew vs FC Cincinnati",
+        "universal_id": "adb2aa946d29",
+        "sport": "MLS"
+    },
+    "Seattle Sounders FC vs Minnesota United FC, 2025-11-03, 10": {
+        "when": "2025-11-03, 10:45 PM",
+        "game": "Seattle Sounders FC vs Minnesota United FC, 2025-11-03, 10",
+        "orig_teams": "Seattle Sounders vs Minnesota Utd",
+        "universal_id": "8d8bd3536275",
+        "sport": "MLS"
+    },
+    "Lorient vs Paris Saint Germain, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 PM",
+        "game": "Lorient vs Paris Saint Germain, 2025-10-29, 02",
+        "orig_teams": "Lorient vs Paris St-Germain",
+        "universal_id": "c2a343f7af34",
+        "sport": "Ligue 1"
+    },
+    "Metz vs Lens, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 PM",
+        "game": "Metz vs Lens, 2025-10-29, 02",
+        "orig_teams": "Metz vs Lens",
+        "universal_id": "22fb1b9c7cc0",
+        "sport": "Ligue 1"
+    },
+    "Nice vs Lille, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 PM",
+        "game": "Nice vs Lille, 2025-10-29, 02",
+        "orig_teams": "Nice vs Lille",
+        "universal_id": "0fd225153a47",
+        "sport": "Ligue 1"
+    },
+    "Le Havre vs Brest, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 PM",
+        "game": "Le Havre vs Brest, 2025-10-29, 02",
+        "orig_teams": "Le Havre vs Stade Brest",
+        "universal_id": "ba5936f2bff9",
+        "sport": "Ligue 1"
+    },
+    "Marseille vs Angers, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:05 PM",
+        "game": "Marseille vs Angers, 2025-10-29, 04",
+        "orig_teams": "Marseille vs Angers",
+        "universal_id": "fbf664f4c691",
+        "sport": "Ligue 1"
+    },
+    "Strasbourg vs Auxerre, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:05 PM",
+        "game": "Strasbourg vs Auxerre, 2025-10-29, 04",
+        "orig_teams": "Strasbourg vs Auxerre",
+        "universal_id": "ba75bbaea723",
+        "sport": "Ligue 1"
+    },
+    "Nantes vs Monaco, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:05 PM",
+        "game": "Nantes vs Monaco, 2025-10-29, 04",
+        "orig_teams": "Nantes vs Monaco",
+        "universal_id": "c1e14f203b63",
+        "sport": "Ligue 1"
+    },
+    "Paris vs Lyon, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:05 PM",
+        "game": "Paris vs Lyon, 2025-10-29, 04",
+        "orig_teams": "Paris FC vs Lyon",
+        "universal_id": "9e7c40cc4fc1",
+        "sport": "Ligue 1"
+    },
+    "Toulouse vs Rennes, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:05 PM",
+        "game": "Toulouse vs Rennes, 2025-10-29, 04",
+        "orig_teams": "Toulouse vs Stade Rennes",
+        "universal_id": "ca52b8960bee",
+        "sport": "Ligue 1"
+    },
+    "Paris Saint Germain vs Nice, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Paris Saint Germain vs Nice, 2025-11-01, 12",
+        "orig_teams": "Paris St-Germain vs Nice",
+        "universal_id": "1b13e4ff6b85",
+        "sport": "Ligue 1"
+    },
+    "Monaco vs Paris, 2025-11-01, 02": {
+        "when": "2025-11-01, 02:00 PM",
+        "game": "Monaco vs Paris, 2025-11-01, 02",
+        "orig_teams": "Monaco vs Paris FC",
+        "universal_id": "fecfffd7efc9",
+        "sport": "Ligue 1"
+    },
+    "Auxerre vs Marseille, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:05 PM",
+        "game": "Auxerre vs Marseille, 2025-11-01, 04",
+        "orig_teams": "Auxerre vs Marseille",
+        "universal_id": "107a2c7ecef1",
+        "sport": "Ligue 1"
+    },
+    "Rennes vs Strasbourg, 2025-11-02, 09": {
+        "when": "2025-11-02, 09:00 AM",
+        "game": "Rennes vs Strasbourg, 2025-11-02, 09",
+        "orig_teams": "Stade Rennes vs Strasbourg",
+        "universal_id": "63fef7a5313b",
+        "sport": "Ligue 1"
+    },
+    "Lille vs Angers, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:15 AM",
+        "game": "Lille vs Angers, 2025-11-02, 11",
+        "orig_teams": "Lille vs Angers",
+        "universal_id": "c1923850f7c6",
+        "sport": "Ligue 1"
+    },
+    "Lens vs Lorient, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:15 AM",
+        "game": "Lens vs Lorient, 2025-11-02, 11",
+        "orig_teams": "Lens vs Lorient",
+        "universal_id": "3b632f6e34a8",
+        "sport": "Ligue 1"
+    },
+    "Nantes vs Metz, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:15 AM",
+        "game": "Nantes vs Metz, 2025-11-02, 11",
+        "orig_teams": "Nantes vs Metz",
+        "universal_id": "ca5238116f67",
+        "sport": "Ligue 1"
+    },
+    "Toulouse vs Le Havre, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:15 AM",
+        "game": "Toulouse vs Le Havre, 2025-11-02, 11",
+        "orig_teams": "Toulouse vs Le Havre",
+        "universal_id": "18ef2f42ca31",
+        "sport": "Ligue 1"
+    },
+    "Brest vs Lyon, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:45 PM",
+        "game": "Brest vs Lyon, 2025-11-02, 02",
+        "orig_teams": "Stade Brest vs Lyon",
+        "universal_id": "681f734af31a",
+        "sport": "Ligue 1"
+    },
+    "Getafe vs Girona, 2025-10-31, 04": {
+        "when": "2025-10-31, 04:00 PM",
+        "game": "Getafe vs Girona, 2025-10-31, 04",
+        "orig_teams": "Getafe vs Girona",
+        "universal_id": "a8b073f37bf8",
+        "sport": "La Liga"
+    },
+    "Villarreal vs Rayo Vallecano, 2025-11-01, 09": {
+        "when": "2025-11-01, 09:00 AM",
+        "game": "Villarreal vs Rayo Vallecano, 2025-11-01, 09",
+        "orig_teams": "Villarreal vs Vallecano",
+        "universal_id": "beea3de49f67",
+        "sport": "La Liga"
+    },
+    "Atletico Madrid vs Sevilla, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:15 AM",
+        "game": "Atletico Madrid vs Sevilla, 2025-11-01, 11",
+        "orig_teams": "Atletico Madrid vs Sevilla",
+        "universal_id": "db5baa04aaa4",
+        "sport": "La Liga"
+    },
+    "Real Sociedad vs Athletic Bilbao, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:30 PM",
+        "game": "Real Sociedad vs Athletic Bilbao, 2025-11-01, 01",
+        "orig_teams": "Real Sociedad vs Athletic Bilbao",
+        "universal_id": "8288889db486",
+        "sport": "La Liga"
+    },
+    "Real Madrid vs Valencia, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Real Madrid vs Valencia, 2025-11-01, 04",
+        "orig_teams": "Real Madrid vs Valencia",
+        "universal_id": "bbe7d6a806f9",
+        "sport": "La Liga"
+    },
+    "Levante vs Celta Vigo, 2025-11-02, 08": {
+        "when": "2025-11-02, 08:00 AM",
+        "game": "Levante vs Celta Vigo, 2025-11-02, 08",
+        "orig_teams": "Levante vs Celta Vigo",
+        "universal_id": "380335707b6c",
+        "sport": "La Liga"
+    },
+    "Alaves vs Espanyol, 2025-11-02, 10": {
+        "when": "2025-11-02, 10:15 AM",
+        "game": "Alaves vs Espanyol, 2025-11-02, 10",
+        "orig_teams": "Alaves vs Espanyol",
+        "universal_id": "343cfb000162",
+        "sport": "La Liga"
+    },
+    "Barcelona vs Elche, 2025-11-02, 12": {
+        "when": "2025-11-02, 12:30 PM",
+        "game": "Barcelona vs Elche, 2025-11-02, 12",
+        "orig_teams": "Barcelona vs Elche",
+        "universal_id": "1e905b57347d",
+        "sport": "La Liga"
+    },
+    "Betis vs Mallorca, 2025-11-02, 03": {
+        "when": "2025-11-02, 03:00 PM",
+        "game": "Betis vs Mallorca, 2025-11-02, 03",
+        "orig_teams": "Real Betis vs Mallorca",
+        "universal_id": "ef5d1e9aa12b",
+        "sport": "La Liga"
+    },
+    "Real Oviedo vs Osasuna, 2025-11-03, 03": {
+        "when": "2025-11-03, 03:00 PM",
+        "game": "Real Oviedo vs Osasuna, 2025-11-03, 03",
+        "orig_teams": "Real Oviedo vs Osasuna",
+        "universal_id": "e273a802510f",
+        "sport": "La Liga"
+    },
+    "Elche vs Real Sociedad, 2025-11-07, 03": {
+        "when": "2025-11-07, 03:00 PM",
+        "game": "Elche vs Real Sociedad, 2025-11-07, 03",
+        "orig_teams": "Elche vs Real Sociedad",
+        "universal_id": "35e37268c2ef",
+        "sport": "La Liga"
+    },
+    "Girona vs Alaves, 2025-11-08, 08": {
+        "when": "2025-11-08, 08:00 AM",
+        "game": "Girona vs Alaves, 2025-11-08, 08",
+        "orig_teams": "Girona vs Alaves",
+        "universal_id": "6486eb79f9cf",
+        "sport": "La Liga"
+    },
+    "Sevilla vs Osasuna, 2025-11-08, 10": {
+        "when": "2025-11-08, 10:15 AM",
+        "game": "Sevilla vs Osasuna, 2025-11-08, 10",
+        "orig_teams": "Sevilla vs Osasuna",
+        "universal_id": "5bca63a4d20d",
+        "sport": "La Liga"
+    },
+    "Atletico Madrid vs Levante, 2025-11-08, 12": {
+        "when": "2025-11-08, 12:30 PM",
+        "game": "Atletico Madrid vs Levante, 2025-11-08, 12",
+        "orig_teams": "Atletico Madrid vs Levante",
+        "universal_id": "2a8c84dbe392",
+        "sport": "La Liga"
+    },
+    "Espanyol vs Villarreal, 2025-11-08, 03": {
+        "when": "2025-11-08, 03:00 PM",
+        "game": "Espanyol vs Villarreal, 2025-11-08, 03",
+        "orig_teams": "Espanyol vs Villarreal",
+        "universal_id": "45a35b073b7e",
+        "sport": "La Liga"
+    },
+    "Athletic Bilbao vs Real Oviedo, 2025-11-09, 08": {
+        "when": "2025-11-09, 08:00 AM",
+        "game": "Athletic Bilbao vs Real Oviedo, 2025-11-09, 08",
+        "orig_teams": "Athletic Bilbao vs Real Oviedo",
+        "universal_id": "3721b6d0b8da",
+        "sport": "La Liga"
+    },
+    "Rayo Vallecano vs Real Madrid, 2025-11-09, 10": {
+        "when": "2025-11-09, 10:15 AM",
+        "game": "Rayo Vallecano vs Real Madrid, 2025-11-09, 10",
+        "orig_teams": "Vallecano vs Real Madrid",
+        "universal_id": "66a95bced0bc",
+        "sport": "La Liga"
+    },
+    "Valencia vs Betis, 2025-11-09, 12": {
+        "when": "2025-11-09, 12:30 PM",
+        "game": "Valencia vs Betis, 2025-11-09, 12",
+        "orig_teams": "Valencia vs Real Betis",
+        "universal_id": "c9ee3bd9a4a6",
+        "sport": "La Liga"
+    },
+    "Mallorca vs Getafe, 2025-11-09, 12": {
+        "when": "2025-11-09, 12:30 PM",
+        "game": "Mallorca vs Getafe, 2025-11-09, 12",
+        "orig_teams": "Mallorca vs Getafe",
+        "universal_id": "33e931068e5f",
+        "sport": "La Liga"
+    },
+    "Celta Vigo vs Barcelona, 2025-11-09, 03": {
+        "when": "2025-11-09, 03:00 PM",
+        "game": "Celta Vigo vs Barcelona, 2025-11-09, 03",
+        "orig_teams": "Celta Vigo vs Barcelona",
+        "universal_id": "0ab79da90cac",
+        "sport": "La Liga"
+    },
+    "Roma vs Parma, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Roma vs Parma, 2025-10-29, 01",
+        "orig_teams": "AS Roma vs Parma",
+        "universal_id": "70a22da74b47",
+        "sport": "Serie A"
+    },
+    "Juventus vs Udinese, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Juventus vs Udinese, 2025-10-29, 01",
+        "orig_teams": "Juventus vs Udinese",
+        "universal_id": "84b136c19fc6",
+        "sport": "Serie A"
+    },
+    "Como vs Verona, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Como vs Verona, 2025-10-29, 01",
+        "orig_teams": "Como vs Verona",
+        "universal_id": "dd18dd8e7e4c",
+        "sport": "Serie A"
+    },
+    "Inter Milan vs Fiorentina, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:45 PM",
+        "game": "Inter Milan vs Fiorentina, 2025-10-29, 03",
+        "orig_teams": "Inter Milan vs Fiorentina",
+        "universal_id": "06b42ff6b82f",
+        "sport": "Serie A"
+    },
+    "Bologna vs Torino, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:45 PM",
+        "game": "Bologna vs Torino, 2025-10-29, 03",
+        "orig_teams": "Bologna vs Torino",
+        "universal_id": "0172693c29a8",
+        "sport": "Serie A"
+    },
+    "Genoa vs Cremonese, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:45 PM",
+        "game": "Genoa vs Cremonese, 2025-10-29, 03",
+        "orig_teams": "Genoa vs Cremonese",
+        "universal_id": "869e632f339a",
+        "sport": "Serie A"
+    },
+    "Cagliari vs Sassuolo, 2025-10-30, 01": {
+        "when": "2025-10-30, 01:30 PM",
+        "game": "Cagliari vs Sassuolo, 2025-10-30, 01",
+        "orig_teams": "Cagliari vs Sassuolo",
+        "universal_id": "27412fd097c9",
+        "sport": "Serie A"
+    },
+    "Pisa vs Lazio, 2025-10-30, 03": {
+        "when": "2025-10-30, 03:45 PM",
+        "game": "Pisa vs Lazio, 2025-10-30, 03",
+        "orig_teams": "Pisa vs Lazio",
+        "universal_id": "632b81159f34",
+        "sport": "Serie A"
+    },
+    "Udinese vs Atalanta, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:00 AM",
+        "game": "Udinese vs Atalanta, 2025-11-01, 10",
+        "orig_teams": "Udinese vs Atalanta",
+        "universal_id": "466ddeec1c9e",
+        "sport": "Serie A"
+    },
+    "Napoli vs Como, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:00 PM",
+        "game": "Napoli vs Como, 2025-11-01, 01",
+        "orig_teams": "Napoli vs Como",
+        "universal_id": "6a1486ad0617",
+        "sport": "Serie A"
+    },
+    "Cremonese vs Juventus, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:45 PM",
+        "game": "Cremonese vs Juventus, 2025-11-01, 03",
+        "orig_teams": "Cremonese vs Juventus",
+        "universal_id": "601952defb21",
+        "sport": "Serie A"
+    },
+    "Verona vs Inter Milan, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:30 AM",
+        "game": "Verona vs Inter Milan, 2025-11-02, 06",
+        "orig_teams": "Verona vs Inter Milan",
+        "universal_id": "450c07a8c4bf",
+        "sport": "Serie A"
+    },
+    "Fiorentina vs US Lecce, 2025-11-02, 09": {
+        "when": "2025-11-02, 09:00 AM",
+        "game": "Fiorentina vs US Lecce, 2025-11-02, 09",
+        "orig_teams": "Fiorentina vs Lecce",
+        "universal_id": "170e6432d041",
+        "sport": "Serie A"
+    },
+    "Torino vs Pisa, 2025-11-02, 09": {
+        "when": "2025-11-02, 09:00 AM",
+        "game": "Torino vs Pisa, 2025-11-02, 09",
+        "orig_teams": "Torino vs Pisa",
+        "universal_id": "591919805d84",
+        "sport": "Serie A"
+    },
+    "Parma vs Bologna, 2025-11-02, 12": {
+        "when": "2025-11-02, 12:00 PM",
+        "game": "Parma vs Bologna, 2025-11-02, 12",
+        "orig_teams": "Parma vs Bologna",
+        "universal_id": "44185174c014",
+        "sport": "Serie A"
+    },
+    "AC Milan vs Roma, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:45 PM",
+        "game": "AC Milan vs Roma, 2025-11-02, 02",
+        "orig_teams": "AC Milan vs AS Roma",
+        "universal_id": "4aa71b1fd5cd",
+        "sport": "Serie A"
+    },
+    "Sassuolo vs Genoa, 2025-11-03, 12": {
+        "when": "2025-11-03, 12:30 PM",
+        "game": "Sassuolo vs Genoa, 2025-11-03, 12",
+        "orig_teams": "Sassuolo vs Genoa",
+        "universal_id": "57c9913f62a3",
+        "sport": "Serie A"
+    },
+    "Lazio vs Cagliari, 2025-11-03, 02": {
+        "when": "2025-11-03, 02:45 PM",
+        "game": "Lazio vs Cagliari, 2025-11-03, 02",
+        "orig_teams": "Lazio vs Cagliari",
+        "universal_id": "2d189a1b77a1",
+        "sport": "Serie A"
+    },
+    "Slavia Prague vs Arsenal, 2025-11-04, 12": {
+        "when": "2025-11-04, 12:45 PM",
+        "game": "Slavia Prague vs Arsenal, 2025-11-04, 12",
+        "orig_teams": "Slavia Prague vs Arsenal",
+        "universal_id": "027fa724db29",
+        "sport": "Champions League"
+    },
+    "Napoli vs Eintracht Frankfurt, 2025-11-04, 12": {
+        "when": "2025-11-04, 12:45 PM",
+        "game": "Napoli vs Eintracht Frankfurt, 2025-11-04, 12",
+        "orig_teams": "Napoli vs Eintracht Frankfurt",
+        "universal_id": "d4c489d82091",
+        "sport": "Champions League"
+    },
+    "Atletico Madrid vs Saint Gilloise, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Atletico Madrid vs Saint Gilloise, 2025-11-04, 03",
+        "orig_teams": "Atletico Madrid vs Saint Gilloise",
+        "universal_id": "be151edf3df7",
+        "sport": "Champions League"
+    },
+    "Tottenham vs Copenhagen, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Tottenham vs Copenhagen, 2025-11-04, 03",
+        "orig_teams": "Tottenham vs FC Copenhagen",
+        "universal_id": "25ab9fce5e47",
+        "sport": "Champions League"
+    },
+    "Liverpool vs Real Madrid, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Liverpool vs Real Madrid, 2025-11-04, 03",
+        "orig_teams": "Liverpool vs Real Madrid",
+        "universal_id": "785f19feface",
+        "sport": "Champions League"
+    },
+    "Juventus vs Sporting Lisbon, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Juventus vs Sporting Lisbon, 2025-11-04, 03",
+        "orig_teams": "Juventus vs Sporting Lisbon",
+        "universal_id": "94a085c413d8",
+        "sport": "Champions League"
+    },
+    "Paris Saint Germain vs Bayern Munich, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Paris Saint Germain vs Bayern Munich, 2025-11-04, 03",
+        "orig_teams": "Paris St-Germain vs Bayern Munchen",
+        "universal_id": "dede963e83aa",
+        "sport": "Champions League"
+    },
+    "Olympiakos vs PSV Eindhoven, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Olympiakos vs PSV Eindhoven, 2025-11-04, 03",
+        "orig_teams": "Olympiakos vs PSV Eindhoven",
+        "universal_id": "b41e8df70aad",
+        "sport": "Champions League"
+    },
+    "Bodo Glimt vs Monaco, 2025-11-04, 03": {
+        "when": "2025-11-04, 03:00 PM",
+        "game": "Bodo Glimt vs Monaco, 2025-11-04, 03",
+        "orig_teams": "Bodo Glimt vs Monaco",
+        "universal_id": "2fb314417227",
+        "sport": "Champions League"
+    },
+    "Qarabag vs Chelsea, 2025-11-05, 12": {
+        "when": "2025-11-05, 12:45 PM",
+        "game": "Qarabag vs Chelsea, 2025-11-05, 12",
+        "orig_teams": "FK Qarabag vs Chelsea",
+        "universal_id": "de32900e83b9",
+        "sport": "Champions League"
+    },
+    "Pafos FC vs Villarreal, 2025-11-05, 12": {
+        "when": "2025-11-05, 12:45 PM",
+        "game": "Pafos FC vs Villarreal, 2025-11-05, 12",
+        "orig_teams": "Pafos FC vs Villarreal",
+        "universal_id": "1789bf5f4ffe",
+        "sport": "Champions League"
+    },
+    "Club Brugge vs Barcelona, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Club Brugge vs Barcelona, 2025-11-05, 03",
+        "orig_teams": "Club Brugge vs Barcelona",
+        "universal_id": "3756a12fe52e",
+        "sport": "Champions League"
+    },
+    "Manchester City vs Dortmund, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Manchester City vs Dortmund, 2025-11-05, 03",
+        "orig_teams": "Man City vs Dortmund",
+        "universal_id": "b626b4474364",
+        "sport": "Champions League"
+    },
+    "Newcastle vs Athletic Bilbao, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Newcastle vs Athletic Bilbao, 2025-11-05, 03",
+        "orig_teams": "Newcastle vs Athletic Bilbao",
+        "universal_id": "c46833f5c645",
+        "sport": "Champions League"
+    },
+    "Ajax vs Galatasaray, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Ajax vs Galatasaray, 2025-11-05, 03",
+        "orig_teams": "Ajax vs Galatasaray",
+        "universal_id": "f82d6b80b2b5",
+        "sport": "Champions League"
+    },
+    "Benfica vs Leverkusen, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Benfica vs Leverkusen, 2025-11-05, 03",
+        "orig_teams": "Benfica vs Leverkusen",
+        "universal_id": "c51693720218",
+        "sport": "Champions League"
+    },
+    "Inter Milan vs Kayrat Almaty, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Inter Milan vs Kayrat Almaty, 2025-11-05, 03",
+        "orig_teams": "Inter Milan vs Kayrat Almaty",
+        "universal_id": "10669b0c2c84",
+        "sport": "Champions League"
+    },
+    "Marseille vs Atalanta, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Marseille vs Atalanta, 2025-11-05, 03",
+        "orig_teams": "Marseille vs Atalanta",
+        "universal_id": "532d55dee73b",
+        "sport": "Champions League"
+    },
+    "Burnley vs Arsenal, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:00 AM",
+        "game": "Burnley vs Arsenal, 2025-11-01, 11",
+        "orig_teams": "Burnley vs Arsenal",
+        "universal_id": "7d1ed44297c5",
+        "sport": "EPL"
+    },
+    "Liverpool vs Aston Villa, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Liverpool vs Aston Villa, 2025-11-01, 04",
+        "orig_teams": "Liverpool vs Aston Villa",
+        "universal_id": "6d63b4d3afcd",
+        "sport": "EPL"
+    },
+    "Everton vs Fulham, 2025-11-08, 10": {
+        "when": "2025-11-08, 10:00 AM",
+        "game": "Everton vs Fulham, 2025-11-08, 10",
+        "orig_teams": "Everton vs Fulham",
+        "universal_id": "4dcc4e850a07",
+        "sport": "EPL"
+    },
+    "Aston Villa vs Bournemouth, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:00 AM",
+        "game": "Aston Villa vs Bournemouth, 2025-11-09, 09",
+        "orig_teams": "Aston Villa vs Bournemouth",
+        "universal_id": "9daff2974be9",
+        "sport": "EPL"
+    },
+    "Crystal Palace vs Brighton, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:00 AM",
+        "game": "Crystal Palace vs Brighton, 2025-11-09, 09",
+        "orig_teams": "Crystal Palace vs Brighton",
+        "universal_id": "5518cadbf509",
+        "sport": "EPL"
+    },
+    "Tottenham Hotspur vs Manchester United, 2025-11-08, 07": {
+        "when": "2025-11-08, 07:30 AM",
+        "game": "Tottenham Hotspur vs Manchester United, 2025-11-08, 07",
+        "orig_teams": "Tottenham vs Man Utd",
+        "universal_id": "bbb9ae4df1da",
+        "sport": "EPL"
+    },
+    "West Ham United vs Newcastle United, 2025-11-02, 09": {
+        "when": "2025-11-02, 09:00 AM",
+        "game": "West Ham United vs Newcastle United, 2025-11-02, 09",
+        "orig_teams": "West Ham vs Newcastle",
+        "universal_id": "951e6565e483",
+        "sport": "EPL"
+    },
+    "Tottenham Hotspur vs Chelsea, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:30 PM",
+        "game": "Tottenham Hotspur vs Chelsea, 2025-11-01, 01",
+        "orig_teams": "Tottenham vs Chelsea",
+        "universal_id": "2ea9935f7367",
+        "sport": "EPL"
+    },
+    "Chelsea vs Wolverhampton, 2025-11-08, 03": {
+        "when": "2025-11-08, 03:00 PM",
+        "game": "Chelsea vs Wolverhampton, 2025-11-08, 03",
+        "orig_teams": "Chelsea vs Wolves",
+        "universal_id": "2d22588e210e",
+        "sport": "EPL"
+    },
+    "Manchester City vs Liverpool, 2025-11-09, 11": {
+        "when": "2025-11-09, 11:30 AM",
+        "game": "Manchester City vs Liverpool, 2025-11-09, 11",
+        "orig_teams": "Man City vs Liverpool",
+        "universal_id": "2f8cee8b1c45",
+        "sport": "EPL"
+    },
+    "Nottingham Forest vs Leeds, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:00 AM",
+        "game": "Nottingham Forest vs Leeds, 2025-11-09, 09",
+        "orig_teams": "Nottingham Forest vs Leeds",
+        "universal_id": "37470acaa663",
+        "sport": "EPL"
+    },
+    "Brentford vs Newcastle United, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:00 AM",
+        "game": "Brentford vs Newcastle United, 2025-11-09, 09",
+        "orig_teams": "Brentford vs Newcastle",
+        "universal_id": "7805d4284ad4",
+        "sport": "EPL"
+    },
+    "West Ham United vs Burnley, 2025-11-08, 10": {
+        "when": "2025-11-08, 10:00 AM",
+        "game": "West Ham United vs Burnley, 2025-11-08, 10",
+        "orig_teams": "West Ham vs Burnley",
+        "universal_id": "4c9b7ca33423",
+        "sport": "EPL"
+    },
+    "Sunderland vs Arsenal, 2025-11-08, 12": {
+        "when": "2025-11-08, 12:30 PM",
+        "game": "Sunderland vs Arsenal, 2025-11-08, 12",
+        "orig_teams": "Sunderland vs Arsenal",
+        "universal_id": "940b73da4fb1",
+        "sport": "EPL"
+    },
+    "Fulham vs Wolverhampton, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:00 AM",
+        "game": "Fulham vs Wolverhampton, 2025-11-01, 11",
+        "orig_teams": "Fulham vs Wolves",
+        "universal_id": "32dd60e68be0",
+        "sport": "EPL"
+    },
+    "Sunderland vs Everton, 2025-11-03, 03": {
+        "when": "2025-11-03, 03:00 PM",
+        "game": "Sunderland vs Everton, 2025-11-03, 03",
+        "orig_teams": "Sunderland vs Everton",
+        "universal_id": "cef23b3ad94a",
+        "sport": "EPL"
+    },
+    "Manchester City vs Bournemouth, 2025-11-02, 11": {
+        "when": "2025-11-02, 11:30 AM",
+        "game": "Manchester City vs Bournemouth, 2025-11-02, 11",
+        "orig_teams": "Man City vs Bournemouth",
+        "universal_id": "b6c5ea2c73a7",
+        "sport": "EPL"
+    },
+    "Crystal Palace vs Brentford, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:00 AM",
+        "game": "Crystal Palace vs Brentford, 2025-11-01, 11",
+        "orig_teams": "Crystal Palace vs Brentford",
+        "universal_id": "7bdd5bfa83e1",
+        "sport": "EPL"
+    },
+    "Brighton vs Leeds, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:00 AM",
+        "game": "Brighton vs Leeds, 2025-11-01, 11",
+        "orig_teams": "Brighton vs Leeds",
+        "universal_id": "d7145d7b8e34",
+        "sport": "EPL"
+    },
+    "Nottingham Forest vs Manchester United, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:00 AM",
+        "game": "Nottingham Forest vs Manchester United, 2025-11-01, 11",
+        "orig_teams": "Nottingham Forest vs Man Utd",
+        "universal_id": "6441719255f8",
+        "sport": "EPL"
+    },
+    "Los Angeles Dodgers vs Toronto Blue Jays, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Los Angeles Dodgers vs Toronto Blue Jays, 2025-10-29, 08",
+        "orig_teams": "LA Dodgers vs TOR Blue Jays",
+        "universal_id": "2f0276204716",
+        "sport": "MLB"
+    },
+    "Sporting Lisbon vs Alverca, 2025-10-31, 04": {
+        "when": "2025-10-31, 04:15 PM",
+        "game": "Sporting Lisbon vs Alverca, 2025-10-31, 04",
+        "orig_teams": "Sporting Lisbon vs Alverca",
+        "universal_id": "19223e8a4616",
+        "sport": "Primeira Liga"
+    },
+    "Madeira vs Famalicao, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:30 AM",
+        "game": "Madeira vs Famalicao, 2025-11-01, 11",
+        "orig_teams": "Nacional Madeira vs FC Famalicao",
+        "universal_id": "d1917f107796",
+        "sport": "Primeira Liga"
+    },
+    "Casa Pia vs Estrela, 2025-11-01, 02": {
+        "when": "2025-11-01, 02:00 PM",
+        "game": "Casa Pia vs Estrela, 2025-11-01, 02",
+        "orig_teams": "Casa Pia vs CF Estrela da Amadora",
+        "universal_id": "7efb44014087",
+        "sport": "Primeira Liga"
+    },
+    "Rio Ave vs Estoril, 2025-11-01, 02": {
+        "when": "2025-11-01, 02:00 PM",
+        "game": "Rio Ave vs Estoril, 2025-11-01, 02",
+        "orig_teams": "Rio Ave vs Estoril",
+        "universal_id": "65d486e8e200",
+        "sport": "Primeira Liga"
+    },
+    "Vitoria Guimaraes vs Benfica, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:30 PM",
+        "game": "Vitoria Guimaraes vs Benfica, 2025-11-01, 04",
+        "orig_teams": "Vitoria Guimaraes vs Benfica",
+        "universal_id": "efaccb253378",
+        "sport": "Primeira Liga"
+    },
+    "AVS vs Tondela, 2025-11-02, 10": {
+        "when": "2025-11-02, 10:30 AM",
+        "game": "AVS vs Tondela, 2025-11-02, 10",
+        "orig_teams": "AVS Futebol SAD vs CD Tondela",
+        "universal_id": "0ec01d25a5e6",
+        "sport": "Primeira Liga"
+    },
+    "Arouca vs Moreirense, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Arouca vs Moreirense, 2025-11-02, 01",
+        "orig_teams": "Arouca vs Moreirense",
+        "universal_id": "9ab33889e092",
+        "sport": "Primeira Liga"
+    },
+    "Porto vs Braga, 2025-11-02, 03": {
+        "when": "2025-11-02, 03:30 PM",
+        "game": "Porto vs Braga, 2025-11-02, 03",
+        "orig_teams": "Porto vs Braga",
+        "universal_id": "01c354c9a3f2",
+        "sport": "Primeira Liga"
+    },
+    "Gil Vicente vs Santa Clara, 2025-11-03, 03": {
+        "when": "2025-11-03, 03:45 PM",
+        "game": "Gil Vicente vs Santa Clara, 2025-11-03, 03",
+        "orig_teams": "Gil Vicente vs CD Santa Clara",
+        "universal_id": "1f17d8005380",
+        "sport": "Primeira Liga"
+    },
+    "Chengdu vs Henan, 2025-10-31, 07": {
+        "when": "2025-10-31, 07:35 AM",
+        "game": "Chengdu vs Henan, 2025-10-31, 07",
+        "orig_teams": "Chengdu Rongcheng vs Henan Songshan Longmen",
+        "universal_id": "6349bd9b8a8d",
+        "sport": "CSL"
+    },
+    "Shanghai Shenhua vs Shenzhen, 2025-10-31, 08": {
+        "when": "2025-10-31, 08:00 AM",
+        "game": "Shanghai Shenhua vs Shenzhen, 2025-10-31, 08",
+        "orig_teams": "Shanghai Shenhua vs Shenzhen Peng City",
+        "universal_id": "9efa4956375e",
+        "sport": "CSL"
+    },
+    "Qingdao Manatee vs Wuhan Three Towns, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:30 AM",
+        "game": "Qingdao Manatee vs Wuhan Three Towns, 2025-11-02, 02",
+        "orig_teams": "Qingdao Hainiu vs Wuhan Three Towns",
+        "universal_id": "73b8cc5aa4fd",
+        "sport": "CSL"
+    },
+    "Meizhou Hakka vs Dalian, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:35 AM",
+        "game": "Meizhou Hakka vs Dalian, 2025-11-01, 07",
+        "orig_teams": "Meizhou Hakka vs Dalian Yingbo",
+        "universal_id": "ff3b1b9992a6",
+        "sport": "CSL"
+    },
+    "Yunnan Yukun vs Qingdao West Coast, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:35 AM",
+        "game": "Yunnan Yukun vs Qingdao West Coast, 2025-11-02, 06",
+        "orig_teams": "Yunnan Yukun vs Qingdao West Coast",
+        "universal_id": "ff407101e138",
+        "sport": "CSL"
+    },
+    "Shandong vs Tianjin Tiger, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 AM",
+        "game": "Shandong vs Tianjin Tiger, 2025-11-01, 03",
+        "orig_teams": "Shandong Taishan vs Tianjin Jinmen Tiger",
+        "universal_id": "6dc4401ffc4f",
+        "sport": "CSL"
+    },
+    "Changchun Yatai vs Beijing Guoan, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 AM",
+        "game": "Changchun Yatai vs Beijing Guoan, 2025-11-01, 03",
+        "orig_teams": "Changchun Yatai vs Beijing Guoan",
+        "universal_id": "1bda302c071f",
+        "sport": "CSL"
+    },
+    "Shanghai Port vs Zhejiang FC, 2025-10-31, 06": {
+        "when": "2025-10-31, 06:00 AM",
+        "game": "Shanghai Port vs Zhejiang FC, 2025-10-31, 06",
+        "orig_teams": "Shanghai Port vs Zhejiang FC",
+        "universal_id": "076dc5e08975",
+        "sport": "CSL"
+    },
+    "Fluminense vs Ceara, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 PM",
+        "game": "Fluminense vs Ceara, 2025-10-29, 06",
+        "orig_teams": "Fluminense vs Ceara CE",
+        "universal_id": "79ac3e4dc6d9",
+        "sport": "Brazil Serie A"
+    },
+    "Cruzeiro vs Vitoria, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:00 PM",
+        "game": "Cruzeiro vs Vitoria, 2025-11-01, 03",
+        "orig_teams": "Cruzeiro vs Vitoria Salvador",
+        "universal_id": "f6ae40a5c9ae",
+        "sport": "Brazil Serie A"
+    },
+    "Santos vs Fortaleza, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:00 PM",
+        "game": "Santos vs Fortaleza, 2025-11-01, 03",
+        "orig_teams": "Santos vs Fortaleza CE",
+        "universal_id": "1a54784c0827",
+        "sport": "Brazil Serie A"
+    },
+    "Mirassol vs Botafogo, 2025-11-01, 05": {
+        "when": "2025-11-01, 05:00 PM",
+        "game": "Mirassol vs Botafogo, 2025-11-01, 05",
+        "orig_teams": "Mirassol vs Botafogo RJ",
+        "universal_id": "398b08c96037",
+        "sport": "Brazil Serie A"
+    },
+    "Flamengo vs Recife, 2025-11-01, 08": {
+        "when": "2025-11-01, 08:00 PM",
+        "game": "Flamengo vs Recife, 2025-11-01, 08",
+        "orig_teams": "Flamengo vs Sport Recife",
+        "universal_id": "b82db88f6b65",
+        "sport": "Brazil Serie A"
+    },
+    "Bahia vs Bragantino, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:00 PM",
+        "game": "Bahia vs Bragantino, 2025-11-02, 02",
+        "orig_teams": "Bahia vs RB Bragantino",
+        "universal_id": "415309d4cc8a",
+        "sport": "Brazil Serie A"
+    },
+    "Corinthians vs Gremio, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:00 PM",
+        "game": "Corinthians vs Gremio, 2025-11-02, 02",
+        "orig_teams": "Corinthians vs Gremio Porto Alegre",
+        "universal_id": "81e72ce346c3",
+        "sport": "Brazil Serie A"
+    },
+    "Internacional vs Atletico Mineiro, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:30 PM",
+        "game": "Internacional vs Atletico Mineiro, 2025-11-02, 04",
+        "orig_teams": "Internacional RS vs Atletico Mineiro",
+        "universal_id": "7b6dcdd15cfb",
+        "sport": "Brazil Serie A"
+    },
+    "Juventude vs Palmeiras, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:30 PM",
+        "game": "Juventude vs Palmeiras, 2025-11-02, 04",
+        "orig_teams": "Juventude vs Palmeiras",
+        "universal_id": "5e81f4afb533",
+        "sport": "Brazil Serie A"
+    },
+    "Vasco da Gama vs Sao Paulo, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:30 PM",
+        "game": "Vasco da Gama vs Sao Paulo, 2025-11-02, 06",
+        "orig_teams": "Vasco da Gama vs Sao Paulo",
+        "universal_id": "05890257925e",
+        "sport": "Brazil Serie A"
+    },
+    "Miami Dolphins vs Baltimore Ravens, 2025-10-30, 08": {
+        "when": "2025-10-30, 08:15 PM",
+        "game": "Miami Dolphins vs Baltimore Ravens, 2025-10-30, 08",
+        "orig_teams": "MIA Dolphins vs BAL Ravens",
+        "universal_id": "3c54037704d0",
+        "sport": "NFL"
+    },
+    "Detroit Lions vs Minnesota Vikings, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Detroit Lions vs Minnesota Vikings, 2025-11-02, 01",
+        "orig_teams": "DET Lions vs MIN Vikings",
+        "universal_id": "2edbd5126a50",
+        "sport": "NFL"
+    },
+    "Tennessee Titans vs Los Angeles Chargers, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Tennessee Titans vs Los Angeles Chargers, 2025-11-02, 01",
+        "orig_teams": "TEN Titans vs LA Chargers",
+        "universal_id": "9f2bf8d66a6c",
+        "sport": "NFL"
+    },
+    "New England Patriots vs Atlanta Falcons, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "New England Patriots vs Atlanta Falcons, 2025-11-02, 01",
+        "orig_teams": "NE Patriots vs ATL Falcons",
+        "universal_id": "000fb7e977aa",
+        "sport": "NFL"
+    },
+    "Green Bay Packers vs Carolina Panthers, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Green Bay Packers vs Carolina Panthers, 2025-11-02, 01",
+        "orig_teams": "GB Packers vs CAR Panthers",
+        "universal_id": "cb5189287946",
+        "sport": "NFL"
+    },
+    "Pittsburgh Steelers vs Indianapolis Colts, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Pittsburgh Steelers vs Indianapolis Colts, 2025-11-02, 01",
+        "orig_teams": "PIT Steelers vs IND Colts",
+        "universal_id": "a284c1b4c664",
+        "sport": "NFL"
+    },
+    "Houston Texans vs Denver Broncos, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Houston Texans vs Denver Broncos, 2025-11-02, 01",
+        "orig_teams": "HOU Texans vs DEN Broncos",
+        "universal_id": "01ac7fff918b",
+        "sport": "NFL"
+    },
+    "New York Giants vs San Francisco 49ers, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "New York Giants vs San Francisco 49ers, 2025-11-02, 01",
+        "orig_teams": "NY Giants vs SF 49ers",
+        "universal_id": "9d2c1fff169e",
+        "sport": "NFL"
+    },
+    "Cincinnati Bengals vs Chicago Bears, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Cincinnati Bengals vs Chicago Bears, 2025-11-02, 01",
+        "orig_teams": "CIN Bengals vs CHI Bears",
+        "universal_id": "725f5a2b5f4d",
+        "sport": "NFL"
+    },
+    "Los Angeles Rams vs New Orleans Saints, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:05 PM",
+        "game": "Los Angeles Rams vs New Orleans Saints, 2025-11-02, 04",
+        "orig_teams": "LA Rams vs NO Saints",
+        "universal_id": "d51bd6f2e52e",
+        "sport": "NFL"
+    },
+    "Las Vegas Raiders vs Jacksonville Jaguars, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:05 PM",
+        "game": "Las Vegas Raiders vs Jacksonville Jaguars, 2025-11-02, 04",
+        "orig_teams": "LV Raiders vs JAX Jaguars",
+        "universal_id": "f2fd30192f39",
+        "sport": "NFL"
+    },
+    "Buffalo Bills vs Kansas City Chiefs, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:25 PM",
+        "game": "Buffalo Bills vs Kansas City Chiefs, 2025-11-02, 04",
+        "orig_teams": "BUF Bills vs KC Chiefs",
+        "universal_id": "461fed3e0c06",
+        "sport": "NFL"
+    },
+    "Washington Commanders vs Seattle Seahawks, 2025-11-02, 08": {
+        "when": "2025-11-02, 08:20 PM",
+        "game": "Washington Commanders vs Seattle Seahawks, 2025-11-02, 08",
+        "orig_teams": "WAS Commanders vs SEA Seahawks",
+        "universal_id": "0f491e2ee83d",
+        "sport": "NFL"
+    },
+    "Dallas Cowboys vs Arizona Cardinals, 2025-11-03, 08": {
+        "when": "2025-11-03, 08:15 PM",
+        "game": "Dallas Cowboys vs Arizona Cardinals, 2025-11-03, 08",
+        "orig_teams": "DAL Cowboys vs ARI Cardinals",
+        "universal_id": "1f62a6a36bc0",
+        "sport": "NFL"
+    },
+    "Denver Broncos vs Las Vegas Raiders, 2025-11-06, 08": {
+        "when": "2025-11-06, 08:15 PM",
+        "game": "Denver Broncos vs Las Vegas Raiders, 2025-11-06, 08",
+        "orig_teams": "DEN Broncos vs LV Raiders",
+        "universal_id": "9ade8bcb1472",
+        "sport": "NFL"
+    },
+    "Indianapolis Colts vs Atlanta Falcons, 2025-11-09, 09": {
+        "when": "2025-11-09, 09:30 AM",
+        "game": "Indianapolis Colts vs Atlanta Falcons, 2025-11-09, 09",
+        "orig_teams": "IND Colts vs ATL Falcons",
+        "universal_id": "f7d0560bed24",
+        "sport": "NFL"
+    },
+    "Minnesota Vikings vs Baltimore Ravens, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Minnesota Vikings vs Baltimore Ravens, 2025-11-09, 01",
+        "orig_teams": "MIN Vikings vs BAL Ravens",
+        "universal_id": "68610da679eb",
+        "sport": "NFL"
+    },
+    "Miami Dolphins vs Buffalo Bills, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Miami Dolphins vs Buffalo Bills, 2025-11-09, 01",
+        "orig_teams": "MIA Dolphins vs BUF Bills",
+        "universal_id": "32c652dd22f9",
+        "sport": "NFL"
+    },
+    "New York Jets vs Cleveland Browns, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "New York Jets vs Cleveland Browns, 2025-11-09, 01",
+        "orig_teams": "NY Jets vs CLE Browns",
+        "universal_id": "0494deb3c5c5",
+        "sport": "NFL"
+    },
+    "Tampa Bay Buccaneers vs New England Patriots, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Tampa Bay Buccaneers vs New England Patriots, 2025-11-09, 01",
+        "orig_teams": "TB Buccaneers vs NE Patriots",
+        "universal_id": "a430c8e743ec",
+        "sport": "NFL"
+    },
+    "Houston Texans vs Jacksonville Jaguars, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Houston Texans vs Jacksonville Jaguars, 2025-11-09, 01",
+        "orig_teams": "HOU Texans vs JAX Jaguars",
+        "universal_id": "0e9d009b4bed",
+        "sport": "NFL"
+    },
+    "Chicago Bears vs New York Giants, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Chicago Bears vs New York Giants, 2025-11-09, 01",
+        "orig_teams": "CHI Bears vs NY Giants",
+        "universal_id": "3efd37cf9137",
+        "sport": "NFL"
+    },
+    "Carolina Panthers vs New Orleans Saints, 2025-11-09, 01": {
+        "when": "2025-11-09, 01:00 PM",
+        "game": "Carolina Panthers vs New Orleans Saints, 2025-11-09, 01",
+        "orig_teams": "CAR Panthers vs NO Saints",
+        "universal_id": "40e58f33e19d",
+        "sport": "NFL"
+    },
+    "Seattle Seahawks vs Arizona Cardinals, 2025-11-09, 04": {
+        "when": "2025-11-09, 04:05 PM",
+        "game": "Seattle Seahawks vs Arizona Cardinals, 2025-11-09, 04",
+        "orig_teams": "SEA Seahawks vs ARI Cardinals",
+        "universal_id": "dc29b00928a4",
+        "sport": "NFL"
+    },
+    "Washington Commanders vs Detroit Lions, 2025-11-09, 04": {
+        "when": "2025-11-09, 04:25 PM",
+        "game": "Washington Commanders vs Detroit Lions, 2025-11-09, 04",
+        "orig_teams": "WAS Commanders vs DET Lions",
+        "universal_id": "af15952d7998",
+        "sport": "NFL"
+    },
+    "San Francisco 49ers vs Los Angeles Rams, 2025-11-09, 04": {
+        "when": "2025-11-09, 04:25 PM",
+        "game": "San Francisco 49ers vs Los Angeles Rams, 2025-11-09, 04",
+        "orig_teams": "SF 49ers vs LA Rams",
+        "universal_id": "fe48db29b102",
+        "sport": "NFL"
+    },
+    "Los Angeles Chargers vs Pittsburgh Steelers, 2025-11-09, 08": {
+        "when": "2025-11-09, 08:20 PM",
+        "game": "Los Angeles Chargers vs Pittsburgh Steelers, 2025-11-09, 08",
+        "orig_teams": "LA Chargers vs PIT Steelers",
+        "universal_id": "f1a09be66c02",
+        "sport": "NFL"
+    },
+    "Green Bay Packers vs Philadelphia Eagles, 2025-11-10, 08": {
+        "when": "2025-11-10, 08:15 PM",
+        "game": "Green Bay Packers vs Philadelphia Eagles, 2025-11-10, 08",
+        "orig_teams": "GB Packers vs PHI Eagles",
+        "universal_id": "f612deb2b6d6",
+        "sport": "NFL"
+    },
+    "Tennessee Blue Raiders vs Jacksonville State Gamecocks, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:30 PM",
+        "game": "Tennessee Blue Raiders vs Jacksonville State Gamecocks, 2025-10-29, 07",
+        "orig_teams": "Middle Tennessee vs Jacksonville State",
+        "universal_id": "bf9f9160d52f",
+        "sport": "NCAAF"
+    },
+    "Missouri State Bears vs Florida International Panthers, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Missouri State Bears vs Florida International Panthers, 2025-10-29, 08",
+        "orig_teams": "Missouri State vs FIU",
+        "universal_id": "d0d0d2b27e02",
+        "sport": "NCAAF"
+    },
+    "San Antonio Roadrunners vs Tulane Green Wave, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:30 PM",
+        "game": "San Antonio Roadrunners vs Tulane Green Wave, 2025-10-30, 07",
+        "orig_teams": "UTSA vs Tulane",
+        "universal_id": "1b942cd39aac",
+        "sport": "NCAAF"
+    },
+    "Carolina Chanticleers vs Marshall Thundering Herd, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:30 PM",
+        "game": "Carolina Chanticleers vs Marshall Thundering Herd, 2025-10-30, 07",
+        "orig_teams": "Coastal Carolina vs Marshall",
+        "universal_id": "9274cb9a0037",
+        "sport": "NCAAF"
+    },
+    "Rice Owls vs Memphis Tigers, 2025-10-31, 07": {
+        "when": "2025-10-31, 07:00 PM",
+        "game": "Rice Owls vs Memphis Tigers, 2025-10-31, 07",
+        "orig_teams": "Rice vs Memphis",
+        "universal_id": "a13f199e3688",
+        "sport": "NCAAF"
+    },
+    "Syracuse Orange vs North Carolina Tar Heels, 2025-10-31, 07": {
+        "when": "2025-10-31, 07:30 PM",
+        "game": "Syracuse Orange vs North Carolina Tar Heels, 2025-10-31, 07",
+        "orig_teams": "Syracuse vs North Carolina",
+        "universal_id": "ddd103865e61",
+        "sport": "NCAAF"
+    },
+    "Louisiana Bulldogs vs Sam Houston Bearkats, 2025-10-31, 08": {
+        "when": "2025-10-31, 08:00 PM",
+        "game": "Louisiana Bulldogs vs Sam Houston Bearkats, 2025-10-31, 08",
+        "orig_teams": "Louisiana Tech vs Sam Houston",
+        "universal_id": "786cc00ff07a",
+        "sport": "NCAAF"
+    },
+    "Ohio State Buckeyes vs Pennsylvania State Nittany Lions, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Ohio State Buckeyes vs Pennsylvania State Nittany Lions, 2025-11-01, 12",
+        "orig_teams": "Ohio State vs Penn State",
+        "universal_id": "c12cdb0321ad",
+        "sport": "NCAAF"
+    },
+    "Texas Longhorns vs Vanderbilt Commodores, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Texas Longhorns vs Vanderbilt Commodores, 2025-11-01, 12",
+        "orig_teams": "Texas vs Vanderbilt",
+        "universal_id": "22ffcc8e20e7",
+        "sport": "NCAAF"
+    },
+    "Southern Methodist Mustangs vs Miami Hurricanes, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Southern Methodist Mustangs vs Miami Hurricanes, 2025-11-01, 12",
+        "orig_teams": "SMU vs Miami FL",
+        "universal_id": "043b7a60a287",
+        "sport": "NCAAF"
+    },
+    "Houston Cougars vs Virginia Mountaineers, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Houston Cougars vs Virginia Mountaineers, 2025-11-01, 12",
+        "orig_teams": "Houston vs West Virginia",
+        "universal_id": "03c4ccefdbf1",
+        "sport": "NCAAF"
+    },
+    "Southern Illinois Fighting Illini vs Rutgers Scarlet Knights, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Southern Illinois Fighting Illini vs Rutgers Scarlet Knights, 2025-11-01, 12",
+        "orig_teams": "Illinois vs Rutgers",
+        "universal_id": "de268f68fcf5",
+        "sport": "NCAAF"
+    },
+    "North Texas Mean Green vs Naval Academy Midshipmen, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "North Texas Mean Green vs Naval Academy Midshipmen, 2025-11-01, 12",
+        "orig_teams": "North Texas vs Navy",
+        "universal_id": "ed73418d8b64",
+        "sport": "NCAAF"
+    },
+    "Connecticut Huskies vs Alabama Blazers, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Connecticut Huskies vs Alabama Blazers, 2025-11-01, 12",
+        "orig_teams": "UConn vs UAB",
+        "universal_id": "087cf55356d3",
+        "sport": "NCAAF"
+    },
+    "Clemson Tigers vs Duke Blue Devils, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Clemson Tigers vs Duke Blue Devils, 2025-11-01, 12",
+        "orig_teams": "Clemson vs Duke",
+        "universal_id": "5bc4ed8aea43",
+        "sport": "NCAAF"
+    },
+    "Iowa State Cyclones vs Arizona State Sun Devils, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Iowa State Cyclones vs Arizona State Sun Devils, 2025-11-01, 12",
+        "orig_teams": "Iowa State vs Arizona State",
+        "universal_id": "eeeaad1d8ba0",
+        "sport": "NCAAF"
+    },
+    "Baylor Bears vs Central Florida Knights, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Baylor Bears vs Central Florida Knights, 2025-11-01, 12",
+        "orig_teams": "Baylor vs UCF",
+        "universal_id": "e2313c507220",
+        "sport": "NCAAF"
+    },
+    "Air Force Falcons vs Army Black Knights, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Air Force Falcons vs Army Black Knights, 2025-11-01, 12",
+        "orig_teams": "Air Force vs Army",
+        "universal_id": "d05c109945dc",
+        "sport": "NCAAF"
+    },
+    "Bowling Green Falcons vs Buffalo Bulls, 2025-11-01, 12": {
+        "when": "2025-11-01, 12:00 PM",
+        "game": "Bowling Green Falcons vs Buffalo Bulls, 2025-11-01, 12",
+        "orig_teams": "Bowling Green vs Buffalo",
+        "universal_id": "f746a4ebdbbd",
+        "sport": "NCAAF"
+    },
+    "Temple Owls vs East Carolina Pirates, 2025-11-01, 02": {
+        "when": "2025-11-01, 02:00 PM",
+        "game": "Temple Owls vs East Carolina Pirates, 2025-11-01, 02",
+        "orig_teams": "Temple vs East Carolina",
+        "universal_id": "a2c612d94030",
+        "sport": "NCAAF"
+    },
+    "Virginia Hokies vs Louisville Cardinals, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:00 PM",
+        "game": "Virginia Hokies vs Louisville Cardinals, 2025-11-01, 03",
+        "orig_teams": "Virginia Tech vs Louisville",
+        "universal_id": "3e6fe7a911f4",
+        "sport": "NCAAF"
+    },
+    "UNLV Runnin' Rebels vs New Mexico Lobos, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:00 PM",
+        "game": "UNLV Runnin' Rebels vs New Mexico Lobos, 2025-11-01, 03",
+        "orig_teams": "UNLV vs New Mexico",
+        "universal_id": "68269f9d731c",
+        "sport": "NCAAF"
+    },
+    "Florida Gators vs Georgia Bulldogs, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Florida Gators vs Georgia Bulldogs, 2025-11-01, 03",
+        "orig_teams": "Florida vs Georgia Bulldogs",
+        "universal_id": "d8ed0a96c5ed",
+        "sport": "NCAAF"
+    },
+    "Kansas State Wildcats vs Texas Red Raiders, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Kansas State Wildcats vs Texas Red Raiders, 2025-11-01, 03",
+        "orig_teams": "Kansas State vs Texas Tech",
+        "universal_id": "71c1bf4eea11",
+        "sport": "NCAAF"
+    },
+    "Maryland Terrapins vs Indiana Hoosiers, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Maryland Terrapins vs Indiana Hoosiers, 2025-11-01, 03",
+        "orig_teams": "Maryland vs Indiana",
+        "universal_id": "0c4284ed3e2b",
+        "sport": "NCAAF"
+    },
+    "Boston Eagles vs Notre Dame Fighting Irish, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Boston Eagles vs Notre Dame Fighting Irish, 2025-11-01, 03",
+        "orig_teams": "Boston College vs Notre Dame",
+        "universal_id": "758f6189979d",
+        "sport": "NCAAF"
+    },
+    "Stanford Cardinal vs Pittsburgh Panthers, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Stanford Cardinal vs Pittsburgh Panthers, 2025-11-01, 03",
+        "orig_teams": "Stanford vs Pittsburgh",
+        "universal_id": "96657b9cc3f7",
+        "sport": "NCAAF"
+    },
+    "Boise State Broncos vs Fresno State Bulldogs, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Boise State Broncos vs Fresno State Bulldogs, 2025-11-01, 03",
+        "orig_teams": "Boise State vs Fresno State",
+        "universal_id": "c8c47800303e",
+        "sport": "NCAAF"
+    },
+    "Louisiana Warhawks vs Old Dominion Monarchs, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Louisiana Warhawks vs Old Dominion Monarchs, 2025-11-01, 03",
+        "orig_teams": "ULM vs Old Dominion",
+        "universal_id": "de6031c9ba5c",
+        "sport": "NCAAF"
+    },
+    "Kentucky Hilltoppers vs New Mexico State Aggies, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Kentucky Hilltoppers vs New Mexico State Aggies, 2025-11-01, 03",
+        "orig_teams": "Western Kentucky vs New Mexico State",
+        "universal_id": "e10d85d2ed16",
+        "sport": "NCAAF"
+    },
+    "Liberty Flames vs Delaware Blue Hens, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Liberty Flames vs Delaware Blue Hens, 2025-11-01, 03",
+        "orig_teams": "Liberty vs Delaware",
+        "universal_id": "fdf5927738fb",
+        "sport": "NCAAF"
+    },
+    "Minnesota Golden Gophers vs Michigan State Spartans, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "Minnesota Golden Gophers vs Michigan State Spartans, 2025-11-01, 03",
+        "orig_teams": "Minnesota vs Michigan State",
+        "universal_id": "f3197ab22b33",
+        "sport": "NCAAF"
+    },
+    "South Alabama Jaguars vs Louisiana Rajun' Cajuns, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:30 PM",
+        "game": "South Alabama Jaguars vs Louisiana Rajun' Cajuns, 2025-11-01, 03",
+        "orig_teams": "South Alabama vs Louisiana",
+        "universal_id": "7c8b6747c2d1",
+        "sport": "NCAAF"
+    },
+    "California Golden Bears vs Virginia Cavaliers, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:45 PM",
+        "game": "California Golden Bears vs Virginia Cavaliers, 2025-11-01, 03",
+        "orig_teams": "California vs Virginia",
+        "universal_id": "15f83d8d8fae",
+        "sport": "NCAAF"
+    },
+    "Kansas Jayhawks vs Oklahoma State Cowboys, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Kansas Jayhawks vs Oklahoma State Cowboys, 2025-11-01, 04",
+        "orig_teams": "Kansas vs Oklahoma State",
+        "universal_id": "04dd21c98bc2",
+        "sport": "NCAAF"
+    },
+    "Arkansas Razorbacks vs Mississippi Bulldogs, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Arkansas Razorbacks vs Mississippi Bulldogs, 2025-11-01, 04",
+        "orig_teams": "Arkansas vs Mississippi State",
+        "universal_id": "e5567740302f",
+        "sport": "NCAAF"
+    },
+    "Michigan Broncos vs Michigan Chippewas, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Michigan Broncos vs Michigan Chippewas, 2025-11-01, 04",
+        "orig_teams": "Western Michigan vs Central Michigan",
+        "universal_id": "ed5218087245",
+        "sport": "NCAAF"
+    },
+    "Mississippi Rebels vs South Carolina Gamecocks, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Mississippi Rebels vs South Carolina Gamecocks, 2025-11-01, 07",
+        "orig_teams": "Ole Miss vs South Carolina",
+        "universal_id": "e1d536ab7854",
+        "sport": "NCAAF"
+    },
+    "Michigan Wolverines vs Purdue Boilermakers, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Michigan Wolverines vs Purdue Boilermakers, 2025-11-01, 07",
+        "orig_teams": "Michigan vs Purdue",
+        "universal_id": "a8ca2c7c8d8f",
+        "sport": "NCAAF"
+    },
+    "Colorado Boulder Buffaloes vs Arizona Wildcats, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Colorado Boulder Buffaloes vs Arizona Wildcats, 2025-11-01, 07",
+        "orig_teams": "Colorado vs Arizona",
+        "universal_id": "cba4033e8c2e",
+        "sport": "NCAAF"
+    },
+    "San Diego State Aztecs vs Wyoming Cowboys, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "San Diego State Aztecs vs Wyoming Cowboys, 2025-11-01, 07",
+        "orig_teams": "San Diego State vs Wyoming",
+        "universal_id": "933748d4df94",
+        "sport": "NCAAF"
+    },
+    "North Carolina Wolfpack vs Georgia Yellow Jackets, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "North Carolina Wolfpack vs Georgia Yellow Jackets, 2025-11-01, 07",
+        "orig_teams": "NC State vs Georgia Tech",
+        "universal_id": "ee365b1cf69e",
+        "sport": "NCAAF"
+    },
+    "Nebraska Cornhuskers vs Southern California Trojans, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Nebraska Cornhuskers vs Southern California Trojans, 2025-11-01, 07",
+        "orig_teams": "Nebraska vs USC",
+        "universal_id": "f015cbd1c6c1",
+        "sport": "NCAAF"
+    },
+    "Tennessee Volunteers vs Oklahoma Sooners, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Tennessee Volunteers vs Oklahoma Sooners, 2025-11-01, 07",
+        "orig_teams": "Tennessee vs Oklahoma",
+        "universal_id": "bb2a7e892833",
+        "sport": "NCAAF"
+    },
+    "Auburn Tigers vs Kentucky Wildcats, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Auburn Tigers vs Kentucky Wildcats, 2025-11-01, 07",
+        "orig_teams": "Auburn vs Kentucky",
+        "universal_id": "bf408824c8dd",
+        "sport": "NCAAF"
+    },
+    "Oregon Beavers vs Washington State Cougars, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Oregon Beavers vs Washington State Cougars, 2025-11-01, 07",
+        "orig_teams": "Oregon State vs Washington State",
+        "universal_id": "ac2d0dc86244",
+        "sport": "NCAAF"
+    },
+    "Florida State Seminoles vs Wake Forest Demon Deacons, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:30 PM",
+        "game": "Florida State Seminoles vs Wake Forest Demon Deacons, 2025-11-01, 07",
+        "orig_teams": "Florida State vs Wake Forest",
+        "universal_id": "247901b54e60",
+        "sport": "NCAAF"
+    },
+    "Troy Trojans vs Arkansas Red Wolves, 2025-11-01, 08": {
+        "when": "2025-11-01, 08:00 PM",
+        "game": "Troy Trojans vs Arkansas Red Wolves, 2025-11-01, 08",
+        "orig_teams": "Troy vs Arkansas State",
+        "universal_id": "2e9f81feafc5",
+        "sport": "NCAAF"
+    },
+    "Utah Utes vs Cincinnati Bearcats, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:15 PM",
+        "game": "Utah Utes vs Cincinnati Bearcats, 2025-11-01, 10",
+        "orig_teams": "Utah vs Cincinnati",
+        "universal_id": "46a407285d38",
+        "sport": "NCAAF"
+    },
+    "San Jose State Spartans vs Hawaii Rainbow Warriors, 2025-11-01, 10": {
+        "when": "2025-11-01, 10:30 PM",
+        "game": "San Jose State Spartans vs Hawaii Rainbow Warriors, 2025-11-01, 10",
+        "orig_teams": "San Jose State vs Hawaii",
+        "universal_id": "91b2670689d4",
+        "sport": "NCAAF"
+    },
+    "Montreal Alouettes vs Winnipeg Blue Bombers, 2025-11-01, 02": {
+        "when": "2025-11-01, 02:00 PM",
+        "game": "Montreal Alouettes vs Winnipeg Blue Bombers, 2025-11-01, 02",
+        "orig_teams": "MTL Alouettes vs WPG Blue Bombers",
+        "universal_id": "6bdb6a91a58d",
+        "sport": "CFL"
+    },
+    "BC Lions vs Calgary Stampeders, 2025-11-01, 05": {
+        "when": "2025-11-01, 05:30 PM",
+        "game": "BC Lions vs Calgary Stampeders, 2025-11-01, 05",
+        "orig_teams": "BC Lions vs CGY Stampeders",
+        "universal_id": "07ef89b2d73d",
+        "sport": "CFL"
+    },
+    "La Equidad vs Fortaleza, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:00 PM",
+        "game": "La Equidad vs Fortaleza, 2025-10-29, 05",
+        "orig_teams": "La Equidad vs Fortaleza CEIF FC",
+        "universal_id": "9530d08bfcc8",
+        "sport": "Colombian Primera A"
+    },
+    "Independiente Medellin vs Bucaramanga, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 PM",
+        "game": "Independiente Medellin vs Bucaramanga, 2025-10-29, 07",
+        "orig_teams": "Indepen Medellin vs Atletico Bucaramanga",
+        "universal_id": "9dd637aca5a3",
+        "sport": "Colombian Primera A"
+    },
+    "Junior vs Santa Fe, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 PM",
+        "game": "Junior vs Santa Fe, 2025-10-29, 07",
+        "orig_teams": "Atletico Junior vs Indepen Santa Fe",
+        "universal_id": "f4cd13863b47",
+        "sport": "Colombian Primera A"
+    },
+    "Llaneros vs Atletico Nacional, 2025-10-30, 09": {
+        "when": "2025-10-30, 09:20 PM",
+        "game": "Llaneros vs Atletico Nacional, 2025-10-30, 09",
+        "orig_teams": "Llaneros SA vs Atletico Nacional",
+        "universal_id": "0da206a17f88",
+        "sport": "Colombian Primera A"
+    },
+    "Boyaca Chico vs America de Cali, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:10 PM",
+        "game": "Boyaca Chico vs America de Cali, 2025-10-30, 07",
+        "orig_teams": "Boyaca Chico FC vs America de Cali",
+        "universal_id": "41b03a65eb94",
+        "sport": "Colombian Primera A"
+    },
+    "Union Magdalena vs Deportes Tolima, 2025-10-30, 05": {
+        "when": "2025-10-30, 05:00 PM",
+        "game": "Union Magdalena vs Deportes Tolima, 2025-10-30, 05",
+        "orig_teams": "Union Magdalena vs Deportes Tolima",
+        "universal_id": "3865e4100205",
+        "sport": "Colombian Primera A"
+    },
+    "Millonarios vs Once Caldas, 2025-10-29, 09": {
+        "when": "2025-10-29, 09:20 PM",
+        "game": "Millonarios vs Once Caldas, 2025-10-29, 09",
+        "orig_teams": "Millonarios Bogota vs Once Caldas",
+        "universal_id": "3e0b327e0b61",
+        "sport": "Colombian Primera A"
+    },
+    "San Lorenzo vs Deportivo Riestra, 2025-10-31, 06": {
+        "when": "2025-10-31, 06:00 PM",
+        "game": "San Lorenzo vs Deportivo Riestra, 2025-10-31, 06",
+        "orig_teams": "San Lorenzo vs Deportivo Riestra",
+        "universal_id": "59e3df98c21f",
+        "sport": "LP Argentina"
+    },
+    "Instituto vs Rosario Central, 2025-10-31, 08": {
+        "when": "2025-10-31, 08:15 PM",
+        "game": "Instituto vs Rosario Central, 2025-10-31, 08",
+        "orig_teams": "Instituto Cordoba vs Rosario Central",
+        "universal_id": "192cd6fe6e70",
+        "sport": "LP Argentina"
+    },
+    "Aldosivi vs Independiente Rivadavia, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:45 PM",
+        "game": "Aldosivi vs Independiente Rivadavia, 2025-11-01, 01",
+        "orig_teams": "CA Aldosivi vs Independiente Rivadavia",
+        "universal_id": "9b81db54fe47",
+        "sport": "LP Argentina"
+    },
+    "Barracas Central vs Argentinos Juniors, 2025-11-01, 03": {
+        "when": "2025-11-01, 03:00 PM",
+        "game": "Barracas Central vs Argentinos Juniors, 2025-11-01, 03",
+        "orig_teams": "Barracas Central vs Argentinos Juniors",
+        "universal_id": "0ba718c6a8c0",
+        "sport": "LP Argentina"
+    },
+    "Velez Sarsfield vs Talleres, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Velez Sarsfield vs Talleres, 2025-11-01, 04",
+        "orig_teams": "Velez Sarsfield vs Talleres Cordoba",
+        "universal_id": "b60291109efb",
+        "sport": "LP Argentina"
+    },
+    "Godoy Cruz vs San Martin, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:30 PM",
+        "game": "Godoy Cruz vs San Martin, 2025-11-02, 04",
+        "orig_teams": "Godoy Cruz vs San Martin San Juan",
+        "universal_id": "f4582b0eaa7d",
+        "sport": "LP Argentina"
+    },
+    "River Plate vs Gimnasia y Esgrima, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:30 PM",
+        "game": "River Plate vs Gimnasia y Esgrima, 2025-11-02, 06",
+        "orig_teams": "River Plate [ARG] vs Gimnasia La Plata",
+        "universal_id": "cf9e336b658a",
+        "sport": "LP Argentina"
+    },
+    "Platense vs Sarmiento, 2025-11-03, 02": {
+        "when": "2025-11-03, 02:45 PM",
+        "game": "Platense vs Sarmiento, 2025-11-03, 02",
+        "orig_teams": "CA Platense [ARG] vs CA Sarmiento",
+        "universal_id": "c38ad1e92a5b",
+        "sport": "LP Argentina"
+    },
+    "Central Cordoba vs Racing Club, 2025-11-03, 05": {
+        "when": "2025-11-03, 05:00 PM",
+        "game": "Central Cordoba vs Racing Club, 2025-11-03, 05",
+        "orig_teams": "Central Cordoba vs Racing Club",
+        "universal_id": "c629dd625eff",
+        "sport": "LP Argentina"
+    },
+    "Belgrano vs Tigre, 2025-11-03, 07": {
+        "when": "2025-11-03, 07:15 PM",
+        "game": "Belgrano vs Tigre, 2025-11-03, 07",
+        "orig_teams": "Belgrano vs Tigre",
+        "universal_id": "bd9f9b577275",
+        "sport": "LP Argentina"
+    },
+    "Banfield vs Lanus, 2025-11-03, 07": {
+        "when": "2025-11-03, 07:15 PM",
+        "game": "Banfield vs Lanus, 2025-11-03, 07",
+        "orig_teams": "Banfield vs Lanus",
+        "universal_id": "f1b6e5186b49",
+        "sport": "LP Argentina"
+    },
+    "Newells vs Union Santa Fe, 2025-10-31, 08": {
+        "when": "2025-10-31, 08:15 PM",
+        "game": "Newells vs Union Santa Fe, 2025-10-31, 08",
+        "orig_teams": "Newells Old Boys vs Union Santa Fe",
+        "universal_id": "74e9f8a8b0e1",
+        "sport": "LP Argentina"
+    },
+    "Defensa Justicia vs Huracan, 2025-11-03, 02": {
+        "when": "2025-11-03, 02:45 PM",
+        "game": "Defensa Justicia vs Huracan, 2025-11-03, 02",
+        "orig_teams": "Defensa y Justicia vs Huracan",
+        "universal_id": "d498d20f8e98",
+        "sport": "LP Argentina"
+    },
+    "Estudiantes vs Boca Juniors, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:00 PM",
+        "game": "Estudiantes vs Boca Juniors, 2025-11-02, 02",
+        "orig_teams": "Estudiantes La Plata vs Boca Juniors",
+        "universal_id": "925b2bdb4a51",
+        "sport": "LP Argentina"
+    },
+    "Independiente vs Tucuman, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Independiente vs Tucuman, 2025-11-01, 07",
+        "orig_teams": "Independiente vs Atletico Tucuman",
+        "universal_id": "8bdfd8039612",
+        "sport": "LP Argentina"
+    },
+    "San Luis vs Juarez, 2025-10-31, 11": {
+        "when": "2025-10-31, 11:00 PM",
+        "game": "San Luis vs Juarez, 2025-10-31, 11",
+        "orig_teams": "Atletico San Luis vs Juarez",
+        "universal_id": "1837182becff",
+        "sport": "Liga MX"
+    },
+    "America vs Leon, 2025-11-01, 11": {
+        "when": "2025-11-01, 11:10 PM",
+        "game": "America vs Leon, 2025-11-01, 11",
+        "orig_teams": "Club America vs Club Leon",
+        "universal_id": "bab2d3011f2c",
+        "sport": "Liga MX"
+    },
+    "Pachuca vs Guadalajara, 2025-11-02, 08": {
+        "when": "2025-11-02, 08:00 PM",
+        "game": "Pachuca vs Guadalajara, 2025-11-02, 08",
+        "orig_teams": "Pachuca vs Guadalajara Chivas",
+        "universal_id": "55cbc2127c81",
+        "sport": "Liga MX"
+    },
+    "Necaxa vs Santos Laguna, 2025-10-31, 09": {
+        "when": "2025-10-31, 09:00 PM",
+        "game": "Necaxa vs Santos Laguna, 2025-10-31, 09",
+        "orig_teams": "Necaxa vs Santos Laguna",
+        "universal_id": "e6438ee4604a",
+        "sport": "Liga MX"
+    },
+    "Pumas vs Tijuana, 2025-11-02, 01": {
+        "when": "2025-11-02, 01:00 PM",
+        "game": "Pumas vs Tijuana, 2025-11-02, 01",
+        "orig_teams": "Pumas UNAM vs Tijuana Caliente",
+        "universal_id": "2614df00b99a",
+        "sport": "Liga MX"
+    },
+    "Queretar vs Mazatlan, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:00 PM",
+        "game": "Queretar vs Mazatlan, 2025-11-02, 06",
+        "orig_teams": "Queretaro FC vs Mazatlan FC",
+        "universal_id": "5d7ea31af3f2",
+        "sport": "Liga MX"
+    },
+    "Monterrey vs Tigres, 2025-11-01, 09": {
+        "when": "2025-11-01, 09:05 PM",
+        "game": "Monterrey vs Tigres, 2025-11-01, 09",
+        "orig_teams": "Monterrey vs Tigres UANL",
+        "universal_id": "a6babce20d4e",
+        "sport": "Liga MX"
+    },
+    "Puebla vs Cruz Azul, 2025-10-31, 11": {
+        "when": "2025-10-31, 11:05 PM",
+        "game": "Puebla vs Cruz Azul, 2025-10-31, 11",
+        "orig_teams": "Puebla vs Cruz Azul",
+        "universal_id": "2093e888b49d",
+        "sport": "Liga MX"
+    },
+    "Atlas vs Toluca, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Atlas vs Toluca, 2025-11-01, 07",
+        "orig_teams": "Atlas Gdj vs Toluca",
+        "universal_id": "c504e67bd974",
+        "sport": "Liga MX"
+    },
+    "Daniel Altmaier vs Casper Ruud, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Daniel Altmaier vs Casper Ruud, 2025-10-29, 06",
+        "orig_teams": "Daniel Altmaier vs Casper Ruud",
+        "universal_id": "b1f11555e65a",
+        "sport": "ATP Paris"
+    },
+    "Arthur Rinderknech vs Valentin Vacherot, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Arthur Rinderknech vs Valentin Vacherot, 2025-10-29, 06",
+        "orig_teams": "Arthur Rinderknech vs Valentin Vacherot",
+        "universal_id": "a2bbfb581ce0",
+        "sport": "ATP Paris"
+    },
+    "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 AM",
+        "game": "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 07",
+        "orig_teams": "Francisco Cerundolo vs Miomir Kecmanovic",
+        "universal_id": "f747f0278218",
+        "sport": "ATP Paris"
+    },
+    "Felix Auger Aliassime vs Alexandre Muller, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 AM",
+        "game": "Felix Auger Aliassime vs Alexandre Muller, 2025-10-29, 07",
+        "orig_teams": "Felix Auger Aliassime vs Alexandre Muller",
+        "universal_id": "85f4729e8dfa",
+        "sport": "ATP Paris"
+    },
+    "Camilo Ugo Carabelli vs Alexander Zverev, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 AM",
+        "game": "Camilo Ugo Carabelli vs Alexander Zverev, 2025-10-29, 07",
+        "orig_teams": "Camilo Ugo Carabelli vs Alexander Zverev",
+        "universal_id": "1d9b84e597bd",
+        "sport": "ATP Paris"
+    },
+    "Grigor Dimitrov vs Daniil Medvedev, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:20 AM",
+        "game": "Grigor Dimitrov vs Daniil Medvedev, 2025-10-29, 08",
+        "orig_teams": "Grigor Dimitrov vs Daniil Medvedev",
+        "universal_id": "bb95c0bff195",
+        "sport": "ATP Paris"
+    },
+    "Zizou Bergs vs Jannik Sinner, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:20 AM",
+        "game": "Zizou Bergs vs Jannik Sinner, 2025-10-29, 08",
+        "orig_teams": "Zizou Bergs vs Jannik Sinner",
+        "universal_id": "bde8e2232fb3",
+        "sport": "ATP Paris"
+    },
+    "Alejandro Davidovich Fokina vs Arthur Cazaux, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:20 AM",
+        "game": "Alejandro Davidovich Fokina vs Arthur Cazaux, 2025-10-29, 08",
+        "orig_teams": "Alejandro Davidovich Fokina vs Arthur Cazaux",
+        "universal_id": "decc9aa5081e",
+        "sport": "ATP Paris"
+    },
+    "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:30 AM",
+        "game": "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 10",
+        "orig_teams": "Lorenzo Musetti vs Lorenzo Sonego",
+        "universal_id": "26dd3a58190d",
+        "sport": "ATP Paris"
+    },
+    "Gabriel Diallo vs Alex De Minaur, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:40 AM",
+        "game": "Gabriel Diallo vs Alex De Minaur, 2025-10-29, 11",
+        "orig_teams": "Gabriel Diallo vs Alex De Minaur",
+        "universal_id": "bbdcc2ae5cba",
+        "sport": "ATP Paris"
+    },
+    "Corentin Moutet vs Alexander Bublik, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 PM",
+        "game": "Corentin Moutet vs Alexander Bublik, 2025-10-29, 02",
+        "orig_teams": "Corentin Moutet vs Alexander Bublik",
+        "universal_id": "6c402e6b64b6",
+        "sport": "ATP Paris"
+    },
+    "Karen Khachanov vs Joao Fonseca, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:10 PM",
+        "game": "Karen Khachanov vs Joao Fonseca, 2025-10-29, 03",
+        "orig_teams": "Karen Khachanov vs Joao Fonseca",
+        "universal_id": "61d632b67323",
+        "sport": "ATP Paris"
+    },
+    "Ben Shelton vs Andrey Rublev, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Ben Shelton vs Andrey Rublev, 2025-10-30, 06",
+        "orig_teams": "Ben Shelton vs Andrey Rublev",
+        "universal_id": "740eee35545d",
+        "sport": "ATP Paris"
+    },
+    "Eliot Spizzirri vs Moez Echargui, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Eliot Spizzirri vs Moez Echargui, 2025-10-29, 06",
+        "orig_teams": "Eliot Spizzirri vs Moez Echargui",
+        "universal_id": "c9846bccf110",
+        "sport": "Challenger Bratislava"
+    },
+    "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 09": {
+        "when": "2025-10-29, 09:00 AM",
+        "game": "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 09",
+        "orig_teams": "Otto Virtanen vs Tristan Schoolkate",
+        "universal_id": "bf26a139333f",
+        "sport": "Challenger Bratislava"
+    },
+    "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:10 AM",
+        "game": "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 10",
+        "orig_teams": "Francesco Passaro vs Thiago Agustin Tirante",
+        "universal_id": "f4a8dcd5f5cb",
+        "sport": "Challenger Bratislava"
+    },
+    "Alexander Blockx vs Billy Harris, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:40 AM",
+        "game": "Alexander Blockx vs Billy Harris, 2025-10-29, 10",
+        "orig_teams": "Alexander Blockx vs Billy Harris",
+        "universal_id": "39fa0f590d7d",
+        "sport": "Challenger Bratislava"
+    },
+    "Mackenzie McDonald vs Chris Rodesch, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:50 AM",
+        "game": "Mackenzie McDonald vs Chris Rodesch, 2025-10-29, 11",
+        "orig_teams": "Mackenzie McDonald vs Chris Rodesch",
+        "universal_id": "e30d3e0e9a34",
+        "sport": "Challenger Bratislava"
+    },
+    "Alex Molcan vs Titouan Droguet, 2025-10-29, 12": {
+        "when": "2025-10-29, 12:00 PM",
+        "game": "Alex Molcan vs Titouan Droguet, 2025-10-29, 12",
+        "orig_teams": "Alex Molcan vs Titouan Droguet",
+        "universal_id": "8568348f01b5",
+        "sport": "Challenger Bratislava"
+    },
+    "Mark Lajal vs Norbert Gombos, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:10 PM",
+        "game": "Mark Lajal vs Norbert Gombos, 2025-10-29, 01",
+        "orig_teams": "Mark Lajal vs Norbert Gombos",
+        "universal_id": "d4937dad7780",
+        "sport": "Challenger Bratislava"
+    },
+    "Raphael Collignon vs Stan Wawrinka, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Raphael Collignon vs Stan Wawrinka, 2025-10-30, 06",
+        "orig_teams": "Raphael Collignon vs Stan Wawrinka",
+        "universal_id": "e2e6dedf12ba",
+        "sport": "Challenger Bratislava"
+    },
+    "Francesco Maestrelli vs David Pichler, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Francesco Maestrelli vs David Pichler, 2025-10-30, 06",
+        "orig_teams": "Francesco Maestrelli vs David Pichler",
+        "universal_id": "3a4a8f5cba1f",
+        "sport": "Challenger Bratislava"
+    },
+    "Frederico Ferreira Silva vs Yoshihito Nishioka, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Frederico Ferreira Silva vs Yoshihito Nishioka, 2025-10-29, 10",
+        "orig_teams": "Frederico Ferreira Silva vs Yoshihito Nishioka",
+        "universal_id": "0fa59881aa4b",
+        "sport": "Challenger Seoul"
+    },
+    "Taro Daniel vs Yi Zhou, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Taro Daniel vs Yi Zhou, 2025-10-29, 10",
+        "orig_teams": "Taro Daniel vs Yi Zhou",
+        "universal_id": "3f0dcb3ba481",
+        "sport": "Challenger Seoul"
+    },
+    "Jurij Rodionov vs Yuta Shimizu, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Jurij Rodionov vs Yuta Shimizu, 2025-10-29, 10",
+        "orig_teams": "Jurij Rodionov vs Yuta Shimizu",
+        "universal_id": "1173372f1272",
+        "sport": "Challenger Seoul"
+    },
+    "Elias Ymer vs Kokoro Isomura, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Elias Ymer vs Kokoro Isomura, 2025-10-29, 10",
+        "orig_teams": "Elias Ymer vs Kokoro Isomura",
+        "universal_id": "6b517813100c",
+        "sport": "Challenger Seoul"
+    },
+    "Dylan Dietrich vs Jay Clarke, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:30 AM",
+        "game": "Dylan Dietrich vs Jay Clarke, 2025-10-29, 11",
+        "orig_teams": "Dylan Dietrich vs Jay Clarke",
+        "universal_id": "447f7cbe9fca",
+        "sport": "Challenger Charlottesville"
+    },
+    "Daniil Glinka vs Patrick Zahraj, 2025-10-29, 12": {
+        "when": "2025-10-29, 12:20 PM",
+        "game": "Daniil Glinka vs Patrick Zahraj, 2025-10-29, 12",
+        "orig_teams": "Daniil Glinka vs Patrick Zahraj",
+        "universal_id": "9d118cafe9bb",
+        "sport": "Challenger Charlottesville"
+    },
+    "Inaki Montes-De La Torre vs Oliver Tarvet, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Inaki Montes-De La Torre vs Oliver Tarvet, 2025-10-29, 01",
+        "orig_teams": "Inaki Montes-De La Torre vs Oliver Tarvet",
+        "universal_id": "4f24e20f4c22",
+        "sport": "Challenger Charlottesville"
+    },
+    "Keegan Smith vs Martin Damm, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:30 PM",
+        "game": "Keegan Smith vs Martin Damm, 2025-10-29, 05",
+        "orig_teams": "Keegan Smith vs Martin Damm",
+        "universal_id": "7f76d28f9f22",
+        "sport": "Challenger Charlottesville"
+    },
+    "Mitchell Krueger vs Dhakshineswar Suresh, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:00 AM",
+        "game": "Mitchell Krueger vs Dhakshineswar Suresh, 2025-10-30, 10",
+        "orig_teams": "Mitchell Krueger vs Dhakshineswar Suresh",
+        "universal_id": "c543d95fac2e",
+        "sport": "Challenger Charlottesville"
+    },
+    "Johannus Monday vs Cannon Kingsley, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:00 AM",
+        "game": "Johannus Monday vs Cannon Kingsley, 2025-10-30, 10",
+        "orig_teams": "Johannus Monday vs Cannon Kingsley",
+        "universal_id": "ee9d6743c505",
+        "sport": "Challenger Charlottesville"
+    },
+    "Rinky Hijikata vs Mats Rosenkranz, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:00 AM",
+        "game": "Rinky Hijikata vs Mats Rosenkranz, 2025-10-30, 10",
+        "orig_teams": "Rinky Hijikata vs Mats Rosenkranz",
+        "universal_id": "3e6852c96930",
+        "sport": "Challenger Charlottesville"
+    },
+    "Rafael Jodar vs Saba Purtseladze, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:00 AM",
+        "game": "Rafael Jodar vs Saba Purtseladze, 2025-10-30, 10",
+        "orig_teams": "Rafael Jodar vs Saba Purtseladze",
+        "universal_id": "2997fcb89445",
+        "sport": "Challenger Charlottesville"
+    },
+    "Tristan Boyer vs Nicolas Kicker, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:30 PM",
+        "game": "Tristan Boyer vs Nicolas Kicker, 2025-10-29, 03",
+        "orig_teams": "Tristan Boyer vs Nicolas Kicker",
+        "universal_id": "9d0d113416e8",
+        "sport": "Challenger Lima"
+    },
+    "Mariano Navone vs David Jorda Sanchis, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Mariano Navone vs David Jorda Sanchis, 2025-10-29, 08",
+        "orig_teams": "Mariano Navone vs David Jorda Sanchis",
+        "universal_id": "6b522f0bdb91",
+        "sport": "Challenger Lima"
+    },
+    "Roman Andres Burruchaga vs Marco Cecchinato, 2025-10-30, 01": {
+        "when": "2025-10-30, 01:00 PM",
+        "game": "Roman Andres Burruchaga vs Marco Cecchinato, 2025-10-30, 01",
+        "orig_teams": "Roman Andres Burruchaga vs Marco Cecchinato",
+        "universal_id": "f39364ed9e4e",
+        "sport": "Challenger Lima"
+    },
+    "Adrian Andreev vs Alejandro Moro Canas, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Adrian Andreev vs Alejandro Moro Canas, 2025-10-29, 06",
+        "orig_teams": "Adrian Andreev vs Alejandro Moro Canas",
+        "universal_id": "4829252c9d35",
+        "sport": "Challenger Monastir"
+    },
+    "Ilia Simakin vs Petr Brunclik, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Ilia Simakin vs Petr Brunclik, 2025-10-29, 06",
+        "orig_teams": "Ilia Simakin vs Petr Brunclik",
+        "universal_id": "e79e2579f8ed",
+        "sport": "Challenger Monastir"
+    },
+    "Luka Mikrut vs Christoph Negritu, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Luka Mikrut vs Christoph Negritu, 2025-10-29, 06",
+        "orig_teams": "Luka Mikrut vs Christoph Negritu",
+        "universal_id": "2cfb1ee17011",
+        "sport": "Challenger Monastir"
+    },
+    "Eliakim Coulibaly vs Mert Alkaya, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 AM",
+        "game": "Eliakim Coulibaly vs Mert Alkaya, 2025-10-29, 07",
+        "orig_teams": "Eliakim Coulibaly vs Mert Alkaya",
+        "universal_id": "ec5f293788a6",
+        "sport": "Challenger Monastir"
+    },
+    "Remy Bertola vs Sergio Callejon Hernando, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Remy Bertola vs Sergio Callejon Hernando, 2025-10-30, 06",
+        "orig_teams": "Remy Bertola vs Sergio Callejon Hernando",
+        "universal_id": "ea07f461d0d3",
+        "sport": "Challenger Monastir"
+    },
+    "Pedro Vives Marcos vs Dan Added, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Pedro Vives Marcos vs Dan Added, 2025-10-30, 06",
+        "orig_teams": "Pedro Vives Marcos vs Dan Added",
+        "universal_id": "c9e1f44983a2",
+        "sport": "Challenger Monastir"
+    },
+    "Arthur Gea vs Jan Kumstat, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Arthur Gea vs Jan Kumstat, 2025-10-30, 06",
+        "orig_teams": "Arthur Gea vs Jan Kumstat",
+        "universal_id": "5943f28ebc95",
+        "sport": "Challenger Monastir"
+    },
+    "Lorenzo Giustino vs Ioannis Xilas, 2025-10-30, 06": {
+        "when": "2025-10-30, 06:00 AM",
+        "game": "Lorenzo Giustino vs Ioannis Xilas, 2025-10-30, 06",
+        "orig_teams": "Lorenzo Giustino vs Ioannis Xilas",
+        "universal_id": "a5543def86e5",
+        "sport": "Challenger Monastir"
+    },
+    "Cristina Bucsa vs Emiliana Arango, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:00 AM",
+        "game": "Cristina Bucsa vs Emiliana Arango, 2025-10-29, 02",
+        "orig_teams": "Cristina Bucsa vs Emiliana Arango",
+        "universal_id": "ea10cb3e6c45",
+        "sport": "WTA Hong Kong"
+    },
+    "Viktoria Morvayova vs Maya Joint, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:01 AM",
+        "game": "Viktoria Morvayova vs Maya Joint, 2025-10-29, 02",
+        "orig_teams": "Viktoria Morvayova vs Maya Joint",
+        "universal_id": "8d5bcc6da8fe",
+        "sport": "WTA Hong Kong"
+    },
+    "Sorana Cirstea vs Ajla Tomljanovic, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:30 AM",
+        "game": "Sorana Cirstea vs Ajla Tomljanovic, 2025-10-29, 03",
+        "orig_teams": "Sorana Cirstea vs Ajla Tomljanovic",
+        "universal_id": "277235d267fe",
+        "sport": "WTA Hong Kong"
+    },
+    "Eva Lys vs Leylah Fernandez, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:30 AM",
+        "game": "Eva Lys vs Leylah Fernandez, 2025-10-29, 06",
+        "orig_teams": "Eva Lys vs Leylah Fernandez",
+        "universal_id": "ccbe295d8b99",
+        "sport": "WTA Hong Kong"
+    },
+    "Belinda Bencic vs Yafan Wang, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Belinda Bencic vs Yafan Wang, 2025-10-29, 10",
+        "orig_teams": "Belinda Bencic vs Yafan Wang",
+        "universal_id": "0dc8ebc93fa3",
+        "sport": "WTA Hong Kong"
+    },
+    "Alexandra Eala vs Victoria Mboko, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Alexandra Eala vs Victoria Mboko, 2025-10-29, 10",
+        "orig_teams": "Alexandra Eala vs Victoria Mboko",
+        "universal_id": "46f5f181e9be",
+        "sport": "WTA Hong Kong"
+    },
+    "Anna Kalinskaya vs Shuai Zhang, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Anna Kalinskaya vs Shuai Zhang, 2025-10-29, 10",
+        "orig_teams": "Anna Kalinskaya vs Shuai Zhang",
+        "universal_id": "ceb062bc29dc",
+        "sport": "WTA Hong Kong"
+    },
+    "Himeno Sakatsume vs Eudice Chong, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Himeno Sakatsume vs Eudice Chong, 2025-10-29, 10",
+        "orig_teams": "Himeno Sakatsume vs Eudice Chong",
+        "universal_id": "d59c727957b8",
+        "sport": "WTA Hong Kong"
+    },
+    "Ella Seidel vs Tamara Korpatsch, 2025-10-29, 12": {
+        "when": "2025-10-29, 12:54 AM",
+        "game": "Ella Seidel vs Tamara Korpatsch, 2025-10-29, 12",
+        "orig_teams": "Ella Seidel vs Tamara Korpatsch",
+        "universal_id": "351afbd4c79a",
+        "sport": "WTA Jiujiang"
+    },
+    "Elena Pridankina vs Viktorija Golubic, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:30 AM",
+        "game": "Elena Pridankina vs Viktorija Golubic, 2025-10-29, 02",
+        "orig_teams": "Elena Pridankina vs Viktorija Golubic",
+        "universal_id": "847c44dda306",
+        "sport": "WTA Jiujiang"
+    },
+    "Yulia Putintseva vs Wushuang Zheng, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Yulia Putintseva vs Wushuang Zheng, 2025-10-29, 05",
+        "orig_teams": "Yulia Putintseva vs Wushuang Zheng",
+        "universal_id": "18e1301af9a1",
+        "sport": "WTA Jiujiang"
+    },
+    "Dominika Salkova vs Anastasia Zakharova, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Dominika Salkova vs Anastasia Zakharova, 2025-10-29, 10",
+        "orig_teams": "Dominika Salkova vs Anastasia Zakharova",
+        "universal_id": "4f2de54fdaec",
+        "sport": "WTA Jiujiang"
+    },
+    "Alycia Parks vs Kaja Juvan, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Alycia Parks vs Kaja Juvan, 2025-10-29, 10",
+        "orig_teams": "Alycia Parks vs Kaja Juvan",
+        "universal_id": "45a2dc92c18e",
+        "sport": "WTA Jiujiang"
+    },
+    "Anna Blinkova vs Anna Bondar, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Anna Blinkova vs Anna Bondar, 2025-10-29, 10",
+        "orig_teams": "Anna Blinkova vs Anna Bondar",
+        "universal_id": "4c22a764e7eb",
+        "sport": "WTA Jiujiang"
+    },
+    "Zhuoxuan Bai vs Hanyu Guo, 2025-10-29, 10": {
+        "when": "2025-10-29, 10:00 PM",
+        "game": "Zhuoxuan Bai vs Hanyu Guo, 2025-10-29, 10",
+        "orig_teams": "Zhuoxuan Bai vs Hanyu Guo",
+        "universal_id": "7098c459e74c",
+        "sport": "WTA Jiujiang"
+    },
+    "Arianne Hartono vs Joanna Garland, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:27 AM",
+        "game": "Arianne Hartono vs Joanna Garland, 2025-10-29, 01",
+        "orig_teams": "Arianne Hartono vs Joanna Garland",
+        "universal_id": "05e7b10eb35d",
+        "sport": "WTA Chennai"
+    },
+    "Kimberly Birrell vs Nikola Bartunkova, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:33 AM",
+        "game": "Kimberly Birrell vs Nikola Bartunkova, 2025-10-29, 01",
+        "orig_teams": "Kimberly Birrell vs Nikola Bartunkova",
+        "universal_id": "d4e8df5357b3",
+        "sport": "WTA Chennai"
+    },
+    "Astrid Lew Yan Foon vs Linda Fruhvirtova, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:33 AM",
+        "game": "Astrid Lew Yan Foon vs Linda Fruhvirtova, 2025-10-29, 01",
+        "orig_teams": "Astrid Lew Yan Foon vs Linda Fruhvirtova",
+        "universal_id": "7fef7cb72ec8",
+        "sport": "WTA Chennai"
+    },
+    "Mei Yamaguchi vs Francesca Jones, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:00 AM",
+        "game": "Mei Yamaguchi vs Francesca Jones, 2025-10-29, 03",
+        "orig_teams": "Mei Yamaguchi vs Francesca Jones",
+        "universal_id": "d4222e2176dd",
+        "sport": "WTA Chennai"
+    },
+    "Janice Tjen vs Caroline Werner, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:00 AM",
+        "game": "Janice Tjen vs Caroline Werner, 2025-10-29, 03",
+        "orig_teams": "Janice Tjen vs Caroline Werner",
+        "universal_id": "c374a533c850",
+        "sport": "WTA Chennai"
+    },
+    "Maaya Rajeshwaran Revathi vs Shrivalli Rashmikaa Bhamidipaty, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:00 AM",
+        "game": "Maaya Rajeshwaran Revathi vs Shrivalli Rashmikaa Bhamidipaty, 2025-10-29, 03",
+        "orig_teams": "Maaya Rajeshwaran Revathi vs Shrivalli Rashmikaa Bhamidipaty",
+        "universal_id": "aa11b0542e89",
+        "sport": "WTA Chennai"
+    },
+    "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:30 AM",
+        "game": "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-29, 04",
+        "orig_teams": "Katarzyna Kawa vs Lucia Bronzetti",
+        "universal_id": "a94aca65691a",
+        "sport": "WTA Chennai"
+    },
+    "Lanlana Tararudee vs Maria Timofeeva, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:30 AM",
+        "game": "Lanlana Tararudee vs Maria Timofeeva, 2025-10-29, 04",
+        "orig_teams": "Lanlana Tararudee vs Maria Timofeeva",
+        "universal_id": "40f6c37ce8f8",
+        "sport": "WTA Chennai"
+    },
+    "Vaishnavi Adkar vs Donna Vekic, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:30 AM",
+        "game": "Vaishnavi Adkar vs Donna Vekic, 2025-10-29, 04",
+        "orig_teams": "Vaishnavi Adkar vs Donna Vekic",
+        "universal_id": "2e0c4c987aa4",
+        "sport": "WTA Chennai"
+    },
+    "Nao Hibino vs Mia Pohankova, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Nao Hibino vs Mia Pohankova, 2025-10-29, 06",
+        "orig_teams": "Nao Hibino vs Mia Pohankova",
+        "universal_id": "88cd1a5e1bae",
+        "sport": "WTA Chennai"
+    },
+    "Sahaja Yamalapalli vs Priska Madelyn Nugroho, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Sahaja Yamalapalli vs Priska Madelyn Nugroho, 2025-10-29, 06",
+        "orig_teams": "Sahaja Yamalapalli vs Priska Madelyn Nugroho",
+        "universal_id": "c64bf651b64d",
+        "sport": "WTA Chennai"
+    },
+    "Mai Hontama vs Storm Hunter, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:00 AM",
+        "game": "Mai Hontama vs Storm Hunter, 2025-10-29, 03",
+        "orig_teams": "Mai Hontama vs Storm Hunter",
+        "universal_id": "7068393d8140",
+        "sport": "WTA Chennai"
+    },
+    "Thasaporn Naklo vs Diane Parry, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Thasaporn Naklo vs Diane Parry, 2025-10-29, 06",
+        "orig_teams": "Thasaporn Naklo vs Diane Parry",
+        "universal_id": "3cb0f81ed0f2",
+        "sport": "WTA Chennai"
+    },
+    "Arina Rodionova vs Nina Stojanovic, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:35 AM",
+        "game": "Arina Rodionova vs Nina Stojanovic, 2025-10-29, 01",
+        "orig_teams": "Arina Rodionova vs Nina Stojanovic",
+        "universal_id": "3cec8769c7a5",
+        "sport": "WTA Chennai"
+    },
+    "Sinja Kraus vs Tina Nadine Smith, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:30 AM",
+        "game": "Sinja Kraus vs Tina Nadine Smith, 2025-10-29, 11",
+        "orig_teams": "Sinja Kraus vs Tina Nadine Smith",
+        "universal_id": "fb3a48800f73",
+        "sport": "WTA Cali"
+    },
+    "Sara Bejlek vs Laura Pigossi, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:00 PM",
+        "game": "Sara Bejlek vs Laura Pigossi, 2025-10-29, 01",
+        "orig_teams": "Sara Bejlek vs Laura Pigossi",
+        "universal_id": "5e9b5b075559",
+        "sport": "WTA Cali"
+    },
+    "Alicia Herrero Linana vs Julia Riera, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:30 PM",
+        "game": "Alicia Herrero Linana vs Julia Riera, 2025-10-29, 02",
+        "orig_teams": "Alicia Herrero Linana vs Julia Riera",
+        "universal_id": "f4a590db114f",
+        "sport": "WTA Cali"
+    },
+    "Despina Papamichail vs Varvara Lepchenko, 2025-10-29, 02": {
+        "when": "2025-10-29, 02:30 PM",
+        "game": "Despina Papamichail vs Varvara Lepchenko, 2025-10-29, 02",
+        "orig_teams": "Despina Papamichail vs Varvara Lepchenko",
+        "universal_id": "d19501d7ab38",
+        "sport": "WTA Cali"
+    },
+    "Panna Udvardy vs Yuliana Lizarazo, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:00 PM",
+        "game": "Panna Udvardy vs Yuliana Lizarazo, 2025-10-29, 07",
+        "orig_teams": "Panna Udvardy vs Yuliana Lizarazo",
+        "universal_id": "f6686dd0714f",
+        "sport": "WTA Cali"
+    },
+    "Gabriela Lee vs Julia Grabher, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:30 AM",
+        "game": "Gabriela Lee vs Julia Grabher, 2025-10-29, 11",
+        "orig_teams": "Gabriela Lee vs Julia Grabher",
+        "universal_id": "4f9f8f8d8403",
+        "sport": "WTA Cali"
+    },
+    "Oleksandra Oliynykova vs Jazmin Ortenzi, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:00 PM",
+        "game": "Oleksandra Oliynykova vs Jazmin Ortenzi, 2025-10-29, 01",
+        "orig_teams": "Oleksandra Oliynykova vs Jazmin Ortenzi",
+        "universal_id": "68a2d6010bcc",
+        "sport": "WTA Cali"
+    },
+    "Newcastle United vs Athletic Bilbao, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Newcastle United vs Athletic Bilbao, 2025-11-05, 03",
+        "universal_id": "a7f55f164d7b",
+        "sport": "Champions League"
+    },
+    "Ceara vs Fluminense, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:00 PM",
+        "game": "Ceara vs Fluminense, 2025-11-02, 02",
+        "universal_id": "69c605c361c0",
+        "sport": "Brazil Serie A"
+    },
+    "Iowa State Cyclones vs Arizona State Sun Devils, 2025-11-01, 01": {
+        "when": "2025-11-01, 01:00 PM",
+        "game": "Iowa State Cyclones vs Arizona State Sun Devils, 2025-11-01, 01",
+        "universal_id": "b26ee2a0910e",
+        "sport": "NCAAF"
+    },
+    "Independiente Avellaneda vs Tucuman, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:00 PM",
+        "game": "Independiente Avellaneda vs Tucuman, 2025-11-01, 07",
+        "universal_id": "9f1ce4f59d0a",
+        "sport": "LP Argentina"
+    },
+    "Felix Auger-Aliassime vs Alexandre Muller, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:10 AM",
+        "game": "Felix Auger-Aliassime vs Alexandre Muller, 2025-10-29, 07",
+        "universal_id": "b3f10fa39ee8",
+        "sport": "ATP Paris"
+    },
+    "Gabriel Diallo vs Alex de Minaur, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:40 AM",
+        "game": "Gabriel Diallo vs Alex de Minaur, 2025-10-29, 11",
+        "universal_id": "bbdcc2ae5cba",
+        "sport": "ATP Paris"
+    },
+    "Inaki Montes de la Torre vs Oliver Tarvet, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Inaki Montes de la Torre vs Oliver Tarvet, 2025-10-29, 01",
+        "universal_id": "f60455ebee5a",
+        "sport": "Challenger Charlottesville"
+    },
+    "Keegan Smith vs Martin Damm Jr, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:30 PM",
+        "game": "Keegan Smith vs Martin Damm Jr, 2025-10-29, 05",
+        "universal_id": "54bfcaa092c4",
+        "sport": "Challenger Charlottesville"
+    },
+    "Gonzalo Villanueva vs Alex Barrena, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:00 PM",
+        "game": "Gonzalo Villanueva vs Alex Barrena, 2025-10-29, 01",
+        "universal_id": "e20fa3de3cc2",
+        "sport": "Challenger Lima"
+    },
+    "Sorana Cirstea vs Ajla Tomljanovic, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:00 AM",
+        "game": "Sorana Cirstea vs Ajla Tomljanovic, 2025-10-29, 04",
+        "universal_id": "0b5eed6fbe3c",
+        "sport": "WTA Hong Kong"
+    },
+    "Yulia Putintseva vs Wushuang Zheng, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:57 AM",
+        "game": "Yulia Putintseva vs Wushuang Zheng, 2025-10-29, 04",
+        "universal_id": "785ac8c7aa38",
+        "sport": "WTA Jiujiang"
+    },
+    "Vaishnavi Adkar vs Donna Vekic, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:38 AM",
+        "game": "Vaishnavi Adkar vs Donna Vekic, 2025-10-29, 05",
+        "universal_id": "0b51accfce89",
+        "sport": "WTA Chennai"
+    },
+    "Lanlana Tararudee vs Maria Timofeeva, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:40 AM",
+        "game": "Lanlana Tararudee vs Maria Timofeeva, 2025-10-29, 05",
+        "universal_id": "df64f8d15fe9",
+        "sport": "WTA Chennai"
+    },
+    "Polina Iatcenko vs Alina Charaeva, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:44 AM",
+        "game": "Polina Iatcenko vs Alina Charaeva, 2025-10-29, 05",
+        "universal_id": "9b29ce844b17",
+        "sport": "WTA Chennai"
+    },
+    "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-29, 05": {
+        "when": "2025-10-29, 05:48 AM",
+        "game": "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-29, 05",
+        "universal_id": "f656cdcb09aa",
+        "sport": "WTA Chennai"
+    },
+    "Sahaja Yamalapalli vs Priska Madelyn Nugroho, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:38 AM",
+        "game": "Sahaja Yamalapalli vs Priska Madelyn Nugroho, 2025-10-29, 07",
+        "universal_id": "7b1e1adc9eeb",
+        "sport": "WTA Chennai"
+    },
+    "Thasaporn Naklo vs Diane Parry, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:40 AM",
+        "game": "Thasaporn Naklo vs Diane Parry, 2025-10-29, 07",
+        "universal_id": "eca323cf0b9b",
+        "sport": "WTA Chennai"
+    },
+    "Nao Hibino vs Mia Pohankova, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:44 AM",
+        "game": "Nao Hibino vs Mia Pohankova, 2025-10-29, 07",
+        "universal_id": "f418ad31df75",
+        "sport": "WTA Chennai"
+    },
+    "Zeynep Sonmez vs Tatiana Prozorova, 2025-10-29, 07": {
+        "when": "2025-10-29, 07:48 AM",
+        "game": "Zeynep Sonmez vs Tatiana Prozorova, 2025-10-29, 07",
+        "universal_id": "8a43c3a11440",
+        "sport": "WTA Chennai"
+    },
+    "Anastasia Zolotareva vs Selena Janicijevic, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:30 PM",
+        "game": "Anastasia Zolotareva vs Selena Janicijevic, 2025-10-29, 01",
+        "universal_id": "0dce5e8772b8",
+        "sport": "WTA Cali"
+    },
+    "Alicia Herrero Linana vs Julia Riera, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:30 PM",
+        "game": "Alicia Herrero Linana vs Julia Riera, 2025-10-29, 03",
+        "universal_id": "6ebd49dccdaf",
+        "sport": "WTA Cali"
+    },
+    "Despina Papamichail vs Varvara Lepchenko, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:30 PM",
+        "game": "Despina Papamichail vs Varvara Lepchenko, 2025-10-29, 03",
+        "universal_id": "1b5c4f487ab8",
+        "sport": "WTA Cali"
+    },
+    "Atletico Mineiro vs Bahia, 2025-11-05, 06": {
+        "id": "2:7700100",
+        "when": "2025-11-05, 06:00 PM",
+        "game": "Atletico Mineiro vs Bahia, 2025-11-05, 06",
+        "universal_id": "137e5b8c3308",
+        "sport": "Brazil Serie A"
+    },
+    "Vitoria vs Internacional, 2025-11-05, 05": {
+        "id": "2:7700104",
+        "when": "2025-11-05, 05:00 PM",
+        "game": "Vitoria vs Internacional, 2025-11-05, 05",
+        "universal_id": "d63d8d9f304a",
+        "sport": "Brazil Serie A"
+    },
+    "Bragantino vs Corinthians, 2025-11-05, 05": {
+        "id": "2:7700101",
+        "when": "2025-11-05, 05:00 PM",
+        "game": "Bragantino vs Corinthians, 2025-11-05, 05",
+        "universal_id": "f294fb34796f",
+        "sport": "Brazil Serie A"
+    },
+    "Gremio vs Cruzeiro, 2025-11-05, 06": {
+        "id": "2:7700103",
+        "when": "2025-11-05, 06:00 PM",
+        "game": "Gremio vs Cruzeiro, 2025-11-05, 06",
+        "universal_id": "bdaa4a7fe9a3",
+        "sport": "Brazil Serie A"
+    },
+    "Botafogo vs Vasco da Gama, 2025-11-05, 05": {
+        "id": "2:7700110",
+        "when": "2025-11-05, 05:30 PM",
+        "game": "Botafogo vs Vasco da Gama, 2025-11-05, 05",
+        "universal_id": "6afbbc6acd86",
+        "sport": "Brazil Serie A"
+    },
+    "Recife vs Juventude, 2025-11-05, 05": {
+        "id": "2:7700107",
+        "when": "2025-11-05, 05:00 PM",
+        "game": "Recife vs Juventude, 2025-11-05, 05",
+        "universal_id": "2d7aad2b26be",
+        "sport": "Brazil Serie A"
+    },
+    "Sao Paulo vs Flamengo, 2025-11-05, 07": {
+        "id": "2:7700106",
+        "when": "2025-11-05, 07:30 PM",
+        "game": "Sao Paulo vs Flamengo, 2025-11-05, 07",
+        "universal_id": "8228775ff964",
+        "sport": "Brazil Serie A"
+    },
+    "BC Lions vs Calgary Stampeders, 2025-11-01, 07": {
+        "id": "18424257",
+        "when": "2025-11-01, 07:30 PM",
+        "game": "BC Lions vs Calgary Stampeders, 2025-11-01, 07",
+        "universal_id": "8066b6d1269b",
+        "sport": "CFL"
+    },
+    "Gabriel Diallo vs Alex de Minaur, 2025-10-29, 02": {
+        "id": "18422344",
+        "when": "2025-10-29, 02:15 PM",
+        "game": "Gabriel Diallo vs Alex de Minaur, 2025-10-29, 02",
+        "universal_id": "5e79f51700e0",
+        "sport": "ATP Paris"
+    },
+    "Grigor Dimitrov vs Daniil Medvedev, 2025-10-29, 10": {
+        "id": "18425073",
+        "when": "2025-10-29, 10:15 AM",
+        "game": "Grigor Dimitrov vs Daniil Medvedev, 2025-10-29, 10",
+        "universal_id": "f95d99bbe297",
+        "sport": "ATP Paris"
+    },
+    "Zizou Bergs vs Jannik Sinner, 2025-10-29, 10": {
+        "id": "18418672",
+        "when": "2025-10-29, 10:15 AM",
+        "game": "Zizou Bergs vs Jannik Sinner, 2025-10-29, 10",
+        "universal_id": "82bcefda7f02",
+        "sport": "ATP Paris"
+    },
+    "Karen Khachanov vs Joao Fonseca, 2025-10-29, 04": {
+        "id": "18423153",
+        "when": "2025-10-29, 04:15 PM",
+        "game": "Karen Khachanov vs Joao Fonseca, 2025-10-29, 04",
+        "universal_id": "c9c766a7d918",
+        "sport": "ATP Paris"
+    },
+    "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 08": {
+        "id": "18418671",
+        "when": "2025-10-29, 08:15 AM",
+        "game": "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 08",
+        "universal_id": "207c595dabad",
+        "sport": "ATP Paris"
+    },
+    "Ben Shelton vs Andrey Rublev, 2025-10-30, 05": {
+        "id": "18426136",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Ben Shelton vs Andrey Rublev, 2025-10-30, 05",
+        "universal_id": "6252413995ae",
+        "sport": "ATP Paris"
+    },
+    "Camilo Ugo Carabelli vs Alexander Zverev, 2025-10-29, 08": {
+        "id": "18422345",
+        "when": "2025-10-29, 08:15 AM",
+        "game": "Camilo Ugo Carabelli vs Alexander Zverev, 2025-10-29, 08",
+        "universal_id": "b8e5c3dd139e",
+        "sport": "ATP Paris"
+    },
+    "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 12": {
+        "id": "18418669",
+        "when": "2025-10-29, 12:15 PM",
+        "game": "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 12",
+        "universal_id": "060aac520d0f",
+        "sport": "ATP Paris"
+    },
+    "Alejandro Davidovich Fokina vs Arthur Cazaux, 2025-10-29, 10": {
+        "id": "18425074",
+        "when": "2025-10-29, 10:15 AM",
+        "game": "Alejandro Davidovich Fokina vs Arthur Cazaux, 2025-10-29, 10",
+        "universal_id": "7d5a7893e4dd",
+        "sport": "ATP Paris"
+    },
+    "Felix Auger-Aliassime vs Alexandre Muller, 2025-10-29, 08": {
+        "id": "18422412",
+        "when": "2025-10-29, 08:15 AM",
+        "game": "Felix Auger-Aliassime vs Alexandre Muller, 2025-10-29, 08",
+        "universal_id": "7d2cbe00c190",
+        "sport": "ATP Paris"
+    },
+    "Alex Molcan vs Titouan Droguet, 2025-10-29, 02": {
+        "id": "18418055",
+        "when": "2025-10-29, 02:15 PM",
+        "game": "Alex Molcan vs Titouan Droguet, 2025-10-29, 02",
+        "universal_id": "0e961fd7d171",
+        "sport": "Challenger Bratislava"
+    },
+    "Alexander Blockx vs Billy Harris, 2025-10-29, 02": {
+        "id": "18422637",
+        "when": "2025-10-29, 02:15 PM",
+        "game": "Alexander Blockx vs Billy Harris, 2025-10-29, 02",
+        "universal_id": "a362bb360265",
+        "sport": "Challenger Bratislava"
+    },
+    "Mark Lajal vs Norbert Gombos, 2025-10-29, 04": {
+        "id": "18406305",
+        "when": "2025-10-29, 04:15 PM",
+        "game": "Mark Lajal vs Norbert Gombos, 2025-10-29, 04",
+        "universal_id": "6589feb6833f",
+        "sport": "Challenger Bratislava"
+    },
+    "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 12": {
+        "id": "18406306",
+        "when": "2025-10-29, 12:15 PM",
+        "game": "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 12",
+        "universal_id": "c250673710cf",
+        "sport": "Challenger Bratislava"
+    },
+    "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 10": {
+        "id": "18418311",
+        "when": "2025-10-29, 10:15 AM",
+        "game": "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 10",
+        "universal_id": "e28e152547ae",
+        "sport": "Challenger Bratislava"
+    },
+    "Francesco Maestrelli vs David Pichler, 2025-10-30, 05": {
+        "id": "18422638",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Francesco Maestrelli vs David Pichler, 2025-10-30, 05",
+        "universal_id": "2ad7e89e292e",
+        "sport": "Challenger Bratislava"
+    },
+    "Raphael Collignon vs Stan Wawrinka, 2025-10-30, 05": {
+        "id": "18425791",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Raphael Collignon vs Stan Wawrinka, 2025-10-30, 05",
+        "universal_id": "18fc564c888c",
+        "sport": "Challenger Bratislava"
+    },
+    "Mackenzie McDonald vs Chris Rodesch, 2025-10-29, 04": {
+        "id": "18424264",
+        "when": "2025-10-29, 04:15 PM",
+        "game": "Mackenzie McDonald vs Chris Rodesch, 2025-10-29, 04",
+        "universal_id": "726acf399605",
+        "sport": "Challenger Bratislava"
+    },
+    "Jurij Rodionov vs Yuta Shimizu, 2025-10-29, 09": {
+        "id": "18420565",
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Jurij Rodionov vs Yuta Shimizu, 2025-10-29, 09",
+        "universal_id": "bcd5b2f4ab1d",
+        "sport": "Challenger Seoul"
+    },
+    "Taro Daniel vs Yi Zhou, 2025-10-29, 09": {
+        "id": "18421501",
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Taro Daniel vs Yi Zhou, 2025-10-29, 09",
+        "universal_id": "fe150cebf972",
+        "sport": "Challenger Seoul"
+    },
+    "Frederico Ferreira Silva vs Yoshihito Nishioka, 2025-10-29, 09": {
+        "id": "18421502",
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Frederico Ferreira Silva vs Yoshihito Nishioka, 2025-10-29, 09",
+        "universal_id": "f34b192bb6fb",
+        "sport": "Challenger Seoul"
+    },
+    "Elias Ymer vs Kokoro Isomura, 2025-10-29, 09": {
+        "id": "18420318",
+        "when": "2025-10-29, 09:00 PM",
+        "game": "Elias Ymer vs Kokoro Isomura, 2025-10-29, 09",
+        "universal_id": "7b6ed35bd78c",
+        "sport": "Challenger Seoul"
+    },
+    "Keegan Smith vs Martin Damm, 2025-10-29, 06": {
+        "id": "18425667",
+        "when": "2025-10-29, 06:15 PM",
+        "game": "Keegan Smith vs Martin Damm, 2025-10-29, 06",
+        "universal_id": "104dbbf69da5",
+        "sport": "Challenger Charlottesville"
+    },
+    "Inaki Montes-De La Torre vs Oliver Tarvet, 2025-10-29, 04": {
+        "id": "18420312",
+        "when": "2025-10-29, 04:15 PM",
+        "game": "Inaki Montes-De La Torre vs Oliver Tarvet, 2025-10-29, 04",
+        "universal_id": "897286f6a7c4",
+        "sport": "Challenger Charlottesville"
+    },
+    "Dylan Dietrich vs Jay Clarke, 2025-10-29, 12": {
+        "id": "18425668",
+        "when": "2025-10-29, 12:15 PM",
+        "game": "Dylan Dietrich vs Jay Clarke, 2025-10-29, 12",
+        "universal_id": "5bc5794ed397",
+        "sport": "Challenger Charlottesville"
+    },
+    "Daniil Glinka vs Patrick Zahraj, 2025-10-29, 02": {
+        "id": "18426715",
+        "when": "2025-10-29, 02:15 PM",
+        "game": "Daniil Glinka vs Patrick Zahraj, 2025-10-29, 02",
+        "universal_id": "cab57d29402f",
+        "sport": "Challenger Charlottesville"
+    },
+    "Roman Andres Burruchaga vs Marco Cecchinato, 2025-10-30, 11": {
+        "id": "18425020",
+        "when": "2025-10-30, 11:00 AM",
+        "game": "Roman Andres Burruchaga vs Marco Cecchinato, 2025-10-30, 11",
+        "universal_id": "ee9bfe556286",
+        "sport": "Challenger Lima"
+    },
+    "Pedro Vives Marcos vs Dan Added, 2025-10-30, 05": {
+        "id": "18422503",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Pedro Vives Marcos vs Dan Added, 2025-10-30, 05",
+        "universal_id": "0f6d20fdb0b1",
+        "sport": "Challenger Monastir"
+    },
+    "Arthur Gea vs Jan Kumstat, 2025-10-30, 05": {
+        "id": "18424915",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Arthur Gea vs Jan Kumstat, 2025-10-30, 05",
+        "universal_id": "33284d286464",
+        "sport": "Challenger Monastir"
+    },
+    "Remy Bertola vs Sergio Callejon Hernando, 2025-10-30, 05": {
+        "id": "18424916",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Remy Bertola vs Sergio Callejon Hernando, 2025-10-30, 05",
+        "universal_id": "b8762c0fd596",
+        "sport": "Challenger Monastir"
+    },
+    "Lorenzo Giustino vs Ioannis Xilas, 2025-10-30, 05": {
+        "id": "18424914",
+        "when": "2025-10-30, 05:00 AM",
+        "game": "Lorenzo Giustino vs Ioannis Xilas, 2025-10-30, 05",
+        "universal_id": "bd741cf4b20e",
+        "sport": "Challenger Monastir"
+    },
+    "Eva Lys vs Leylah Annie Fernandez, 2025-10-29, 06": {
+        "id": "18421375",
+        "when": "2025-10-29, 06:45 AM",
+        "game": "Eva Lys vs Leylah Annie Fernandez, 2025-10-29, 06",
+        "universal_id": "47570adceffd",
+        "sport": "WTA Hong Kong"
+    },
+    "Elena Pridankina vs Viktorija Golubic, 2025-10-29, 03": {
+        "id": "18420868",
+        "when": "2025-10-29, 03:15 AM",
+        "game": "Elena Pridankina vs Viktorija Golubic, 2025-10-29, 03",
+        "universal_id": "b80b9f490dc1",
+        "sport": "WTA Jiujiang"
+    },
+    "Qingdao Manatee vs Wuhan Three Towns FC, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:30 AM",
+        "game": "Qingdao Manatee vs Wuhan Three Towns FC, 2025-11-02, 02",
+        "universal_id": "2c93eb3f5b16",
+        "sport": "CSL"
+    },
+    "Palmeiras vs Santos, 2025-11-06, 07": {
+        "when": "2025-11-06, 07:30 PM",
+        "game": "Palmeiras vs Santos, 2025-11-06, 07",
+        "universal_id": "705fbc6c517e",
+        "sport": "Brazil Serie A"
+    },
+    "Fluminense vs Mirassol, 2025-11-06, 05": {
+        "when": "2025-11-06, 05:30 PM",
+        "game": "Fluminense vs Mirassol, 2025-11-06, 05",
+        "universal_id": "e9014bb2006e",
+        "sport": "Brazil Serie A"
+    },
+    "Ceara vs Fortaleza, 2025-11-06, 06": {
+        "when": "2025-11-06, 06:00 PM",
+        "game": "Ceara vs Fortaleza, 2025-11-06, 06",
+        "universal_id": "b2f8cf89c82f",
+        "sport": "Brazil Serie A"
+    },
+    "Golden State Warriors vs Los Angeles Clippers, 2025-10-28, 11": {
+        "when": "2025-10-28, 11:10 PM",
+        "game": "Golden State Warriors vs Los Angeles Clippers, 2025-10-28, 11",
+        "universal_id": "c42fa965180b",
+        "sport": "NBA"
+    },
+    "Oklahoma City Thunder vs Sacramento Kings, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:10 PM",
+        "game": "Oklahoma City Thunder vs Sacramento Kings, 2025-10-28, 08",
+        "universal_id": "da154652cf5c",
+        "sport": "NBA"
+    },
+    "Washington Wizards vs Philadelphia 76ers, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:10 PM",
+        "game": "Washington Wizards vs Philadelphia 76ers, 2025-10-28, 07",
+        "universal_id": "3761225fbccb",
+        "sport": "NBA"
+    },
+    "Miami Heat vs Charlotte Hornets, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:40 PM",
+        "game": "Miami Heat vs Charlotte Hornets, 2025-10-28, 07",
+        "universal_id": "af51b94742ac",
+        "sport": "NBA"
+    },
+    "Milwaukee Bucks vs New York Knicks, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:10 PM",
+        "game": "Milwaukee Bucks vs New York Knicks, 2025-10-28, 08",
+        "universal_id": "75b8fd2bbb12",
+        "sport": "NBA"
+    },
+    "Vancouver Canucks vs New York Rangers, 2025-10-28, 10": {
+        "when": "2025-10-28, 10:10 PM",
+        "game": "Vancouver Canucks vs New York Rangers, 2025-10-28, 10",
+        "universal_id": "ebc0be53b787",
+        "sport": "NHL"
+    },
+    "Seattle Kraken vs Montreal Canadiens, 2025-10-28, 10": {
+        "when": "2025-10-28, 10:40 PM",
+        "game": "Seattle Kraken vs Montreal Canadiens, 2025-10-28, 10",
+        "universal_id": "706f6ba3dfb4",
+        "sport": "NHL"
+    },
+    "Florida Panthers vs Anaheim Ducks, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:10 PM",
+        "game": "Florida Panthers vs Anaheim Ducks, 2025-10-28, 07",
+        "universal_id": "c9bcf1efb5cf",
+        "sport": "NHL"
+    },
+    "Edmonton Oilers vs Utah Mammoth, 2025-10-28, 09": {
+        "when": "2025-10-28, 09:40 PM",
+        "game": "Edmonton Oilers vs Utah Mammoth, 2025-10-28, 09",
+        "universal_id": "34e6ee75f189",
+        "sport": "NHL"
+    },
+    "Buffalo Sabres vs Columbus Blue Jackets, 2025-10-28, 06": {
+        "when": "2025-10-28, 06:55 PM",
+        "game": "Buffalo Sabres vs Columbus Blue Jackets, 2025-10-28, 06",
+        "universal_id": "e743d254b925",
+        "sport": "NHL"
+    },
+    "Carolina Hurricanes vs Vegas Golden Knights, 2025-10-28, 06": {
+        "when": "2025-10-28, 06:40 PM",
+        "game": "Carolina Hurricanes vs Vegas Golden Knights, 2025-10-28, 06",
+        "universal_id": "6a2d2c288622",
+        "sport": "NHL"
+    },
+    "San Jose Sharks vs Los Angeles Kings, 2025-10-28, 11": {
+        "when": "2025-10-28, 11:10 PM",
+        "game": "San Jose Sharks vs Los Angeles Kings, 2025-10-28, 11",
+        "universal_id": "1810ea704ec3",
+        "sport": "NHL"
+    },
+    "Toronto Maple Leafs vs Calgary Flames, 2025-10-28, 06": {
+        "when": "2025-10-28, 06:09 PM",
+        "game": "Toronto Maple Leafs vs Calgary Flames, 2025-10-28, 06",
+        "universal_id": "866a303dbf13",
+        "sport": "NHL"
+    },
+    "Boston Bruins vs New York Islanders, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:25 PM",
+        "game": "Boston Bruins vs New York Islanders, 2025-10-28, 07",
+        "universal_id": "70893ae2c893",
+        "sport": "NHL"
+    },
+    "Minnesota Wild vs Winnipeg Jets, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:10 PM",
+        "game": "Minnesota Wild vs Winnipeg Jets, 2025-10-28, 08",
+        "universal_id": "c66aec076971",
+        "sport": "NHL"
+    },
+    "Nashville Predators vs Tampa Bay Lightning, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:55 PM",
+        "game": "Nashville Predators vs Tampa Bay Lightning, 2025-10-28, 07",
+        "universal_id": "66bc7bb3e418",
+        "sport": "NHL"
+    },
+    "Philadelphia Flyers vs Pittsburgh Penguins, 2025-10-28, 06": {
+        "when": "2025-10-28, 06:10 PM",
+        "game": "Philadelphia Flyers vs Pittsburgh Penguins, 2025-10-28, 06",
+        "universal_id": "114da296498f",
+        "sport": "NHL"
+    },
+    "Chicago Blackhawks vs Ottawa Senators, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:55 PM",
+        "game": "Chicago Blackhawks vs Ottawa Senators, 2025-10-28, 08",
+        "universal_id": "f0773e06312b",
+        "sport": "NHL"
+    },
+    "St Louis Blues vs Detroit Red Wings, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:25 PM",
+        "game": "St Louis Blues vs Detroit Red Wings, 2025-10-28, 08",
+        "universal_id": "e6909a6bbf68",
+        "sport": "NHL"
+    },
+    "Dallas Stars vs Washington Capitals, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:40 PM",
+        "game": "Dallas Stars vs Washington Capitals, 2025-10-28, 08",
+        "universal_id": "044309e50c72",
+        "sport": "NHL"
+    },
+    "Colorado Avalanche vs New Jersey Devils, 2025-10-28, 09": {
+        "when": "2025-10-28, 09:10 PM",
+        "game": "Colorado Avalanche vs New Jersey Devils, 2025-10-28, 09",
+        "universal_id": "586db0775680",
+        "sport": "NHL"
+    },
+    "Charlotte FC vs New York City FC, 2025-10-28, 06": {
+        "when": "2025-10-28, 06:45 PM",
+        "game": "Charlotte FC vs New York City FC, 2025-10-28, 06",
+        "universal_id": "58d1e702f5d6",
+        "sport": "MLS"
+    },
+    "US Lecce vs Napoli, 2025-10-28, 01": {
+        "when": "2025-10-28, 01:30 PM",
+        "game": "US Lecce vs Napoli, 2025-10-28, 01",
+        "universal_id": "98bca35592e0",
+        "sport": "Serie A"
+    },
+    "Atalanta vs AC Milan, 2025-10-28, 03": {
+        "when": "2025-10-28, 03:45 PM",
+        "game": "Atalanta vs AC Milan, 2025-10-28, 03",
+        "universal_id": "cb25dc21776c",
+        "sport": "Serie A"
+    },
+    "Inter Milan vs Kairat Almaty, 2025-11-05, 03": {
+        "when": "2025-11-05, 03:00 PM",
+        "game": "Inter Milan vs Kairat Almaty, 2025-11-05, 03",
+        "universal_id": "7ee6e17652f5",
+        "sport": "Champions League"
+    },
+    "Los Angeles Dodgers vs Toronto Blue Jays, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:01 PM",
+        "game": "Los Angeles Dodgers vs Toronto Blue Jays, 2025-10-28, 08",
+        "universal_id": "8e11c6ea5bc3",
+        "sport": "MLB"
+    },
+    "Kennesaw State Owls vs Texas El Paso Miners, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:00 PM",
+        "game": "Kennesaw State Owls vs Texas El Paso Miners, 2025-10-28, 08",
+        "universal_id": "3024a053c31a",
+        "sport": "NCAAF"
+    },
+    "Texas State Bobcats vs James Madison Dukes, 2025-10-28, 08": {
+        "when": "2025-10-28, 08:00 PM",
+        "game": "Texas State Bobcats vs James Madison Dukes, 2025-10-28, 08",
+        "universal_id": "a48128e8d3e5",
+        "sport": "NCAAF"
+    },
+    "Deportivo Cali vs Alianza, 2025-10-28, 07": {
+        "when": "2025-10-28, 07:10 PM",
+        "game": "Deportivo Cali vs Alianza, 2025-10-28, 07",
+        "universal_id": "24139a47cedf",
+        "sport": "Colombian Primera A"
+    },
+    "Rionegro vs Envigado, 2025-10-28, 05": {
+        "when": "2025-10-28, 05:00 PM",
+        "game": "Rionegro vs Envigado, 2025-10-28, 05",
+        "universal_id": "50d4b676e8d3",
+        "sport": "Colombian Primera A"
+    },
+    "Aldosivi vs Independiente Rivadavia, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Aldosivi vs Independiente Rivadavia, 2025-11-02, 04",
+        "universal_id": "cee939212fc3",
+        "sport": "LP Argentina"
+    },
+    "Defensa Justicia vs Huracan, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Defensa Justicia vs Huracan, 2025-11-02, 04",
+        "universal_id": "e177886b9f72",
+        "sport": "LP Argentina"
+    },
+    "Barracas Central vs Argentinos Juniors, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Barracas Central vs Argentinos Juniors, 2025-11-02, 04",
+        "universal_id": "d30ee6c3a498",
+        "sport": "LP Argentina"
+    },
+    "Banfield vs Lanus, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Banfield vs Lanus, 2025-11-02, 04",
+        "universal_id": "63496c018963",
+        "sport": "LP Argentina"
+    },
+    "Belgrano vs Tigre, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Belgrano vs Tigre, 2025-11-02, 04",
+        "universal_id": "e1baa83195a0",
+        "sport": "LP Argentina"
+    },
+    "Velez Sarsfield vs Talleres, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Velez Sarsfield vs Talleres, 2025-11-02, 04",
+        "universal_id": "615f3ff8a1a4",
+        "sport": "LP Argentina"
+    },
+    "Newells vs Union Santa Fe, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Newells vs Union Santa Fe, 2025-11-02, 04",
+        "universal_id": "364da185d1ef",
+        "sport": "LP Argentina"
+    },
+    "San Lorenzo vs Deportivo Riestra, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "San Lorenzo vs Deportivo Riestra, 2025-11-02, 04",
+        "universal_id": "c84d491d7de7",
+        "sport": "LP Argentina"
+    },
+    "Independiente vs Tucuman, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Independiente vs Tucuman, 2025-11-02, 04",
+        "universal_id": "9a0a53d4ad13",
+        "sport": "LP Argentina"
+    },
+    "Instituto vs Rosario Central, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Instituto vs Rosario Central, 2025-11-02, 04",
+        "universal_id": "fdb481a11331",
+        "sport": "LP Argentina"
+    },
+    "Central Cordoba vs Racing Club, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Central Cordoba vs Racing Club, 2025-11-02, 04",
+        "universal_id": "4ae0cd9b1d7e",
+        "sport": "LP Argentina"
+    },
+    "Platense vs Sarmiento, 2025-11-02, 04": {
+        "when": "2025-11-02, 04:00 PM",
+        "game": "Platense vs Sarmiento, 2025-11-02, 04",
+        "universal_id": "a7f103684bfe",
+        "sport": "LP Argentina"
+    },
+    "Queretaro vs Mazatlan, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:00 PM",
+        "game": "Queretaro vs Mazatlan, 2025-11-02, 06",
+        "universal_id": "eec4dfe73337",
+        "sport": "Liga MX"
+    },
+    "Deportivo Pereira vs Independiente Medellin, 2025-11-01, 07": {
+        "when": "2025-11-01, 07:10 PM",
+        "game": "Deportivo Pereira vs Independiente Medellin, 2025-11-01, 07",
+        "universal_id": "4b798423c675",
+        "sport": "Colombian Primera A"
+    },
+    "Envigado vs Millonarios, 2025-11-03, 04": {
+        "when": "2025-11-03, 04:10 PM",
+        "game": "Envigado vs Millonarios, 2025-11-03, 04",
+        "universal_id": "071d691d6de3",
+        "sport": "Colombian Primera A"
+    },
+    "River Plate vs Gimnasia La Plata, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:30 PM",
+        "game": "River Plate vs Gimnasia La Plata, 2025-11-02, 06",
+        "universal_id": "306bb8b416ad",
+        "sport": "LP Argentina"
+    },
+    "Queretaro vs Mazatlán FC, 2025-11-02, 06": {
+        "when": "2025-11-02, 06:00 PM",
+        "game": "Queretaro vs Mazatlán FC, 2025-11-02, 06",
+        "universal_id": "070a8cd325ff",
+        "sport": "Liga MX"
+    },
+    "Juarez vs Queretaro, 2025-11-07, 08": {
+        "when": "2025-11-07, 08:00 PM",
+        "game": "Juarez vs Queretaro, 2025-11-07, 08",
+        "universal_id": "6a7ab93feb97",
+        "sport": "Liga MX"
+    },
+    "Tijuana vs Atlas, 2025-11-07, 10": {
+        "when": "2025-11-07, 10:00 PM",
+        "game": "Tijuana vs Atlas, 2025-11-07, 10",
+        "universal_id": "8b399d29a4b9",
+        "sport": "Liga MX"
+    },
+    "Mazatlán FC vs Necaxa, 2025-11-07, 10": {
+        "when": "2025-11-07, 10:00 PM",
+        "game": "Mazatlán FC vs Necaxa, 2025-11-07, 10",
+        "universal_id": "436268b15095",
+        "sport": "Liga MX"
+    },
+    "Sorana Cirstea vs Ajla Tomljanović, 2025-10-29, 03": {
+        "when": "2025-10-29, 03:10 AM",
+        "game": "Sorana Cirstea vs Ajla Tomljanović, 2025-10-29, 03",
+        "universal_id": "fcb5ba39905e",
+        "sport": "WTA Hong Kong"
+    },
+    "Alexandra Eala vs Victoria Mboko, 2025-10-30, 02": {
+        "when": "2025-10-30, 02:00 AM",
+        "game": "Alexandra Eala vs Victoria Mboko, 2025-10-30, 02",
+        "universal_id": "c2ff90b59f8c",
+        "sport": "WTA Hong Kong"
+    },
+    "Anna Kalinskaya vs Shuai Zhang, 2025-10-30, 02": {
+        "when": "2025-10-30, 02:00 AM",
+        "game": "Anna Kalinskaya vs Shuai Zhang, 2025-10-30, 02",
+        "universal_id": "98cfd28eff06",
+        "sport": "WTA Hong Kong"
+    },
+    "Belinda Bencic vs Yafan Wang, 2025-10-30, 02": {
+        "when": "2025-10-30, 02:00 AM",
+        "game": "Belinda Bencic vs Yafan Wang, 2025-10-30, 02",
+        "universal_id": "0d927b885482",
+        "sport": "WTA Hong Kong"
+    },
+    "Himeno Sakatsume vs Eudice Wong Chong, 2025-10-30, 02": {
+        "when": "2025-10-30, 02:00 AM",
+        "game": "Himeno Sakatsume vs Eudice Wong Chong, 2025-10-30, 02",
+        "universal_id": "2b26aec80bc6",
+        "sport": "WTA Hong Kong"
+    },
+    "Ella Seidel vs Tamara Korpatsch, 2025-10-29, 01": {
+        "when": "2025-10-29, 01:01 AM",
+        "game": "Ella Seidel vs Tamara Korpatsch, 2025-10-29, 01",
+        "universal_id": "6fd26e736bc0",
+        "sport": "WTA Jiujiang"
+    },
+    "Dominika Salkova vs Anastasia Zakharova, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Dominika Salkova vs Anastasia Zakharova, 2025-10-29, 08",
+        "universal_id": "67a70bfea7c0",
+        "sport": "WTA Jiujiang"
+    },
+    "Anna Blinkova vs Anna Bondar, 2025-10-29, 08": {
+        "when": "2025-10-29, 08:00 PM",
+        "game": "Anna Blinkova vs Anna Bondar, 2025-10-29, 08",
+        "universal_id": "d8468412f58c",
+        "sport": "WTA Jiujiang"
+    },
+    "Zhuoxuan Bai vs Hanyu Guo, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:00 PM",
+        "game": "Zhuoxuan Bai vs Hanyu Guo, 2025-10-29, 11",
+        "universal_id": "d422cc907113",
+        "sport": "WTA Jiujiang"
+    },
+    "Alycia Parks vs Kaja Juvan, 2025-10-29, 11": {
+        "when": "2025-10-29, 11:00 PM",
+        "game": "Alycia Parks vs Kaja Juvan, 2025-10-29, 11",
+        "universal_id": "9d07e4c92f5a",
+        "sport": "WTA Jiujiang"
+    },
+    "Polina Iatcenko vs Alina Charaeva, 2025-10-29, 04": {
+        "when": "2025-10-29, 04:30 AM",
+        "game": "Polina Iatcenko vs Alina Charaeva, 2025-10-29, 04",
+        "universal_id": "523d52bd86e5",
+        "sport": "WTA Chennai"
+    },
+    "Zeynep Sonmez vs Tatiana Prozorova, 2025-10-29, 06": {
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Zeynep Sonmez vs Tatiana Prozorova, 2025-10-29, 06",
+        "universal_id": "7fb0379d6daa",
+        "sport": "WTA Chennai"
+    },
+    "Elche vs Real Sociedad, 2025-11-09, 03": {
+        "id": "6599166",
+        "when": "2025-11-09, 03:00 PM",
+        "game": "Elche vs Real Sociedad, 2025-11-09, 03",
+        "universal_id": "d843d3269b45",
+        "sport": "La Liga"
+    },
+    "Pennsylvania State Nittany Lions vs Indiana Hoosiers, 2025-11-08, 12": {
+        "id": "6608396",
+        "when": "2025-11-08, 12:00 AM",
+        "game": "Pennsylvania State Nittany Lions vs Indiana Hoosiers, 2025-11-08, 12",
+        "universal_id": "e01d0f5a546e",
+        "sport": "NCAAF"
+    },
+    "Iowa Hawkeyes vs Oregon Ducks, 2025-11-08, 12": {
+        "id": "6608405",
+        "when": "2025-11-08, 12:00 AM",
+        "game": "Iowa Hawkeyes vs Oregon Ducks, 2025-11-08, 12",
+        "universal_id": "2ab0b73f1c85",
+        "sport": "NCAAF"
+    },
+    "Texas Red Raiders vs Brigham Young Cougars, 2025-11-08, 12": {
+        "id": "6608415",
+        "when": "2025-11-08, 12:00 PM",
+        "game": "Texas Red Raiders vs Brigham Young Cougars, 2025-11-08, 12",
+        "universal_id": "05e9004d43fd",
+        "sport": "NCAAF"
+    },
+    "Missouri Tigers vs Texas A&M Aggies, 2025-11-08, 03": {
+        "id": "6610603",
+        "when": "2025-11-08, 03:30 PM",
+        "game": "Missouri Tigers vs Texas A&M Aggies, 2025-11-08, 03",
+        "universal_id": "9bee47266af1",
+        "sport": "NCAAF"
+    },
+    "Alabama Crimson Tide vs Louisiana State Tigers, 2025-11-08, 07": {
+        "id": "6066282",
+        "when": "2025-11-08, 07:30 PM",
+        "game": "Alabama Crimson Tide vs Louisiana State Tigers, 2025-11-08, 07",
+        "universal_id": "f59af8502907",
+        "sport": "NCAAF"
+    },
+    "Napoli vs Como, 2025-11-02, 08": {
+        "id": 7985917,
+        "when": "2025-11-02, 08:00 AM",
+        "game": "Napoli vs Como, 2025-11-02, 08",
+        "universal_id": "967578b35ae7",
+        "sport": "Serie A"
+    },
+    "Pennsylvania State Nittany Lions vs Indiana Hoosiers, 2025-11-08, 01": {
+        "id": 7325475,
+        "when": "2025-11-08, 01:00 PM",
+        "game": "Pennsylvania State Nittany Lions vs Indiana Hoosiers, 2025-11-08, 01",
+        "universal_id": "ac0bb14d24e4",
+        "sport": "NCAAF"
+    },
+    "BC Lions vs Calgary Stampeders, 2025-11-01, 06": {
+        "id": "18615532",
+        "when": "2025-11-01, 06:30 PM",
+        "game": "BC Lions vs Calgary Stampeders, 2025-11-01, 06",
+        "universal_id": "e1282af5f14e",
+        "sport": "CFL"
+    },
+    "Boyaca Chico vs America de Cali, 2025-10-28, 09": {
+        "id": "18536718",
+        "when": "2025-10-28, 09:20 PM",
+        "game": "Boyaca Chico vs America de Cali, 2025-10-28, 09",
+        "universal_id": "1f579e74611f",
+        "sport": "Colombian Primera A"
+    },
+    "Denis Shapovalov vs Joao Fonseca, 2025-10-28, 08": {
+        "id": "18506488",
+        "when": "2025-10-28, 08:45 AM",
+        "game": "Denis Shapovalov vs Joao Fonseca, 2025-10-28, 08",
+        "universal_id": "2b6a39746133",
+        "sport": "ATP Paris"
+    },
+    "Jaume Munar vs Daniil Medvedev, 2025-10-28, 09": {
+        "id": "18506089",
+        "when": "2025-10-28, 09:50 AM",
+        "game": "Jaume Munar vs Daniil Medvedev, 2025-10-28, 09",
+        "universal_id": "5a6d3071d401",
+        "sport": "ATP Paris"
+    },
+    "Carlos Alcaraz vs Cameron Norrie, 2025-10-28, 02": {
+        "id": "18607097",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Carlos Alcaraz vs Cameron Norrie, 2025-10-28, 02",
+        "universal_id": "e35d2b1ace0c",
+        "sport": "ATP Paris"
+    },
+    "Zizou Bergs vs Jannik Sinner, 2025-10-29, 06": {
+        "id": "18612104",
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Zizou Bergs vs Jannik Sinner, 2025-10-29, 06",
+        "universal_id": "64ee56b654dd",
+        "sport": "ATP Paris"
+    },
+    "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 06": {
+        "id": "18611694",
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Lorenzo Musetti vs Lorenzo Sonego, 2025-10-29, 06",
+        "universal_id": "35efe225aa4d",
+        "sport": "ATP Paris"
+    },
+    "Taylor Fritz vs Aleksandar Vukic, 2025-10-28, 03": {
+        "id": "18609324",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Taylor Fritz vs Aleksandar Vukic, 2025-10-28, 03",
+        "universal_id": "291d4111443c",
+        "sport": "ATP Paris"
+    },
+    "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 06": {
+        "id": "18611096",
+        "when": "2025-10-29, 06:00 AM",
+        "game": "Francisco Cerundolo vs Miomir Kecmanovic, 2025-10-29, 06",
+        "universal_id": "4573f32be592",
+        "sport": "ATP Paris"
+    },
+    "Ben Shelton vs Flavio Cobolli, 2025-10-28, 12": {
+        "id": "18603905",
+        "when": "2025-10-28, 12:15 PM",
+        "game": "Ben Shelton vs Flavio Cobolli, 2025-10-28, 12",
+        "universal_id": "ab02410fb71e",
+        "sport": "ATP Paris"
+    },
+    "Mark Lajal vs Norbert Gombos, 2025-10-29, 05": {
+        "id": "18554267",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Mark Lajal vs Norbert Gombos, 2025-10-29, 05",
+        "universal_id": "c94d2ffb0e24",
+        "sport": "Challenger Bratislava"
+    },
+    "Alex Molcan vs Titouan Droguet, 2025-10-29, 05": {
+        "id": "18616469",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Alex Molcan vs Titouan Droguet, 2025-10-29, 05",
+        "universal_id": "23061d1dfd3b",
+        "sport": "Challenger Bratislava"
+    },
+    "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 05": {
+        "id": "18551881",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Francesco Passaro vs Thiago Agustin Tirante, 2025-10-29, 05",
+        "universal_id": "b8e1b4a9eafa",
+        "sport": "Challenger Bratislava"
+    },
+    "Eliot Spizzirri vs Moez Echargui, 2025-10-29, 05": {
+        "id": "18552684",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Eliot Spizzirri vs Moez Echargui, 2025-10-29, 05",
+        "universal_id": "9b2f789e66e2",
+        "sport": "Challenger Bratislava"
+    },
+    "Vitaliy Sachko vs Stan Wawrinka, 2025-10-28, 02": {
+        "id": "18616468",
+        "when": "2025-10-28, 02:15 PM",
+        "game": "Vitaliy Sachko vs Stan Wawrinka, 2025-10-28, 02",
+        "universal_id": "ced33be65642",
+        "sport": "Challenger Bratislava"
+    },
+    "Raphael Collignon vs Lukas Klein, 2025-10-28, 12": {
+        "id": "18554068",
+        "when": "2025-10-28, 12:45 PM",
+        "game": "Raphael Collignon vs Lukas Klein, 2025-10-28, 12",
+        "universal_id": "3137e830d9a5",
+        "sport": "Challenger Bratislava"
+    },
+    "Filip Misolic vs Chun Hsin Tseng, 2025-10-28, 10": {
+        "id": "18554075",
+        "when": "2025-10-28, 10:40 AM",
+        "game": "Filip Misolic vs Chun Hsin Tseng, 2025-10-28, 10",
+        "universal_id": "422082e65e90",
+        "sport": "Challenger Bratislava"
+    },
+    "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 05": {
+        "id": "18616270",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Otto Virtanen vs Tristan Schoolkate, 2025-10-29, 05",
+        "universal_id": "57c4d1f36ce2",
+        "sport": "Challenger Bratislava"
+    },
+    "Dusan Lajovic vs Laslo Djere, 2025-10-28, 11": {
+        "id": "18552683",
+        "when": "2025-10-28, 11:15 AM",
+        "game": "Dusan Lajovic vs Laslo Djere, 2025-10-28, 11",
+        "universal_id": "4d6442f2df42",
+        "sport": "Challenger Bratislava"
+    },
+    "Rio Noguchi vs Sho Shimabukuro, 2025-10-28, 10": {
+        "id": "18611892",
+        "when": "2025-10-28, 10:00 PM",
+        "game": "Rio Noguchi vs Sho Shimabukuro, 2025-10-28, 10",
+        "universal_id": "0a8ff0066088",
+        "sport": "Challenger Seoul"
+    },
+    "Johannus Monday vs Ronit Karki, 2025-10-28, 03": {
+        "id": "18588277",
+        "when": "2025-10-28, 03:00 PM",
+        "game": "Johannus Monday vs Ronit Karki, 2025-10-28, 03",
+        "universal_id": "9c396b604bd1",
+        "sport": "Challenger Charlottesville"
+    },
+    "Darwin Blanch vs Keegan Smith , 2025-10-28, 10": {
+        "id": "18625327",
+        "when": "2025-10-28, 10:00 AM",
+        "game": "Darwin Blanch vs Keegan Smith , 2025-10-28, 10",
+        "universal_id": "de7ede56f9b2",
+        "sport": "Challenger Charlottesville"
+    },
+    "Andres Martin vs Mats Rosenkranz, 2025-10-28, 01": {
+        "id": "18572151",
+        "when": "2025-10-28, 01:00 PM",
+        "game": "Andres Martin vs Mats Rosenkranz, 2025-10-28, 01",
+        "universal_id": "1670e15bd9f9",
+        "sport": "Challenger Charlottesville"
+    },
+    "Dylan Dietrich vs Alfredo Perez, 2025-10-28, 11": {
+        "id": "18572567",
+        "when": "2025-10-28, 11:30 AM",
+        "game": "Dylan Dietrich vs Alfredo Perez, 2025-10-28, 11",
+        "universal_id": "b10449b9316d",
+        "sport": "Challenger Charlottesville"
+    },
+    "Rinky Hijikata vs Matias Soto, 2025-10-28, 04": {
+        "id": "18572571",
+        "when": "2025-10-28, 04:30 PM",
+        "game": "Rinky Hijikata vs Matias Soto, 2025-10-28, 04",
+        "universal_id": "feafd65bc581",
+        "sport": "Challenger Charlottesville"
+    },
+    "Dhakshineswar Suresh vs Liam Draxl, 2025-10-28, 11": {
+        "id": "18625342",
+        "when": "2025-10-28, 11:30 AM",
+        "game": "Dhakshineswar Suresh vs Liam Draxl, 2025-10-28, 11",
+        "universal_id": "3fbdf48d569f",
+        "sport": "Challenger Charlottesville"
+    },
+    "Patrick Kypson vs Daniil Glinka, 2025-10-28, 03": {
+        "id": "18572150",
+        "when": "2025-10-28, 03:00 PM",
+        "game": "Patrick Kypson vs Daniil Glinka, 2025-10-28, 03",
+        "universal_id": "d06d7e489aa8",
+        "sport": "Challenger Charlottesville"
+    },
+    "Maks Kasnikowski vs Mitchell Krueger, 2025-10-28, 10": {
+        "id": "18616522",
+        "when": "2025-10-28, 10:00 AM",
+        "game": "Maks Kasnikowski vs Mitchell Krueger, 2025-10-28, 10",
+        "universal_id": "6db9048e1ac5",
+        "sport": "Challenger Charlottesville"
+    },
+    "Inaki Montes-de La Torre vs Oliver Tarvet, 2025-10-29, 10": {
+        "id": "18629070",
+        "when": "2025-10-29, 10:00 AM",
+        "game": "Inaki Montes-de La Torre vs Oliver Tarvet, 2025-10-29, 10",
+        "universal_id": "bd60dac3b8c8",
+        "sport": "Challenger Charlottesville"
+    },
+    "Max Wiskandt vs Saba Purtseladze, 2025-10-28, 04": {
+        "id": "18625339",
+        "when": "2025-10-28, 04:30 PM",
+        "game": "Max Wiskandt vs Saba Purtseladze, 2025-10-28, 04",
+        "universal_id": "c6aff6e62b68",
+        "sport": "Challenger Charlottesville"
+    },
+    "Cannon Kingsley vs Justin Boulais, 2025-10-28, 01": {
+        "id": "18625527",
+        "when": "2025-10-28, 01:00 PM",
+        "game": "Cannon Kingsley vs Justin Boulais, 2025-10-28, 01",
+        "universal_id": "3c7ccb98b97b",
+        "sport": "Challenger Charlottesville"
+    },
+    "Rafael Jodar vs Murphy Cassone, 2025-10-28, 06": {
+        "id": "18572570",
+        "when": "2025-10-28, 06:00 PM",
+        "game": "Rafael Jodar vs Murphy Cassone, 2025-10-28, 06",
+        "universal_id": "4ccc8ac4c63a",
+        "sport": "Challenger Charlottesville"
+    },
+    "Ignacio Buse vs Franco Roncadelli, 2025-10-28, 08": {
+        "id": "18588670",
+        "when": "2025-10-28, 08:00 PM",
+        "game": "Ignacio Buse vs Franco Roncadelli, 2025-10-28, 08",
+        "universal_id": "a01afc9065c1",
+        "sport": "Challenger Lima"
+    },
+    "Johannes Ingildsen vs Nicolas Kicker, 2025-10-28, 12": {
+        "id": "18626099",
+        "when": "2025-10-28, 12:30 PM",
+        "game": "Johannes Ingildsen vs Nicolas Kicker, 2025-10-28, 12",
+        "universal_id": "05a4fbb289b1",
+        "sport": "Challenger Lima"
+    },
+    "Andrea Collarini vs Alex Barrena, 2025-10-28, 11": {
+        "id": "18586708",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Andrea Collarini vs Alex Barrena, 2025-10-28, 11",
+        "universal_id": "751175ed38b8",
+        "sport": "Challenger Lima"
+    },
+    "Zdenek Kolar vs Juan Pablo Varillas, 2025-10-28, 03": {
+        "id": "18576869",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Zdenek Kolar vs Juan Pablo Varillas, 2025-10-28, 03",
+        "universal_id": "1759ec88a763",
+        "sport": "Challenger Lima"
+    },
+    "Mariano Kestelboim vs David Jorda Sanchis, 2025-10-28, 11": {
+        "id": "18625331",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Mariano Kestelboim vs David Jorda Sanchis, 2025-10-28, 11",
+        "universal_id": "6f2f02413a56",
+        "sport": "Challenger Lima"
+    },
+    "Miguel Tobon vs Juan Bautista Torres, 2025-10-28, 02": {
+        "id": "18625328",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Miguel Tobon vs Juan Bautista Torres, 2025-10-28, 02",
+        "universal_id": "7258f47909b3",
+        "sport": "Challenger Lima"
+    },
+    "Gonzalo Bueno vs Alvaro Guillen Meza, 2025-10-28, 06": {
+        "id": "18585927",
+        "when": "2025-10-28, 06:30 PM",
+        "game": "Gonzalo Bueno vs Alvaro Guillen Meza, 2025-10-28, 06",
+        "universal_id": "de23a0a2189d",
+        "sport": "Challenger Lima"
+    },
+    "Roman Andres Burruchaga vs Alessandro Rubini Garcia Belaunde, 2025-10-28, 01": {
+        "id": "18576672",
+        "when": "2025-10-28, 01:00 PM",
+        "game": "Roman Andres Burruchaga vs Alessandro Rubini Garcia Belaunde, 2025-10-28, 01",
+        "universal_id": "a860329edb0e",
+        "sport": "Challenger Lima"
+    },
+    "Mariano Navone vs Genaro Alberto Olivieri, 2025-10-28, 11": {
+        "id": "18576467",
+        "when": "2025-10-28, 11:30 AM",
+        "game": "Mariano Navone vs Genaro Alberto Olivieri, 2025-10-28, 11",
+        "universal_id": "0cdd2951ec06",
+        "sport": "Challenger Lima"
+    },
+    "Lautaro Midon vs Federico Agustin Gomez, 2025-10-28, 12": {
+        "id": "18596881",
+        "when": "2025-10-28, 12:30 PM",
+        "game": "Lautaro Midon vs Federico Agustin Gomez, 2025-10-28, 12",
+        "universal_id": "cb2aac36c005",
+        "sport": "Challenger Lima"
+    },
+    "Carlos Maria Zarate vs Juan Manuel Cerundolo, 2025-10-28, 02": {
+        "id": "18625329",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Carlos Maria Zarate vs Juan Manuel Cerundolo, 2025-10-28, 02",
+        "universal_id": "f1b1d71a9128",
+        "sport": "Challenger Lima"
+    },
+    "Lautaro Midon vs Cristian Garin, 2025-10-28, 11": {
+        "id": "18576667",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Lautaro Midon vs Cristian Garin, 2025-10-28, 11",
+        "universal_id": "f1e104e8bcb7",
+        "sport": "Challenger Lima"
+    },
+    "Arklon Huertas del Pino Cordova vs Fernando Cavallo, 2025-10-28, 03": {
+        "id": "18626112",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Arklon Huertas del Pino Cordova vs Fernando Cavallo, 2025-10-28, 03",
+        "universal_id": "38d26935b509",
+        "sport": "Challenger Lima"
+    },
+    "Sergio Callejon Hernando vs Gauthier Onclin, 2025-10-28, 10": {
+        "id": "18610902",
+        "when": "2025-10-28, 10:55 AM",
+        "game": "Sergio Callejon Hernando vs Gauthier Onclin, 2025-10-28, 10",
+        "universal_id": "3bdd5ae4cab9",
+        "sport": "Challenger Monastir"
+    },
+    "Francesco Forti vs Remy Bertola, 2025-10-28, 09": {
+        "id": "18574084",
+        "when": "2025-10-28, 09:30 AM",
+        "game": "Francesco Forti vs Remy Bertola, 2025-10-28, 09",
+        "universal_id": "7b889975b930",
+        "sport": "Challenger Monastir"
+    },
+    "Ilia Simakin vs Petr Brunclik, 2025-10-29, 05": {
+        "id": "18612109",
+        "when": "2025-10-29, 05:00 AM",
+        "game": "Ilia Simakin vs Petr Brunclik, 2025-10-29, 05",
+        "universal_id": "867172b6d428",
+        "sport": "Challenger Monastir"
+    },
+    "Arthur Gea vs Lorenzo Carboni, 2025-10-28, 11": {
+        "id": "18611669",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Arthur Gea vs Lorenzo Carboni, 2025-10-28, 11",
+        "universal_id": "b403ac1e5bd3",
+        "sport": "Challenger Monastir"
+    },
+    "George Loffhagen vs Lorenzo Giustino, 2025-10-28, 09": {
+        "id": "18573296",
+        "when": "2025-10-28, 09:55 AM",
+        "game": "George Loffhagen vs Lorenzo Giustino, 2025-10-28, 09",
+        "universal_id": "f70c73dd1522",
+        "sport": "Challenger Monastir"
+    },
+    "Alycia Parks vs Kaja Juvan, 2025-10-28, 10": {
+        "id": "18634296",
+        "when": "2025-10-28, 10:00 PM",
+        "game": "Alycia Parks vs Kaja Juvan, 2025-10-28, 10",
+        "universal_id": "49684f514110",
+        "sport": "WTA Jiujiang"
+    },
+    "Elisabetta Cocciaretto vs Lilli Tagger, 2025-10-28, 11": {
+        "id": "18634698",
+        "when": "2025-10-28, 11:00 PM",
+        "game": "Elisabetta Cocciaretto vs Lilli Tagger, 2025-10-28, 11",
+        "universal_id": "cc5b7ee6b765",
+        "sport": "WTA Jiujiang"
+    },
+    "Zhuoxuan Bai vs Hanyu Guo, 2025-10-28, 10": {
+        "id": "18636085",
+        "when": "2025-10-28, 10:00 PM",
+        "game": "Zhuoxuan Bai vs Hanyu Guo, 2025-10-28, 10",
+        "universal_id": "aecd527abff4",
+        "sport": "WTA Jiujiang"
+    },
+    "Mei Yamaguchi vs Francesca Jones, 2025-10-28, 11": {
+        "id": "18591780",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Mei Yamaguchi vs Francesca Jones, 2025-10-28, 11",
+        "universal_id": "32530582a2c0",
+        "sport": "WTA Chennai"
+    },
+    "Thasaporn Naklo vs Diane Parry, 2025-10-28, 05": {
+        "id": "18582673",
+        "when": "2025-10-28, 05:00 AM",
+        "game": "Thasaporn Naklo vs Diane Parry, 2025-10-28, 05",
+        "universal_id": "a09c17464f4f",
+        "sport": "WTA Chennai"
+    },
+    "Lanlana Tararudee vs Maria Timofeeva, 2025-10-28, 05": {
+        "id": "18540885",
+        "when": "2025-10-28, 05:00 AM",
+        "game": "Lanlana Tararudee vs Maria Timofeeva, 2025-10-28, 05",
+        "universal_id": "530c3e54db6f",
+        "sport": "WTA Chennai"
+    },
+    "Maaya R Revathi vs S. Bhamidipaty, 2025-10-29, 03": {
+        "id": "18540886",
+        "when": "2025-10-29, 03:00 AM",
+        "game": "Maaya R Revathi vs S. Bhamidipaty, 2025-10-29, 03",
+        "universal_id": "e4483b1a29ec",
+        "sport": "WTA Chennai"
+    },
+    "Leolia Jeanjean vs Nina Stojanovic, 2025-10-29, 01": {
+        "id": "18540485",
+        "when": "2025-10-29, 01:30 AM",
+        "game": "Leolia Jeanjean vs Nina Stojanovic, 2025-10-29, 01",
+        "universal_id": "745bb873984b",
+        "sport": "WTA Chennai"
+    },
+    "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-28, 05": {
+        "id": "18540287",
+        "when": "2025-10-28, 05:00 AM",
+        "game": "Katarzyna Kawa vs Lucia Bronzetti, 2025-10-28, 05",
+        "universal_id": "3686357b068e",
+        "sport": "WTA Chennai"
+    },
+    "Sara Bejlek vs Eva Vedder, 2025-10-28, 02": {
+        "id": "18587102",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Sara Bejlek vs Eva Vedder, 2025-10-28, 02",
+        "universal_id": "11fb6b78df12",
+        "sport": "WTA Cali"
+    },
+    "Noelia Zeballos vs Julia Riera, 2025-10-28, 12": {
+        "id": "18625273",
+        "when": "2025-10-28, 12:30 PM",
+        "game": "Noelia Zeballos vs Julia Riera, 2025-10-28, 12",
+        "universal_id": "2b4ed7fe41e0",
+        "sport": "WTA Cali"
+    },
+    "Despina Papamichail vs Valentina Mediorreal Arias, 2025-10-28, 03": {
+        "id": "18585714",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Despina Papamichail vs Valentina Mediorreal Arias, 2025-10-28, 03",
+        "universal_id": "cf6ae9203278",
+        "sport": "WTA Cali"
+    },
+    "Nicole Fossa Huergo vs Anastasia Zolotareva, 2025-10-28, 12": {
+        "id": "18625475",
+        "when": "2025-10-28, 12:30 PM",
+        "game": "Nicole Fossa Huergo vs Anastasia Zolotareva, 2025-10-28, 12",
+        "universal_id": "ac30acea06b3",
+        "sport": "WTA Cali"
+    },
+    "Jessica Pieri vs Alicia Herrero Linana, 2025-10-28, 03": {
+        "id": "18586689",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Jessica Pieri vs Alicia Herrero Linana, 2025-10-28, 03",
+        "universal_id": "333147a9a4a4",
+        "sport": "WTA Cali"
+    },
+    "Valeriya Strakhova vs Laura Pigossi, 2025-10-28, 02": {
+        "id": "18586688",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Valeriya Strakhova vs Laura Pigossi, 2025-10-28, 02",
+        "universal_id": "51211e5b62c3",
+        "sport": "WTA Cali"
+    },
+    "Carla Markus vs Gabriela Talaba Lee, 2025-10-28, 11": {
+        "id": "18624879",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Carla Markus vs Gabriela Talaba Lee, 2025-10-28, 11",
+        "universal_id": "2abcc32485ab",
+        "sport": "WTA Cali"
+    },
+    "Sinja Kraus vs Luisina Giovannini, 2025-10-28, 11": {
+        "id": "18584905",
+        "when": "2025-10-28, 11:00 AM",
+        "game": "Sinja Kraus vs Luisina Giovannini, 2025-10-28, 11",
+        "universal_id": "20a1c18a947b",
+        "sport": "WTA Cali"
+    },
+    "Oleksandra Oliynykova vs Ekaterine Gorgodze, 2025-10-28, 12": {
+        "id": "18593872",
+        "when": "2025-10-28, 12:30 PM",
+        "game": "Oleksandra Oliynykova vs Ekaterine Gorgodze, 2025-10-28, 12",
+        "universal_id": "d61172b89644",
+        "sport": "WTA Cali"
+    },
+    "Hanna Chang vs Julia Grabher, 2025-10-28, 02": {
+        "id": "18584913",
+        "when": "2025-10-28, 02:00 PM",
+        "game": "Hanna Chang vs Julia Grabher, 2025-10-28, 02",
+        "universal_id": "ab976f7762d4",
+        "sport": "WTA Cali"
+    },
+    "Ana Candiotto vs Varvara Lepchenko, 2025-10-28, 03": {
+        "id": "18624882",
+        "when": "2025-10-28, 03:30 PM",
+        "game": "Ana Candiotto vs Varvara Lepchenko, 2025-10-28, 03",
+        "universal_id": "ceda95aa58a8",
+        "sport": "WTA Cali"
+    },
+    "Boston Celtics vs Detroit Pistons, 2025-11-26, 05": {
+        "id": 1024647967,
+        "game": "Boston Celtics vs Detroit Pistons, 2025-11-26, 05",
+        "when": "2025-11-26, 05:00 PM",
+        "universal_id": "3e833df939c8",
+        "sport": "NBA"
+    },
+    "Charlotte Hornets vs New York Knicks, 2025-11-26, 07": {
+        "id": 1024647956,
+        "game": "Charlotte Hornets vs New York Knicks, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "6e826c93c278",
+        "sport": "NBA"
+    },
+    "Miami Heat vs Milwaukee Bucks, 2025-11-26, 07": {
+        "id": 1024647980,
+        "game": "Miami Heat vs Milwaukee Bucks, 2025-11-26, 07",
+        "when": "2025-11-26, 07:30 PM",
+        "universal_id": "d2f0930ad462",
+        "sport": "NBA"
+    },
+    "Oklahoma City Thunder vs Minnesota Timberwolves, 2025-11-26, 07": {
+        "id": 1024647983,
+        "game": "Oklahoma City Thunder vs Minnesota Timberwolves, 2025-11-26, 07",
+        "when": "2025-11-26, 07:30 PM",
+        "universal_id": "2db6b15c8f98",
+        "sport": "NBA"
+    },
+    "Toronto Raptors vs Indiana Pacers, 2025-11-26, 07": {
+        "id": 1024647950,
+        "game": "Toronto Raptors vs Indiana Pacers, 2025-11-26, 07",
+        "when": "2025-11-26, 07:30 PM",
+        "universal_id": "bd704fb42b85",
+        "sport": "NBA"
+    },
+    "New Orleans Pelicans vs Memphis Grizzlies, 2025-11-26, 08": {
+        "id": 1024647957,
+        "game": "New Orleans Pelicans vs Memphis Grizzlies, 2025-11-26, 08",
+        "when": "2025-11-26, 08:00 PM",
+        "universal_id": "908411330dcc",
+        "sport": "NBA"
+    },
+    "Golden State Warriors vs Houston Rockets, 2025-11-26, 10": {
+        "id": 1024647986,
+        "game": "Golden State Warriors vs Houston Rockets, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "fdb4fcfd7a6f",
+        "sport": "NBA"
+    },
+    "Sacramento Kings vs Phoenix Suns, 2025-11-26, 10": {
+        "id": 1024647971,
+        "game": "Sacramento Kings vs Phoenix Suns, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "185c771bc1d0",
+        "sport": "NBA"
+    },
+    "Portland Trail Blazers vs San Antonio Spurs, 2025-11-26, 10": {
+        "id": 1024647990,
+        "game": "Portland Trail Blazers vs San Antonio Spurs, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "35ca467cc44d",
+        "sport": "NBA"
+    },
+    "Pittsburgh Penguins vs Buffalo Sabres, 2025-11-26, 07": {
+        "id": 1024345282,
+        "game": "Pittsburgh Penguins vs Buffalo Sabres, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "6eabd1b0a1d5",
+        "sport": "NHL"
+    },
+    "New York Islanders vs Boston Bruins, 2025-11-26, 07": {
+        "id": 1024345294,
+        "game": "New York Islanders vs Boston Bruins, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "409d71c0f644",
+        "sport": "NHL"
+    },
+    "New Jersey Devils vs St Louis Blues, 2025-11-26, 07": {
+        "id": 1024345285,
+        "game": "New Jersey Devils vs St Louis Blues, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "c5ab0f913ba2",
+        "sport": "NHL"
+    },
+    "Columbus Blue Jackets vs Toronto Maple Leafs, 2025-11-26, 07": {
+        "id": 1024345301,
+        "game": "Columbus Blue Jackets vs Toronto Maple Leafs, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "a93648d45f72",
+        "sport": "NHL"
+    },
+    "Carolina Hurricanes vs New York Rangers, 2025-11-26, 07": {
+        "id": 1024345289,
+        "game": "Carolina Hurricanes vs New York Rangers, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "ddfa4e8ea9f2",
+        "sport": "NHL"
+    },
+    "Tampa Bay Lightning vs Calgary Flames, 2025-11-26, 07": {
+        "id": 1024345227,
+        "game": "Tampa Bay Lightning vs Calgary Flames, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "cd30df4d5dfa",
+        "sport": "NHL"
+    },
+    "Florida Panthers vs Philadelphia Flyers, 2025-11-26, 07": {
+        "id": 1024345287,
+        "game": "Florida Panthers vs Philadelphia Flyers, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "e34780baac0b",
+        "sport": "NHL"
+    },
+    "Detroit Red Wings vs Nashville Predators, 2025-11-26, 07": {
+        "id": 1024345297,
+        "game": "Detroit Red Wings vs Nashville Predators, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "0d07fdeede94",
+        "sport": "NHL"
+    },
+    "Washington Capitals vs Winnipeg Jets, 2025-11-26, 07": {
+        "id": 1024345230,
+        "game": "Washington Capitals vs Winnipeg Jets, 2025-11-26, 07",
+        "when": "2025-11-26, 07:00 PM",
+        "universal_id": "37db9bf8e133",
+        "sport": "NHL"
+    },
+    "Chicago Blackhawks vs Minnesota Wild, 2025-11-26, 08": {
+        "id": 1024345279,
+        "game": "Chicago Blackhawks vs Minnesota Wild, 2025-11-26, 08",
+        "when": "2025-11-26, 08:30 PM",
+        "universal_id": "06c43b9ac1f2",
+        "sport": "NHL"
+    },
+    "Colorado Avalanche vs San Jose Sharks, 2025-11-26, 09": {
+        "id": 1024345270,
+        "game": "Colorado Avalanche vs San Jose Sharks, 2025-11-26, 09",
+        "when": "2025-11-26, 09:00 PM",
+        "universal_id": "6a2ba99f1816",
+        "sport": "NHL"
+    },
+    "Utah Mammoth vs Montreal Canadiens, 2025-11-26, 09": {
+        "id": 1024345268,
+        "game": "Utah Mammoth vs Montreal Canadiens, 2025-11-26, 09",
+        "when": "2025-11-26, 09:30 PM",
+        "universal_id": "144da0fea4d8",
+        "sport": "NHL"
+    },
+    "Seattle Kraken vs Dallas Stars, 2025-11-26, 10": {
+        "id": 1024345263,
+        "game": "Seattle Kraken vs Dallas Stars, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "2d0f6a651e88",
+        "sport": "NHL"
+    },
+    "Vegas Golden Knights vs Ottawa Senators, 2025-11-26, 10": {
+        "id": 1024345266,
+        "game": "Vegas Golden Knights vs Ottawa Senators, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "daab3401c166",
+        "sport": "NHL"
+    },
+    "Anaheim Ducks vs Vancouver Canucks, 2025-11-26, 10": {
+        "id": 1024345260,
+        "game": "Anaheim Ducks vs Vancouver Canucks, 2025-11-26, 10",
+        "when": "2025-11-26, 10:00 PM",
+        "universal_id": "2a1841fd4df9",
+        "sport": "NHL"
+    },
+    "Detroit Lions vs Green Bay Packers, 2025-11-27, 01": {
+        "id": 1024877483,
+        "game": "Detroit Lions vs Green Bay Packers, 2025-11-27, 01",
+        "when": "2025-11-27, 01:00 PM",
+        "universal_id": "0432a3e9ba71",
+        "sport": "NFL"
+    },
+    "Qingdao Jonoon vs Wuhan Three Towns FC, 2025-11-02, 02": {
+        "when": "2025-11-02, 02:30 AM",
+        "game": "Qingdao Jonoon vs Wuhan Three Towns FC, 2025-11-02, 02",
+        "universal_id": "fa25ea47335a",
+        "sport": "CSL"
+    },
+    "Boston Bruins vs Buffalo Sabres, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:00 PM",
+        "game": "Boston Bruins vs Buffalo Sabres, 2025-10-30, 07",
+        "universal_id": "15249c59b006",
+        "sport": "NHL"
+    },
+    "Ottawa Senators vs Calgary Flames, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:00 PM",
+        "game": "Ottawa Senators vs Calgary Flames, 2025-10-30, 07",
+        "universal_id": "11c92b8fe93e",
+        "sport": "NHL"
+    },
+    "Tampa Bay Lightning vs Dallas Stars, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:00 PM",
+        "game": "Tampa Bay Lightning vs Dallas Stars, 2025-10-30, 07",
+        "universal_id": "437683dbc9bd",
+        "sport": "NHL"
+    },
+    "Philadelphia Flyers vs Nashville Predators, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:00 PM",
+        "game": "Philadelphia Flyers vs Nashville Predators, 2025-10-30, 07",
+        "universal_id": "3328d347daae",
+        "sport": "NHL"
+    },
+    "Carolina Hurricanes vs New York Islanders, 2025-10-30, 07": {
+        "when": "2025-10-30, 07:30 PM",
+        "game": "Carolina Hurricanes vs New York Islanders, 2025-10-30, 07",
+        "universal_id": "e8084597acab",
+        "sport": "NHL"
+    },
+    "Winnipeg Jets vs Chicago Blackhawks, 2025-10-30, 08": {
+        "when": "2025-10-30, 08:00 PM",
+        "game": "Winnipeg Jets vs Chicago Blackhawks, 2025-10-30, 08",
+        "universal_id": "2d2acdf1ed08",
+        "sport": "NHL"
+    },
+    "Minnesota Wild vs Pittsburgh Penguins, 2025-10-30, 08": {
+        "when": "2025-10-30, 08:00 PM",
+        "game": "Minnesota Wild vs Pittsburgh Penguins, 2025-10-30, 08",
+        "universal_id": "d3704c258e08",
+        "sport": "NHL"
+    },
+    "St Louis Blues vs Vancouver Canucks, 2025-10-30, 08": {
+        "when": "2025-10-30, 08:00 PM",
+        "game": "St Louis Blues vs Vancouver Canucks, 2025-10-30, 08",
+        "universal_id": "c3e6bd3d005b",
+        "sport": "NHL"
+    },
+    "Edmonton Oilers vs New York Rangers, 2025-10-30, 09": {
+        "when": "2025-10-30, 09:00 PM",
+        "game": "Edmonton Oilers vs New York Rangers, 2025-10-30, 09",
+        "universal_id": "45651c396e2c",
+        "sport": "NHL"
+    },
+    "San Jose Sharks vs New Jersey Devils, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:00 PM",
+        "game": "San Jose Sharks vs New Jersey Devils, 2025-10-30, 10",
+        "universal_id": "10ccaea36522",
+        "sport": "NHL"
+    },
+    "Los Angeles Kings vs Detroit Red Wings, 2025-10-30, 10": {
+        "when": "2025-10-30, 10:30 PM",
+        "game": "Los Angeles Kings vs Detroit Red Wings, 2025-10-30, 10",
+        "universal_id": "631bdc2a8dcb",
+        "sport": "NHL"
+    },
+    "Missouri Kansas City Roos vs Oklahoma State Cowboys, 2025-11-01, 04": {
+        "when": "2025-11-01, 04:00 PM",
+        "game": "Missouri Kansas City Roos vs Oklahoma State Cowboys, 2025-11-01, 04",
+        "universal_id": "42ab26c5d82e",
+        "sport": "NCAAF"
+    },
+    "Arsenal vs Bayern Munich, 2025-11-26, 03": {
+        "id": 1024820145,
+        "game": "Arsenal vs Bayern Munich, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "ff98075d2f29",
+        "sport": "Champions League"
+    },
+    "Pafos FC vs Monaco, 2025-11-26, 12": {
+        "id": 1024820143,
+        "game": "Pafos FC vs Monaco, 2025-11-26, 12",
+        "when": "2025-11-26, 12:45 PM",
+        "universal_id": "71e003ea99cc",
+        "sport": "Champions League"
+    },
+    "Copenhagen vs Kairat Almaty, 2025-11-26, 12": {
+        "id": 1024820141,
+        "game": "Copenhagen vs Kairat Almaty, 2025-11-26, 12",
+        "when": "2025-11-26, 12:45 PM",
+        "universal_id": "b9524c820574",
+        "sport": "Champions League"
+    },
+    "Atletico Madrid vs Inter Milan, 2025-11-26, 03": {
+        "id": 1024820147,
+        "game": "Atletico Madrid vs Inter Milan, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "2b810ccbf004",
+        "sport": "Champions League"
+    },
+    "Paris Saint Germain vs Tottenham, 2025-11-26, 03": {
+        "id": 1024820144,
+        "game": "Paris Saint Germain vs Tottenham, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "a00b4b755fe9",
+        "sport": "Champions League"
+    },
+    "Liverpool vs PSV Eindhoven, 2025-11-26, 03": {
+        "id": 1024820140,
+        "game": "Liverpool vs PSV Eindhoven, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "01758b292501",
+        "sport": "Champions League"
+    },
+    "Eintracht Frankfurt vs Atalanta, 2025-11-26, 03": {
+        "id": 1024820148,
+        "game": "Eintracht Frankfurt vs Atalanta, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "5d7bf58375b2",
+        "sport": "Champions League"
+    },
+    "Olympiakos vs Real Madrid, 2025-11-26, 03": {
+        "id": 1024820142,
+        "game": "Olympiakos vs Real Madrid, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "e29faf0f8d3f",
+        "sport": "Champions League"
+    },
+    "Sporting Lisbon vs Club Brugge, 2025-11-26, 03": {
+        "id": 1024820146,
+        "game": "Sporting Lisbon vs Club Brugge, 2025-11-26, 03",
+        "when": "2025-11-26, 03:00 PM",
+        "universal_id": "7a1c90155c4e",
+        "sport": "Champions League"
+    },
+    "Miami Dolphins vs Washington Commanders, 2025-11-16, 09": {
+        "when": "2025-11-16, 09:30 AM",
+        "game": "Miami Dolphins vs Washington Commanders, 2025-11-16, 09",
+        "universal_id": "129296df4639",
+        "sport": "NFL"
+    },
+    "Dallas Cowboys vs Kansas City Chiefs, 2025-11-27, 04": {
+        "when": "2025-11-27, 04:30 PM",
+        "game": "Dallas Cowboys vs Kansas City Chiefs, 2025-11-27, 04",
+        "universal_id": "c324aca4aeca",
+        "sport": "NFL"
+    },
+    "Philadelphia Eagles vs Chicago Bears, 2025-11-28, 03": {
+        "when": "2025-11-28, 03:00 PM",
+        "game": "Philadelphia Eagles vs Chicago Bears, 2025-11-28, 03",
+        "universal_id": "fb882bb61834",
+        "sport": "NFL"
+    },
+    "Washington Commanders vs Philadelphia Eagles, 2025-12-20, 04": {
+        "when": "2025-12-20, 04:00 PM",
+        "game": "Washington Commanders vs Philadelphia Eagles, 2025-12-20, 04",
+        "universal_id": "fcd7fe6e9840",
+        "sport": "NFL"
+    },
+    "Chicago Bears vs Green Bay Packers, 2025-12-20, 04": {
+        "when": "2025-12-20, 04:00 PM",
+        "game": "Chicago Bears vs Green Bay Packers, 2025-12-20, 04",
+        "universal_id": "7efb32c6d100",
+        "sport": "NFL"
+    },
+    "Washington Commanders vs Dallas Cowboys, 2025-12-25, 01": {
+        "when": "2025-12-25, 01:00 PM",
+        "game": "Washington Commanders vs Dallas Cowboys, 2025-12-25, 01",
+        "universal_id": "6ae5ea26d14d",
+        "sport": "NFL"
+    },
+    "Kansas City Chiefs vs Denver Broncos, 2025-12-25, 08": {
+        "when": "2025-12-25, 08:15 PM",
+        "game": "Kansas City Chiefs vs Denver Broncos, 2025-12-25, 08",
+        "universal_id": "bbdee8549496",
+        "sport": "NFL"
+    }
+}
