@@ -1,7 +1,7 @@
 // routes/notifications.js
-const express = require('express');
+import express from 'express';
 const router = express.Router();
-const notificationService = require('../services/notificationService');
+import notificationService from '../services/notificationService.js';
 
 // Send bet notification
 router.post('/bet-added', async (req, res) => {
@@ -29,4 +29,4 @@ router.post('/bet-added', async (req, res) => {
   }
 });
 
-module.exports = router;
+export default router;

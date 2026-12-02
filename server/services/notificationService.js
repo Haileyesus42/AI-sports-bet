@@ -1,5 +1,5 @@
 // services/notificationService.js
-const axios = require('axios');
+import axios from 'axios';
 
 class NotificationService {
   constructor() {
@@ -44,4 +44,4 @@ class NotificationService {
   }
 }
 
-module.exports = new NotificationService();
+export default new NotificationService();
